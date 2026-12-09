@@ -1574,16 +1574,48 @@ test('enforced: a terminal node mentioning a known agent is still an edge block,
   assert.equal(output.code, 'workflow_edge_blocked');
 });
 
-test('enforced: a terminal node does not end the run while another turn is pending', () => {
-  const world = makeWorld();
-  const state = JSON.parse(fs.readFileSync(path.join(world.cwd, '.agent-world', 'world.json'), 'utf8'));
-  state.workflow.edges.qa_review = [];
-  writeWorldJson(path.join(world.cwd, '.agent-world', 'world.json'), state);
+function makeWorldWithEdges(edits, options = {}) {
+  const world = makeWorld(options);
+  const configPath = path.join(world.cwd, '.agent-world', 'world.json');
+  const config = JSON.parse(fs.readFileSync(configPath, 'utf8'));
+  Object.assign(config.workflow.edges, edits);
+  writeWorldJson(configPath, config);
   run(world, ['reset']);
+  return world;
+}
+
+function fanOutToReviews(world) {
   const start = run(world, ['user', '--stdin'], 'Start.');
   let output = run(world, ['complete', '--turn', start.turnId, '--stdin'], '@architect\nDesign it.');
   output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@dev\nBuild it.');
-  output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@qa\n@sec\nReview it.');
+  return run(world, ['complete', '--turn', output.turnId, '--stdin'], '@qa\n@sec\nReview it.');
+}
+
+test('enforced: a terminal lane finishing in parallel does not hide another lane\'s routing error', () => {
+  const world = makeWorldWithEdges({ qa_review: [] }, { parallelDispatch: true });
+  const batch = fanOutToReviews(world);
+  assert.equal(batch.type, 'agent_instruction_batch');
+  const qa = batch.turns.find(turn => turn.workflow.node === 'qa_review');
+  const sec = batch.turns.find(turn => turn.workflow.node === 'security_review');
+  const blocked = run(world, ['complete', '--turn', sec.turnId, '--stdin'], '@nobody\nSecurity notes.');
+  assert.equal(blocked.type, 'blocked');
+  const afterQa = run(world, ['complete', '--turn', qa.turnId, '--stdin'], 'QA looks fine.');
+  assert.equal(afterQa.type, 'blocked', 'the pending routing error still surfaces');
+  assert.equal(afterQa.code, 'unknown_mention_target');
+});
+
+test('enforced: several terminal lanes in one run leave it idle rather than keep only the last reply', () => {
+  const world = makeWorldWithEdges({ qa_review: [], security_review: [] });
+  const first = fanOutToReviews(world);
+  const second = run(world, ['complete', '--turn', first.turnId, '--stdin'], 'First review.');
+  assert.equal(second.type, 'agent_instruction');
+  const last = run(world, ['complete', '--turn', second.turnId, '--stdin'], 'Second review.');
+  assert.equal(last.type, 'idle');
+});
+
+test('enforced: a terminal node does not end the run while another turn is pending', () => {
+  const world = makeWorldWithEdges({ qa_review: [] });
+  const output = fanOutToReviews(world);
   assert.equal(output.workflow.node, 'qa_review');
   const afterQa = run(world, ['complete', '--turn', output.turnId, '--stdin'], 'QA looks fine.');
   assert.equal(afterQa.type, 'agent_instruction', 'security_review is still pending, so the terminal qa reply does not finish');

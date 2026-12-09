@@ -60,6 +60,9 @@ and `workflow.edges` present as an empty object `{}` (the schema requires the ke
 
 ## Scenario: Enforced Terminal Nodes Still Idle On An Unresolved Mention
 
+> Superseded by fa46836 and its follow-up: a terminal node's reply now completes the run (`done`); see
+> `skills/agent-world/mention-routing-rules.md`.
+
 - Given a `sequential-pipeline` world whose final node declares no outgoing edges
 - When the final node's turn is completed with a message beginning `@architekt Please review.` and no stop token
 - Then the router returns `idle`, not `blocked`

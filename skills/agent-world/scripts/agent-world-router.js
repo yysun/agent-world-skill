@@ -696,6 +696,19 @@ function isTerminalNode(state, nodeId) {
   return Array.isArray(edges) && edges.length === 0;
 }
 
+// Guards: nothing else in the run is pending (turns, host actions or routing errors, so a blocked
+// lane is never hidden behind done), and no other terminal node already replied in this run (with
+// several terminal lanes, final would hold only the last one, so the run stays idle as before).
+function terminalReplyCompletesRun(state, msg, nodeId) {
+  if (!isTerminalNode(state, nodeId) || hasCurrentRunPendingWork(state)) return false;
+  if (state.pendingRoutingErrors.some(error => isCurrentRun(state, error) && error.status === 'pending')) return false;
+  return !state.messages.some(other => other.runId === msg.runId
+    && Boolean(state.agents[other.sender])
+    && other.metadata && other.metadata.workflowNode
+    && other.metadata.workflowNode !== nodeId
+    && isTerminalNode(state, other.metadata.workflowNode));
+}
+
 function turnLimitReached(state) {
   const limit = Number(state.world.turnLimit || 30);
   if (!Number.isFinite(limit) || limit <= 0) return false;
@@ -913,9 +926,9 @@ function processMessageForRouting(state, msg) {
         return;
       }
       // A terminal node (declared with no outgoing edges) is where the workflow ends, so its reply
-      // completes the run even without a stop token, once nothing else in the run is still pending.
-      // Models often drop the token; the edge map already says this reply is the last one.
-      if (isTerminalNode(state, currentNode) && !hasCurrentRunPendingWork(state)) {
+      // completes the run even without a stop token. Models often drop the token; the edge map
+      // already says this reply is the last one. See terminalReplyCompletesRun for the guards.
+      if (terminalReplyCompletesRun(state, msg, currentNode)) {
         state.done = true;
         state.final = stripLeadingMentionLines(msg.content, state);
       }

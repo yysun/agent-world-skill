@@ -29,8 +29,8 @@ Agent World only treats paragraph-beginning `@mentions` as routing signals. A me
   It is reachable only from a state file written under an older config.
 - Some messages still end at `idle` rather than blocking. These depend on message content, not on
   config, so a perfectly well-formed world reaches them:
-  - An agent produces no paragraph-start mention and no stop token while it has no auto-reply
-    target. There is no unresolved token to report, so nothing routes and nothing blocks. An agent
+  - An agent outside an enforced terminal node produces no paragraph-start mention and no stop token
+    while it has no auto-reply target. There is no unresolved token to report, so nothing routes and nothing blocks. An agent
     has no auto-reply target when its turn came from the human rather than from a peer; when it came
     from a host-action result, because the routed-from message's sender is `host`, which is not an
     agent; and, in an edge-enforced world, when it came from a peer but no edge allows the current
@@ -55,9 +55,13 @@ After generation, the runtime removes self-mentions from the start of paragraphs
 - `<world>STOP</world>`, `<world>DONE</world>`, and `<world>PASS</world>` suppress auto-mention and strip leading mentions.
 - A completion tag is read before mentions are, so a message carrying both a handoff mention and the
   stop token ends the run without routing.
-- In an edge-enforced world, a reply from a terminal node (declared with no outgoing edges, e.g.
-  `"final": []`) completes the run without a stop token once nothing else in the run is pending.
-  A terminal reply that mentions a known agent is still `workflow_edge_blocked`, and while another
-  lane is pending the reply routes nothing and the run continues.
+- In an edge-enforced world, a reply from a terminal node (declared with an empty edge list, e.g.
+  `"final": []`; a node missing from `edges` does not count) completes the run without a stop token
+  when nothing else in the run is pending (no turn, host action or routing error) and no other
+  terminal node has replied in the run. A terminal reply that mentions a known agent is still
+  `workflow_edge_blocked`. While another lane is pending, the reply routes nothing and the run
+  continues; with several terminal lanes the run ends `idle`, so one lane's reply is never returned
+  as the whole answer. State-machine and `free-mention` worlds have no terminal node and still need
+  the stop token.
 - `<world>TO:a,b</world>` replaces leading mentions with explicit recipients.
 
