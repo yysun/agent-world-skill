@@ -694,12 +694,12 @@ test('regression: completed workflow nodes are scoped to the current run', () =>
   run(world, ['complete', '--turn', 'turn_0003', '--stdin'], '@qa\nPlease review.\n\n@sec\nPlease review.');
   run(world, ['complete', '--turn', 'turn_0004', '--stdin'], '@pm\nQA approved.');
   run(world, ['complete', '--turn', 'turn_0005', '--stdin'], '@pm\nSecurity approved.');
-  const idle = run(world, ['complete', '--turn', 'turn_0006', '--stdin'], 'Done.');
-  assert.equal(idle.type, 'idle');
+  const done = run(world, ['complete', '--turn', 'turn_0006', '--stdin'], 'Done.');
+  assert.equal(done.type, 'done', 'the terminal node ends the run without a stop token');
 
   const next = run(world, ['user', '--stdin'], '@pm\nBuild a second app.');
   assert.equal(next.type, 'agent_instruction');
-  assert.notEqual(next.runId, idle.runId);
+  assert.notEqual(next.runId, done.runId);
   assert.equal(next.agent, 'pm');
   assert.equal(next.workflow.node, 'requirements');
 });
@@ -1525,7 +1525,7 @@ test('enforced: an unresolved mention blocks even when a return edge makes an au
   assert.deepEqual(output.unresolvedMentions, ['architekt']);
 });
 
-test('enforced: a terminal node with no outgoing edges still idles on an unresolved mention', () => {
+test('enforced: a terminal node with no outgoing edges completes the run on an unresolved mention', () => {
   const world = makeWorld();
   run(world, ['reset']);
   const start = run(world, ['user', '--stdin'], 'Start.');
@@ -1541,7 +1541,53 @@ test('enforced: a terminal node with no outgoing edges still idles on an unresol
   assert.equal(output.workflow.node, 'final', 'expected to reach the terminal node');
   const terminal = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@architekt\nAll done.');
 
-  assert.equal(terminal.type, 'idle');
+  assert.equal(terminal.type, 'done');
+  assert.match(terminal.final, /All done\./);
+});
+
+function reachFinalNode(world) {
+  run(world, ['reset']);
+  const start = run(world, ['user', '--stdin'], 'Start.');
+  let output = run(world, ['complete', '--turn', start.turnId, '--stdin'], '@architect\nDesign it.');
+  output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@dev\nBuild it.');
+  output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@qa\n@sec\nReview it.');
+  output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@pm\nQA approved.');
+  output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@pm\nSecurity approved.');
+  assert.equal(output.workflow.node, 'final');
+  return output;
+}
+
+test('enforced: a terminal node reply without a stop token completes the run', () => {
+  const world = makeWorld();
+  const finalTurn = reachFinalNode(world);
+  const output = run(world, ['complete', '--turn', finalTurn.turnId, '--stdin'], 'Shipped both reviews.');
+  assert.equal(output.type, 'done');
+  assert.equal(output.final, 'Shipped both reviews.');
+  assert.equal(run(world, ['next']).type, 'done', 'the run stays done');
+});
+
+test('enforced: a terminal node mentioning a known agent is still an edge block, not done', () => {
+  const world = makeWorld();
+  const finalTurn = reachFinalNode(world);
+  const output = run(world, ['complete', '--turn', finalTurn.turnId, '--stdin'], '@architect\nRedesign it.');
+  assert.equal(output.type, 'blocked');
+  assert.equal(output.code, 'workflow_edge_blocked');
+});
+
+test('enforced: a terminal node does not end the run while another turn is pending', () => {
+  const world = makeWorld();
+  const state = JSON.parse(fs.readFileSync(path.join(world.cwd, '.agent-world', 'world.json'), 'utf8'));
+  state.workflow.edges.qa_review = [];
+  writeWorldJson(path.join(world.cwd, '.agent-world', 'world.json'), state);
+  run(world, ['reset']);
+  const start = run(world, ['user', '--stdin'], 'Start.');
+  let output = run(world, ['complete', '--turn', start.turnId, '--stdin'], '@architect\nDesign it.');
+  output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@dev\nBuild it.');
+  output = run(world, ['complete', '--turn', output.turnId, '--stdin'], '@qa\n@sec\nReview it.');
+  assert.equal(output.workflow.node, 'qa_review');
+  const afterQa = run(world, ['complete', '--turn', output.turnId, '--stdin'], 'QA looks fine.');
+  assert.equal(afterQa.type, 'agent_instruction', 'security_review is still pending, so the terminal qa reply does not finish');
+  assert.equal(afterQa.workflow.node, 'security_review');
 });
 
 test('config: a rejection through the file handoff path exits non-zero and writes no result file', () => {

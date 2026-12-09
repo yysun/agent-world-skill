@@ -20,8 +20,8 @@ Agent World only treats paragraph-beginning `@mentions` as routing signals. A me
 - A paragraph-beginning mention that resolves to no agent is a routing error, not a no-op. When an
   agent-authored message has no resolved mention and contains an unresolved paragraph-start mention,
   the router returns `blocked` with code `unknown_mention_target` rather than letting the run stall.
-  In an edge-enforced world the agent's node must also have outgoing edges, so a terminal node still
-  goes idle; a `free-mention` world has no such precondition.
+  In an edge-enforced world the agent's node must also have outgoing edges; a terminal node's reply
+  instead completes the run (see below). A `free-mention` world has no such precondition.
 - This block is checked **before** the router's auto-reply step (the `@sender` fallback described
   below), so an unresolved mention is not quietly replaced by a reply to the previous sender. One exception survives by design: an edge-enforced turn carrying no
   workflow node has no allowed-next set to check, so it still auto-replies to its sender and drops the
@@ -55,5 +55,9 @@ After generation, the runtime removes self-mentions from the start of paragraphs
 - `<world>STOP</world>`, `<world>DONE</world>`, and `<world>PASS</world>` suppress auto-mention and strip leading mentions.
 - A completion tag is read before mentions are, so a message carrying both a handoff mention and the
   stop token ends the run without routing.
+- In an edge-enforced world, a reply from a terminal node (declared with no outgoing edges, e.g.
+  `"final": []`) completes the run without a stop token once nothing else in the run is pending.
+  A terminal reply that mentions a known agent is still `workflow_edge_blocked`, and while another
+  lane is pending the reply routes nothing and the run continues.
 - `<world>TO:a,b</world>` replaces leading mentions with explicit recipients.
 

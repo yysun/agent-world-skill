@@ -38,6 +38,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- In an edge-enforced world, a reply from a terminal node (declared with no outgoing edges) now
+  completes the run as `done` once nothing else in the run is pending, even without a stop token.
+  Models often drop the token; previously the run ended at `idle` with no final answer. A terminal
+  reply that mentions a known agent is still `workflow_edge_blocked`.
+
 - **Breaking:** edge enforcement is derived from `workflow.type` instead of configured beside it.
   `workflow.enforceEdges` stays optional but may only be stated when it matches the value the pattern
   implies; a contradicting value is now a configuration error. Previously

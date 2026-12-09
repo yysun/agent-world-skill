@@ -7,6 +7,8 @@
   mentions / host actions, and returns the next instruction for the host executor.
 
   Recent changes:
+  - A reply from a terminal node (no outgoing edges) in an edge-enforced world completes the run
+    when nothing else is pending, so a dropped stop token no longer leaves the run idle.
   - Switched world config loading to strict JSON plus external prompt files.
   - Added file-based request/result handoff so stdout can stay status-only.
   - Mention parsing now normalizes documented @mention forms before DAG routing.
@@ -689,6 +691,11 @@ function allowedNextNodes(state, sourceNode) {
   return state.workflow.edges[sourceNode] || [];
 }
 
+function isTerminalNode(state, nodeId) {
+  const edges = state.workflow.edges && state.workflow.edges[nodeId];
+  return Array.isArray(edges) && edges.length === 0;
+}
+
 function turnLimitReached(state) {
   const limit = Number(state.world.turnLimit || 30);
   if (!Number.isFinite(limit) || limit <= 0) return false;
@@ -866,8 +873,8 @@ function processMessageForRouting(state, msg) {
     }
 
     // A handoff that names nobody must surface, not stall the run at idle. This check is independent
-    // of edge enforcement; only its allowed-next precondition is enforced-world-specific, which keeps
-    // an enforced terminal node returning idle exactly as before.
+    // of edge enforcement; only its allowed-next precondition is enforced-world-specific, so an
+    // enforced terminal node does not block: its reply completes the run instead (below).
     if (blockWouldFire) {
       queueRoutingError(state, {
         reason: `Agent @${msg.sender} used a paragraph-start mention of ${unresolved.map(token => `@${token}`).join(', ')}, which matches no agent in this world.`,
@@ -903,6 +910,14 @@ function processMessageForRouting(state, msg) {
           targetNodes: invalidTargets,
           allowedNext
         });
+        return;
+      }
+      // A terminal node (declared with no outgoing edges) is where the workflow ends, so its reply
+      // completes the run even without a stop token, once nothing else in the run is still pending.
+      // Models often drop the token; the edge map already says this reply is the last one.
+      if (isTerminalNode(state, currentNode) && !hasCurrentRunPendingWork(state)) {
+        state.done = true;
+        state.final = stripLeadingMentionLines(msg.content, state);
       }
       return;
     }
