@@ -55,6 +55,9 @@ After generation, the runtime removes self-mentions from the start of paragraphs
 - `<world>STOP</world>`, `<world>DONE</world>`, and `<world>PASS</world>` suppress auto-mention and strip leading mentions.
 - A completion tag is read before mentions are, so a message carrying both a handoff mention and the
   stop token ends the run without routing.
+- A completion tag does not end the run while the same run has a pending routing error (for example
+  a parallel lane that mentioned an unknown agent): the block is reported, and the tagged reply stays
+  in history. A new user message clears the block and starts a new run.
 - In an edge-enforced world, a reply from a terminal node (declared with an empty edge list, e.g.
   `"final": []`; a node missing from `edges` does not count) completes the run without a stop token
   when nothing else in the run is pending (no turn, host action or routing error) and no other

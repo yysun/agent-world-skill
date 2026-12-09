@@ -1604,6 +1604,21 @@ test('enforced: a terminal lane finishing in parallel does not hide another lane
   assert.equal(afterQa.code, 'unknown_mention_target');
 });
 
+test('completion: a stop token from one parallel lane does not hide another lane\'s routing error', () => {
+  const world = makeWorldWithEdges({}, { parallelDispatch: true });
+  const batch = fanOutToReviews(world);
+  assert.equal(batch.type, 'agent_instruction_batch');
+  const qa = batch.turns.find(turn => turn.workflow.node === 'qa_review');
+  const sec = batch.turns.find(turn => turn.workflow.node === 'security_review');
+  const blocked = run(world, ['complete', '--turn', sec.turnId, '--stdin'], '@nobody\nSecurity notes.');
+  assert.equal(blocked.type, 'blocked');
+  const afterQa = run(world, ['complete', '--turn', qa.turnId, '--stdin'], 'QA approved.\n\n<world>pass</world>');
+  assert.equal(afterQa.type, 'blocked', 'the pending routing error still surfaces');
+  assert.equal(afterQa.code, 'unknown_mention_target');
+  const next = run(world, ['user', '--stdin'], 'Fixed, carry on.');
+  assert.equal(next.type, 'agent_instruction', 'a new message clears the block and starts a new run');
+});
+
 test('enforced: several terminal lanes in one run leave it idle rather than keep only the last reply', () => {
   const world = makeWorldWithEdges({ qa_review: [], security_review: [] });
   const first = fanOutToReviews(world);

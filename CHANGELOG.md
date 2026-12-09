@@ -27,6 +27,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- A stop token from one parallel lane no longer completes the run while another lane of the same
+  run has a pending routing error; the router reports the block instead of `done`.
+
 - A handoff such as `@architect Please design the app.` no longer fails to resolve. Mention labels
   now resolve longest-match-first, so two-word display names still work while a capitalized word
   after the mention no longer swallows the target. Previously this ended the run silently at `idle`.

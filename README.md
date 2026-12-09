@@ -183,7 +183,7 @@ Mentions still have to fit the workflow:
 World tags refine routing:
 
 - `<world>TO:a,b</world>` replaces leading paragraph mentions with explicit normalized recipients.
-- `<world>STOP</world>`, `<world>DONE</world>`, `<world>PASS</world>`, and the configured `world.stopToken` complete the run and suppress further routing. Stop tokens inside fenced code blocks are ignored, so an agent can quote the protocol without ending the world.
+- `<world>STOP</world>`, `<world>DONE</world>`, `<world>PASS</world>`, and the configured `world.stopToken` complete the run and suppress further routing. Stop tokens inside fenced code blocks are ignored, so an agent can quote the protocol without ending the world. While another lane of the same run has a pending routing error, a stop token does not complete the run; the block is reported instead.
 - In an edge-enforced world, a reply from a terminal node (declared with an empty edge list, such as `"final": []`; a node missing from `edges` does not count) completes the run as `done` even without a stop token, once nothing else in the run is pending (no turn, host action or routing error) and no other terminal node has replied in the run. With several terminal lanes the run still ends `idle`, so one lane's reply is never returned as the whole answer.
 
 The router owns all of this. Agents should mention the intended next target, but the JSON workflow decides whether that target can actually run.

@@ -7,6 +7,7 @@
   mentions / host actions, and returns the next instruction for the host executor.
 
   Recent changes:
+  - A stop token no longer completes the run while the same run has a pending routing error.
   - A reply from a terminal node (no outgoing edges) in an edge-enforced world completes the run
     when nothing else is pending, so a dropped stop token no longer leaves the run idle.
   - Switched world config loading to strict JSON plus external prompt files.
@@ -699,9 +700,13 @@ function isTerminalNode(state, nodeId) {
 // Guards: nothing else in the run is pending (turns, host actions or routing errors, so a blocked
 // lane is never hidden behind done), and no other terminal node already replied in this run (with
 // several terminal lanes, final would hold only the last one, so the run stays idle as before).
+function hasPendingRoutingError(state) {
+  return state.pendingRoutingErrors.some(error => isCurrentRun(state, error) && error.status === 'pending');
+}
+
 function terminalReplyCompletesRun(state, msg, nodeId) {
   if (!isTerminalNode(state, nodeId) || hasCurrentRunPendingWork(state)) return false;
-  if (state.pendingRoutingErrors.some(error => isCurrentRun(state, error) && error.status === 'pending')) return false;
+  if (hasPendingRoutingError(state)) return false;
   return !state.messages.some(other => other.runId === msg.runId
     && Boolean(state.agents[other.sender])
     && other.metadata && other.metadata.workflowNode
@@ -810,6 +815,9 @@ function processMessageForRouting(state, msg) {
   msg.processedForRouting = true;
 
   if (hasWorldCompletionTag(msg.content, state)) {
+    // A blocked lane in the same run must surface, so a stop token from another lane does not end the
+    // run over it; the reply stays in history and the block is reported instead.
+    if (hasPendingRoutingError(state)) return;
     state.done = true;
     state.final = stripLeadingMentionLines(msg.content, state);
     return;
