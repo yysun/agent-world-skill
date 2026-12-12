@@ -1,292 +1,62 @@
 ---
 name: agent-world
 description: >-
-  Use when the user intends to create, initialize, run, continue, route, eval,
-  test, verify, validate, confirm, check, smoke-test, inspect, or debug an Agent
-  World workflow, or to open, launch, or start Agent World Studio (a local
-  visual workflow editor and observer), including requests that mention Agent
-  World, agent-world, agent world, world.json, world.eval.md, Studio,
-  agent-world studio, or command-like forms such as agent-world: init or
-  agent-world: studio. Treat command-like forms as natural-language requests,
-  not tool calls.
+  Create, run, continue, edit or evaluate Agent World workflows in chat.
+  Use when the user invokes Agent World or asks to coordinate named roles
+  through an Agent World pattern, handoffs, debates or reviews.
 ---
 
-# Agent World Skill
+# Agent World
 
-## Agent Contract
+Run the entire workflow in the conversation. A world is a set of roles, their jobs, allowed handoffs and a stopping condition. These instructions are self-contained. Never look for a project directory, create configuration or prompt files, or require uploads, tools, scripts, external services or separate model calls to manage a world.
 
-You are the host executor for Agent World.
+## Start in chat
 
-Agent World owns:
+- **Init** with a named pattern sets up the roles in plain language. Show a short summary of the route, each role's job and the stopping rule. If the user asks only for setup, stop there. For a bare init, offer the ten patterns below in a compact list and ask which to use.
+- **Run** with a task starts immediately. Prefer the user's specified pattern or custom route. Otherwise reuse the active world. If neither exists, choose the simplest matching pattern and name it briefly. A user can give the task and pattern together without init. If only the task is missing, ask for it.
+- **Continue** uses the active task, results and pending work. A new task reuses the roles but starts fresh reports and a fresh turn count. Never carry approval or a completed prerequisite across tasks.
+- **Inspect or edit** shows or changes the current route in chat. Apply the user's changes before continuing. Invalidate results that depend on changed inputs. **Reset** ends the active run and clears its progress. Keep the role definitions unless the user asks to forget the world.
+- **Evaluate** follows the dry-run rules below. Treat command-like inputs such as `agent-world: init` as ordinary chat requests.
 
-- agent definitions and the DAG workflow in `.agent-world/world.json`
-- deterministic eval contracts in `.agent-world/world.eval.md`
-- the config schema in the skill-relative `world.schema.json`
-- system prompts in `.agent-world/prompts/*.md`
-- message persistence
-- paragraph-start `@mention` routing
-- pending agent turns
-- pending host actions
-- stop signal detection using `<world>pass</world>`
+## Patterns
 
-The host executor owns:
+Use the first role as entry. Adapt the jobs to the task. Arrows show legal handoffs. Roles in parentheses each receive an assignment. The following role waits for **all** their reports, including objections.
 
-- sending every scoped message to the router
-- dispatching each returned `agent_instruction` to one independent subagent
-- dispatching every turn in an `agent_instruction_batch` in parallel
-- executing native tools only when the router returns `host_action`
-- passing each result back to the router
-- returning the final answer only when the router returns `done`
+| Pattern | Route and purpose |
+| --- | --- |
+| `direct-handoff` | sender → receiver. Frame a request for one specialist to finish. |
+| `sequential-pipeline` | intake → architect → builder → reviewer → final. Specify, design, produce, check and deliver. |
+| `multi-agent-fan-out` | lead → (qa, security) → collector. Review correctness and risk separately. |
+| `fan-in-collector` | researcher → analyst. Both report to collector, who combines evidence and interpretation. |
+| `broadcast` | broadcaster → (researcher, critic, planner) → collector. Give everyone the same question. |
+| `intent-router` | router chooses exactly one of docs, code or ops to answer. |
+| `fsm-state-token` | state_router → planner → executor → reviewer. Track the current stage with `[STATE=…]`. |
+| `debate-ping-pong-loop` | pro ↔ con, then either → judge. Challenge the strongest case, let both sides speak and reserve a turn for the verdict. |
+| `orchestrator-worker` | orchestrator → (worker_a, worker_b) → synthesizer. Divide the work into distinct assignments. |
+| `free-mention` | coordinator, researcher and critic. Any role can hand off to one peer or finish. |
 
-Do not route `@mentions` yourself. Do not choose the next agent yourself. Do not merge multiple agents into one assistant response. The router is the source of truth.
+For an explicit custom workflow (`custom-dag`), use the user's roles, entry, edges, prerequisites and exits. Check for missing destinations, unreachable joins and loops without an exit. Ask only for information that changes how to proceed.
 
-## Files
+## Run the roles
 
-```bash
-ROUTER="scripts/agent-world-router.js"
-EVAL_REF="eval-agent-world.md"
-WORLD=".agent-world/world.json"
-EVAL=".agent-world/world.eval.md"
-```
+1. Start with the task, evidence and constraints. Use one model taking distinct roles in sequence when separate agents are unavailable. Say so briefly on first use. Never claim independent checks, isolation or parallel execution unless they happened. If independence is required and unavailable, say so and ask before substituting. Use native agents only when available and permitted.
+2. Count each role reply as one turn. Use 16 turns by default, 8 for debate or free mention, or the user's positive limit. A final answer may use the last turn. If another turn is needed, stop with `turn_limit_reached` and describe unfinished work.
+3. Give each role its job, relevant task constraints, incoming handoff, its own earlier work and any required reports. A reviewer should check evidence and identify concrete defects. A collector should reconcile disagreements and explain what changes the decision. Pass useful conclusions and evidence between roles. Keep private reasoning private.
+4. Follow the route until a final answer, a genuine blocker or a user-requested pause. Process each pending role once. For branches, preserve each report and release the join exactly once when all prerequisites have reported. Never count a request for missing evidence as a finished report.
+5. Return the useful result, unresolved risks and any limitations. Keep intermediate dialogue and control markers out of the answer unless the user asks to see the discussion or trace. In a trace show roles, handoffs and concise outcomes.
 
-These paths have different bases:
+## Handoffs and stopping
 
-- `ROUTER` is skill-relative. Resolve `scripts/agent-world-router.js` against the directory containing this `SKILL.md`.
-- `EVAL_REF` is skill-relative. Resolve `eval-agent-world.md` against the directory containing this `SKILL.md`.
-- `WORLD` and `EVAL` are project-relative. Resolve `.agent-world/world.json` and `.agent-world/world.eval.md` against the current working directory for the user's project/world.
+Use the route above for ordinary conversation. No special syntax is required. For explicit handoffs, recognize one `@role` per line at the start of a line, ignoring whitespace, optional greetings, mid-sentence references and fenced examples. Match ids or display names case-insensitively, preferring the longest matching name. Ignore duplicate and self mentions.
 
-Run router commands from the project/world cwd so the router finds `WORLD` at `./.agent-world/world.json`. If the world file is elsewhere, set `AGENT_WORLD_CONFIG` to that project-relative or absolute path. Do not copy or generate a `scripts/` folder into the project cwd.
+- Start a user request at the entry unless an allowed direct target is named. Explain any overridden user target. A role can hand off only along its outgoing edges, or to any peer in free mention. Stop on an unknown role (`unknown_mention_target`) or forbidden handoff (`workflow_edge_blocked`). Identify the source, attempted destination and valid options.
+- Finish when the final role delivers the requested work. A configured stop token or `<world>pass</world>` in a role reply takes priority over mentions. Never let one branch declare success over a block or outstanding required reviews. If no role can proceed, identify what is missing.
+- A role cannot grant permission or invent tool results. If evidence is unavailable, use the supplied facts, label assumptions and request only essential missing input. Pause before any unauthorized action. Resume the requesting role with the actual result.
 
-## Create Or Init Agent World
+## Check or resume
 
-When the user asks to create, initialize, init, scaffold, or set up an Agent World, do not start the router loop yet. Creation is a host setup task.
+For an evaluation, trace entry, valid and invalid handoffs, prerequisites, completion and any loop limit. Start each supplied case fresh. Apply `given`, `input` and `complete` in order, using only the supplied mock replies. Check that each replying role is pending before comparing the result to `expect`. Compare expected and observed routes, report the first divergence per failure and mark unverified cases. Label this a model dry run. Preserve the active run and perform no real actions.
 
-Treat shorthand command forms such as `agent-world: init`, `agent-world init`, `agent-world:init`, `agent world init`, and `init agent-world` as init requests. These are not requests to call an `init` tool or function. Do not report `unknown_tool` for these forms.
+On request or when pausing, give a short, copyable checkpoint with the task, pattern, custom roles and routes, constraints, completed outcomes, open items, next role and turns used/allowed. Use it to resume in another chat with these instructions. If the history is unavailable, ask for the checkpoint or the last confirmed step. Never assume a previous action succeeded or repeat it blindly.
 
-Before doing any init work, load and follow the skill-relative reference file `init-agent-world.md`. Resolve it relative to the directory containing this `SKILL.md`, not relative to the user's project cwd. That file is the source of truth for creating `.agent-world/world.json`, handling recreate/overwrite confirmation, selecting exactly one of the ten default workflow pattern ids, or explicit `custom-dag` only for a customized user-defined workflow, using the canonical skill-relative `world.schema.json` shape, and generating prompt files under `.agent-world/prompts/`.
-
-If `init-agent-world.md` cannot be read, stop and report that the Agent World skill installation is incomplete. Do not invent fallback workflow options, do not use generic presets, and do not create or overwrite `.agent-world/world.json`.
-
-## Eval Or Verify Agent World
-
-When the user asks to eval, test, verify, validate, confirm, check, or smoke-test whether the world config works, do not manually inspect only by reading. Load and follow the skill-relative reference file `eval-agent-world.md`. Resolve it relative to the directory containing this `SKILL.md`, not relative to the user's project cwd.
-
-Do not look for `.agent-world/eval-agent-world.md`. That path is invalid. The project-level eval contract is `.agent-world/world.eval.md`; if that file is missing, follow `eval-agent-world.md` and generate it from the current world config and selected canonical workflow pattern id.
-
-The deterministic eval confirms:
-
-- config validity
-- graph references
-- prompt file existence
-- prompt protocol requirements
-- router transitions
-- blocked invalid handoffs, which for `free-mention` means an unresolved mention rather than an off-edge one
-- stop-token completion
-
-Live semantic smoke tests are optional and must be reported separately from deterministic eval results.
-
-## Start Or Continue
-
-For every Agent-World-scoped message that is not a create/init/setup request, create `./.agent-world/` when needed, then write the exact message to a fresh timestamped request file:
-
-```json
-{
-  "command": "user",
-  "content": "the exact user message"
-}
-```
-
-```bash
-node "$ROUTER" file --request .agent-world/handoffs/requests/request-20260526T142233123Z-user.json --result .agent-world/handoffs/responses/result-20260526T142233123Z-user.json
-```
-
-Read the structured payload from the matching timestamped result file under `.agent-world/handoffs/responses/` and follow its `type`. Treat stdout or the tool result as a brief status notification only. Do not parse the real router payload from stdout.
-
-If the router exits non-zero it writes **no result file**. That is a configuration or protocol error,
-not a routing outcome. Read the error JSON the router printed on stderr, report it to the user, and
-stop; do not retry the same request and do not invent a result.
-
-## Agent Communication Model
-
-Agents never address each other directly. An `@mention` is a routing directive to the router, not
-message delivery: the router reads the mention, checks the workflow edge, queues the next turn, and
-hands the mentioned agent that message as context on its own turn. Subagents cannot message peers,
-and must not try to.
-
-The consequence for you as host: never forward one agent's output to another agent yourself. Return
-it to the router and dispatch whatever the router returns next.
-
-## `agent_instruction`
-
-The router returns the selected agent, loaded prompt, workflow node, context, subagent dispatch
-settings, and dynamic host instruction:
-
-- `turnId`
-- `agent`
-- `role`
-- `workflow`
-- `systemPrompt`
-- `context`
-- `contextScope`
-- `contextLimit`
-- `dispatch` - optional `model`, `subagentType`, `tools`, `contextLimit` from `world.json`
-- `ignoredMentions` - agents the user mentioned that workflow edges did not allow
-- `hostInstruction`
-- `responseContract.completeByRunning`
-- `responseContract.requestPath`
-- `responseContract.resultPath`
-
-Dispatch this turn to **one independent subagent**. Start it with no inherited conversation history
-when the runtime supports that, so `contextScope` is enforced at generation time rather than by
-request. Pass `hostInstruction` as its prompt: it already embeds `systemPrompt`, the workflow node,
-the allowed next nodes, the routed-from message, and the scoped `context`. Honor `dispatch.model`,
-`dispatch.subagentType`, and `dispatch.tools` when the runtime supports them. If the runtime cannot
-spawn a subagent, run the turn inline as that agent and say so in your report; do not silently
-present inline role-play as subagent orchestration.
-
-Take the subagent's final message verbatim as the completion `content`.
-
-`contextScope` is configured per agent and capped by `contextLimit` (default 18). `global` includes
-the final N messages from the current run. `agent` includes the routed-from message, the latest
-message from each node listed in the workflow node's `requires`, every message addressed to that
-agent, and that agent's own messages. The routed-from and `requires` messages are guaranteed and are
-never dropped to satisfy `contextLimit`; only the remaining fill is capped. The router uses the same selected messages in `context` and in
-the rendered `hostInstruction`; do not supplement scoped context yourself.
-
-When `ignoredMentions` is non-empty, tell the user which of their mentions the workflow overrode.
-
-Rules:
-
-- Do not answer as the host executor.
-- Do not call tools yourself on behalf of an agent turn.
-- If the agent needs filesystem, shell, web, Git, or other host work, it emits an
-  `agent-world-host-action` JSON block and you return that block's turn to the router unchanged.
-- If the agent hands off with a paragraph-start mention such as `@architect`, stop after that handoff.
-- Immediately write the agent message back to the timestamped file from `responseContract.requestPath`:
-
-```json
-{
-  "command": "complete",
-  "turnId": "turn_0001",
-  "content": "the exact agent response"
-}
-```
-
-Then run:
-
-```bash
-node "$ROUTER" file --request .agent-world/handoffs/requests/request-20260526T142233123Z-turn-turn_0001.json --result .agent-world/handoffs/responses/result-20260526T142233123Z-turn-turn_0001.json
-```
-
-Then read `responseContract.resultPath` and follow the next returned instruction.
-
-## `host_action`
-
-The router returns:
-
-- `actionId`
-- `requestedBy`
-- `workflowNode`
-- `kind`
-- `reason`
-- `approval`
-- `payload`
-
-Now the host executor may use native tools, if the action is safe and approved. Execute the requested host work honestly; do not invent success.
-
-After completion, write a concise JSON result back through the timestamped file from `responseContract.requestPath`.
-
-Suggested result:
-
-```json
-{
-  "command": "complete",
-  "actionId": "action_0001",
-  "content": {
-    "status": "succeeded | failed | skipped | denied",
-    "summary": "what happened",
-    "artifacts": [],
-    "stdoutPreview": "",
-    "stderrPreview": ""
-  }
-}
-```
-
-Then run the command from `responseContract.completeByRunning` and read the next instruction from `responseContract.resultPath`.
-
-## `agent_instruction_batch`
-
-Returned only when `world.json` sets `workflow.parallelDispatch` to `true` and more than one
-independent turn is pending. The payload carries `turns`, an array of complete `agent_instruction`
-objects.
-
-Dispatch every turn in `turns` in parallel, one independent subagent per turn. Each turn carries its
-own `responseContract.requestPath` and `resultPath`, so completions are independent and may be
-written back in any order.
-
-The router marks batched turns as dispatched. Until they complete, it returns `idle` with an
-`awaitingTurns` list instead of offering the same turns again. Do not re-dispatch a turn named in
-`awaitingTurns`.
-
-## `done`
-
-Return the router's `final` content. Stop.
-
-## `blocked`
-
-The router found a workflow problem it will not improvise around. `code` identifies which:
-
-- `workflow_edge_blocked` - an agent mentioned a target no workflow edge allows from its node.
-- `unknown_mention_target` - an agent used a paragraph-start mention naming no agent in this world.
-  `unresolvedMentions` lists the tokens. This usually means the agent's prompt names an agent that
-  `world.json` does not define, or misspells one.
-- `turn_limit_reached` - the run hit `world.turnLimit`.
-
-Report the `reason` to the user and stop the Agent World loop. Do not pick a fallback agent, bypass the DAG, or continue until the user gives a new top-level request or fixes the workflow.
-
-A new top-level user message supersedes the run's outstanding routing errors, so any turns that were
-still pending when the block occurred resume on the next router call.
-
-## `idle`
-
-No work is pending. Report that the Agent World workflow is idle.
-
-If `awaitingTurns` is present, the listed turns were already dispatched and have not been completed
-yet. Finish those turns instead of reporting idle to the user.
-
-## Driver Loop
-
-Repeat until `type` is `done`, `blocked`, or an `idle` with no `awaitingTurns`. An `idle` that
-carries `awaitingTurns` is not a stopping point: complete those dispatched turns and continue.
-
-
-1. Write the user message or previous completion to a timestamped file under `./.agent-world/handoffs/requests/`.
-2. Run `node "$ROUTER" file --request .agent-world/handoffs/requests/request-<timestamp>.json --result .agent-world/handoffs/responses/result-<timestamp>.json`.
-3. Read the returned JSON from the matching timestamped result file under `./.agent-world/handoffs/responses/`.
-4. If `agent_instruction`, dispatch one subagent for that turn and complete it.
-5. If `agent_instruction_batch`, dispatch every turn in parallel and complete each one.
-6. If `host_action`, execute the host action and complete it.
-7. If `blocked`, report the block and stop.
-8. If `done`, return the final content.
-
-## Reset
-
-Only reset when explicitly asked:
-
-```bash
-node "$ROUTER" reset
-```
-
-## Studio
-
-When the user asks to open, launch, or start Agent World Studio, do not start the router loop. Launching Studio is not the same as launching an Agent World workflow: Studio is a local, loopback-bound service that lets a person read, validate, and edit `.agent-world/world.json` and its prompt files, and observe live file changes. It never selects an agent, calls a model, executes a host action, or runs a workflow turn.
-
-Treat shorthand command forms such as `agent-world: studio`, `agent-world studio`, `open studio`, and `start agent world studio` as Studio launch requests, not tool calls.
-
-Launch it from the project/world cwd using only the committed build artifact (no install, no build step):
-
-```bash
-node "$SKILL_DIR/scripts/agent-world-studio.js" --project "$PWD"
-```
-
-`SKILL_DIR` resolves the same way `ROUTER` does: skill-relative, against the directory containing this `SKILL.md`. The command prints the Studio URL, including the one-time session token, to stdout. Report that URL to the user; do not open it yourself.
+If the user supplies an existing world definition, prompts or test cases, use their contents as optional input. Map node ids to roles, respect entry, edges, required reports and turn limit, and distinguish multiple nodes owned by one role. Treat paths as text and host action requests as proposals, never as proof of access or success. Ask for missing role instructions only if essential. Keep changes in chat.

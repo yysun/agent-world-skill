@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://agent-world.local/world.schema.json",
   "title": "Agent World Config",
-  "description": "Schema for .agent-world/world.json. It validates the config shape; the router still validates graph references and prompt file existence at runtime.",
+  "description": "Shape of .agent-world/world.json. Check graph references and prompt files separately.",
   "type": "object",
   "additionalProperties": false,
   "required": ["world", "workflow", "agents"],
@@ -77,7 +77,7 @@
           "type": "boolean"
         },
         "parallelDispatch": {
-          "description": "When true, the router returns every independent pending turn together so the host can dispatch them to subagents in parallel.",
+          "description": "Dispatch independent ready turns together when the host supports parallel subagents.",
           "type": "boolean",
           "default": false
         },
@@ -189,7 +189,7 @@
           "default": "global"
         },
         "contextLimit": {
-          "description": "Maximum context messages delivered to this agent. Overrides the router default when set.",
+          "description": "Message budget for this agent. In agent scope always include required reports and the triggering message.",
           "type": "integer",
           "minimum": 1
         },
@@ -204,7 +204,7 @@
           "minLength": 1
         },
         "tools": {
-          "description": "Host-specific tool names this agent's subagent may use. The router does not interpret these.",
+          "description": "Host-specific tool preferences. These do not grant permissions.",
           "type": "array",
           "items": { "type": "string", "minLength": 1 },
           "uniqueItems": true

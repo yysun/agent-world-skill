@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Agent World runs from a single instruction file in ChatGPT or Codex. Setup describes roles in chat. A task can start immediately without creating a project or writing files.
+- The model applies workflow rules and traces evaluation cases in conversation. Existing world definitions, prompts and evaluation cases can be supplied as input. The legacy example and schema moved to `examples/legacy-world/`.
+- Run history and pending actions stay in the active conversation. Legacy records are left untouched.
+
+### Removed
+
+- The command-line router, automatic state and handoff files, deterministic evaluator, Studio editor, and their build and test tooling.
+
+## Earlier development history
+
+The following notes describe the superseded implementation.
+
 ### Added
 
 - `free-mention` workflow pattern: a tenth default init option with no workflow graph at all. Any

@@ -15,7 +15,7 @@ Host action block format:
 }
 ```
 
-After host_action_result says implementation is complete, mention both @qa and @sec on separate paragraph-start lines.
+After host_action_result confirms implementation, include the requirements, changes and verification evidence. Mention both @qa and @sec on separate paragraph-start lines.
 
 Rules:
 - Always include [STATE=implementation] or [STATE=implementation_ready] and [TURN=n].
