@@ -1,39 +1,74 @@
 # Agent World
 
-Run a team of named roles in a ChatGPT conversation. One [SKILL.md](skills/agent-world/SKILL.md) contains all ten patterns, the handoff rules and the evaluation procedure. Setup and execution happen in chat. No local folder, generated configuration, code execution or separate API account is required.
+Run a debate, split a review across specialists, or send a rejected draft back to its writer. Agent World coordinates the roles in one ChatGPT or Codex conversation and gives you the result.
 
-## Start in ChatGPT web
+The entire skill is [one Markdown file](skills/agent-world/SKILL.md). It needs no local project, scripts, `world.json`, or separate API key.
 
-Open [SKILL.md](skills/agent-world/SKILL.md) and copy from the `# Agent World` heading to the end. Paste it into a chat followed by your task. To reuse the instructions across chats, add them under **Project settings → Instructions** in a [ChatGPT project](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
+## Try it in ChatGPT web
 
-If your workspace has [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), you can also use **Plugins → Skills → Add → Create with editor**. Name it `agent-world` and use the description and instructions in the file. In Codex, install the [agent-world folder](skills/agent-world/) and invoke `$agent-world`.
+1. Open the [plain-text instructions](https://raw.githubusercontent.com/yysun/agent-world-skill/main/skills/agent-world/SKILL.md). Copy from the `# Agent World` heading to the end.
+2. Paste the instructions into a new chat and add the request below in the same message. You can skip `init` when you already have a task.
 
-## Run with native subagents
+> Agent World, use native subagents to review this draft. The writer must submit “All customers can export now.” The only confirmed fact is that beta testers can export CSV. Have a reviewer check the claim, send rejected copy back to the writer, and review the revision. A final editor may return only approved copy. Show a short turn trace. If native agents are unavailable, stop.
 
-Ask for [subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) explicitly in a supported chat. Availability depends on the host and mode. Try this after supplying the instructions.
+In our [ChatGPT web test](.docs/done/2026/12/12/native-subagent-workflows.md), the reviewer caught two problems. The draft overstated who had access and omitted the export format. The same writer and reviewer took a second turn. The editor returned **“Beta testers can export CSV.”**
 
-> Agent World, use native subagents to debate mandatory registration before checkout. We have no conversion data. Have pro respond to con before the judge rules. Show the turn trace. If native agents are unavailable, stop.
+```mermaid
+flowchart LR
+    W[Writer] -->|Draft| R[Reviewer]
+    R -->|Reject with feedback| W
+    R -->|Approve current draft| E[Final editor]
+    E --> A[Approved copy]
+```
 
-The parent coordinates the run. Each role gets a subagent when its first turn is ready. Pro returns to the same thread for the rebuttal where supported. The judge receives both sides. Independent reviews run concurrently when capacity allows. Each additional agent turn uses model capacity.
+### Reuse the skill
 
-If delegation is unavailable, the skill discloses the limitation and runs the roles in sequence in the main chat. If you require native execution, it pauses instead. Check the host’s agent activity to verify delegation. Role names in a transcript alone prove nothing about how the work ran.
-
-In a ChatGPT web trial with these instructions, Instant reported no native agents. GPT-6.2 Sol Medium completed a debate, a two-reviewer workflow and a revision loop. When the first combined request stopped after the debate, we ran the remaining workflows separately and clarified how to track several tasks. A follow-up request completed two workflows in order. Both reviewers were dispatched before waiting. Their exact execution overlap was unverified.
-
-## Work across turns
-
-| Ask | What happens |
+| Where | Setup |
 | --- | --- |
-| `Agent World init` | Choose from ten patterns. The setup stays in the conversation. |
-| `Agent World init multi-agent-fan-out` | Define a lead, QA, security and a collector. Wait for the task. |
-| `Review our plan to email a receipt after checkout. Pause after QA.` | The lead assigns reviews. QA reports and the run pauses with a checkpoint. |
-| `Evaluate this workflow.` | Trace the handoffs and possible failures without advancing the active task. |
-| `Continue.` | Complete the remaining reviews and return one combined answer. |
-| `Give me a checkpoint.` | Copy the current task, decisions and remaining work into another chat with the same instructions. |
-| `Reset the run.` | Clear the active task and its progress. Keep the roles. |
+| [ChatGPT project](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) | Paste the same instruction body into **Project settings → Instructions**. |
+| [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | If available, open **Plugins → Skills → Add → Create with editor**. Use the name, description and instructions from [SKILL.md](skills/agent-world/SKILL.md). |
+| [Codex](https://learn.chatgpt.com/docs/build-skills) | Install the [agent-world folder](skills/agent-world/) and invoke `$agent-world` followed by your task. |
+
+## Choose a workflow
+
+Describe your goal and Agent World will pick a pattern. To choose yourself, say `Agent World init` or name a pattern directly.
+
+| When you want to… | Pattern |
+| --- | --- |
+| Hand a brief to one specialist | `direct-handoff` |
+| Move from intake through design, implementation and review | `sequential-pipeline` |
+| Get separate QA and security reviews before one verdict | `multi-agent-fan-out` |
+| Combine a researcher’s evidence with an analyst’s interpretation | `fan-in-collector` |
+| Ask a researcher, critic and planner the same question | `broadcast` |
+| Route a request to one of several specialists | `intent-router` |
+| Track an explicit stage through planning, execution and review | `fsm-state-token` |
+| Hear both sides and get a judge’s decision | `debate-ping-pong-loop` |
+| Split a task into distinct assignments and combine the results | `orchestrator-worker` |
+| Let each role choose the next speaker | `free-mention` |
+
+For a custom workflow, describe the roles, who goes first, allowed handoffs and what counts as finished. The revision loop above is one example.
+
+## Check how the work ran
+
+Ask for **native subagents** and a **turn trace**. The parent chat coordinates each role, reuses its thread when supported and waits for all required reports. An objection counts as a report. A missing reply keeps the review open.
+
+Check the [Subagents panel](https://learn.chatgpt.com/docs/agent-configuration/subagents) for actual threads. If delegation is unavailable, Agent World discloses that one model will perform the roles sequentially. If you require native agents, it pauses instead.
+
+On December 12, 2026, GPT-6.2 Sol Medium completed five workflows across four requests in ChatGPT web. The panel showed **16 threads** and the traces reported **19 role turns**. Instant reported no native agents in that session. We verified that the collector waited for both reviewers. Their exact execution overlap remains unverified. The [test record](.docs/done/2026/12/12/native-subagent-workflows.md) includes the initial incomplete run and the follow-up test.
+
+## Pause, resume or check a run
+
+| Ask | Result |
+| --- | --- |
+| `Pause after the first review.` | Get a copyable checkpoint with the current draft, decisions, pending roles and turns remaining. |
+| `Continue.` | Resume pending work. In a new chat, supply the instructions and checkpoint to start fresh threads. |
+| `Evaluate this workflow.` | Trace handoffs, blocked paths and turn limits without starting agents or changing the live run. |
+| `Reset the run.` | Clear progress and keep the roles. |
+
+Each role reply counts as one turn. The default limit is 16 turns, or 8 for debate and free mention. You can set a different limit. Reaching it never implies approval.
 
 ## Existing worlds
 
-You can paste an existing `world.json`, relevant prompts or evaluation cases into chat. The skill uses the content you supply. It does not search your machine, create a `.agent-world/` folder or write changes back. The [legacy example](examples/legacy-world/world.example.json), [prompts](examples/legacy-world/prompts/) and [schema](examples/legacy-world/world.schema.json) are optional reference material outside the skill.
+Paste an existing `world.json`, relevant prompts or test cases into chat. Agent World uses the supplied text and keeps changes in the conversation. The [legacy example](examples/legacy-world/world.example.json), [prompts](examples/legacy-world/prompts/) and [schema](examples/legacy-world/world.schema.json) are optional references.
 
-Routing and dry runs rely on model judgment. A dry run cannot serve as a deterministic test gate. Studio, the command-line tools and automatic disk recovery have been retired. Earlier plans and test records under `.docs/` are historical.
+Studio, the command-line router and automatic disk recovery have been retired. Routing and dry runs rely on model judgment. Use a separate automated check where a release requires deterministic enforcement.
