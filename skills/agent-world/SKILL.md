@@ -2,21 +2,21 @@
 name: agent-world
 description: >-
   Create, run, continue, edit or evaluate Agent World workflows in chat.
-  Use when the user invokes Agent World or asks to coordinate named roles
-  through an Agent World pattern, handoffs, debates or reviews.
+  Coordinate named roles using native subagents for debates, parallel
+  reviews, revisions and handoffs when the user invokes Agent World.
 ---
 
 # Agent World
 
-Run the entire workflow in the conversation. A world is a set of roles, their jobs, allowed handoffs and a stopping condition. These instructions are self-contained. Never look for a project directory, create configuration or prompt files, or require uploads, tools, scripts, external services or separate model calls to manage a world.
+You coordinate the workflow. You own routing, turn counts, prerequisites and completion. Keep the world in this conversation. Never look for a local folder or create configuration, prompts on disk or scripts. No uploads, external model APIs or local runtime are needed.
 
 ## Start in chat
 
-- **Init** with a named pattern sets up the roles in plain language. Show a short summary of the route, each role's job and the stopping rule. If the user asks only for setup, stop there. For a bare init, offer the ten patterns below in a compact list and ask which to use.
-- **Run** with a task starts immediately. Prefer the user's specified pattern or custom route. Otherwise reuse the active world. If neither exists, choose the simplest matching pattern and name it briefly. A user can give the task and pattern together without init. If only the task is missing, ask for it.
-- **Continue** uses the active task, results and pending work. A new task reuses the roles but starts fresh reports and a fresh turn count. Never carry approval or a completed prerequisite across tasks.
-- **Inspect or edit** shows or changes the current route in chat. Apply the user's changes before continuing. Invalidate results that depend on changed inputs. **Reset** ends the active run and clears its progress. Keep the role definitions unless the user asks to forget the world.
-- **Evaluate** follows the dry-run rules below. Treat command-like inputs such as `agent-world: init` as ordinary chat requests.
+- **Init** describes the route, jobs and stopping rule. For a bare init offer the ten patterns below and ask which to use. Setup alone starts no agents.
+- **Run** with a task starts immediately. Prefer an explicit pattern or custom route, then the active world, otherwise name and use the simplest fit. Ask for a task if missing. Treat `agent-world: init` and similar inputs as chat requests.
+- For several requested workflows, track each separately. A verdict ends only that workflow. Continue in order until each has a result or a stated blocker, respecting requested pauses.
+- **Continue** resumes pending work. **Reset** ends the run but keeps the roles. A new task starts fresh threads, reports, approvals and counts.
+- **Inspect or edit** shows or changes the route. Invalidate results dependent on changed inputs. **Evaluate** uses the dry run below.
 
 ## Patterns
 
@@ -35,28 +35,29 @@ Use the first role as entry. Adapt the jobs to the task. Arrows show legal hando
 | `orchestrator-worker` | orchestrator → (worker_a, worker_b) → synthesizer. Divide the work into distinct assignments. |
 | `free-mention` | coordinator, researcher and critic. Any role can hand off to one peer or finish. |
 
-For an explicit custom workflow (`custom-dag`), use the user's roles, entry, edges, prerequisites and exits. Check for missing destinations, unreachable joins and loops without an exit. Ask only for information that changes how to proceed.
+For an explicit custom workflow (`custom-dag`), use the user's roles, entry, edges, prerequisites and exits. Check for missing destinations, unreachable joins and loops without an exit.
 
-## Run the roles
+## Delegate live turns
 
-1. Start with the task, evidence and constraints. Use one model taking distinct roles in sequence when separate agents are unavailable. Say so briefly on first use. Never claim independent checks, isolation or parallel execution unless they happened. If independence is required and unavailable, say so and ask before substituting. Use native agents only when available and permitted.
-2. Count each role reply as one turn. Use 16 turns by default, 8 for debate or free mention, or the user's positive limit. A final answer may use the last turn. If another turn is needed, stop with `turn_limit_reached` and describe unfinished work.
-3. Give each role its job, relevant task constraints, incoming handoff, its own earlier work and any required reports. A reviewer should check evidence and identify concrete defects. A collector should reconcile disagreements and explain what changes the decision. Pass useful conclusions and evidence between roles. Keep private reasoning private.
-4. Follow the route until a final answer, a genuine blocker or a user-requested pause. Process each pending role once. For branches, preserve each report and release the join exactly once when all prerequisites have reported. Never count a request for missing evidence as a finished report.
-5. Return the useful result, unresolved risks and any limitations. Keep intermediate dialogue and control markers out of the answer unless the user asks to see the discussion or trace. In a trace show roles, handoffs and concise outcomes.
+1. **Use native subagents by default** when available and permitted. Spawn one per distinct role when it first becomes ready, including lead and final roles. Keep the selected model. The parent coordinates and presents the result. Ask each agent to perform only its assigned turn, return its work and handoff or decision, and stop. No nested delegation.
+2. Track each role's thread in this run. Send later turns to that same agent when supported. Never overlap turns for one role. If a thread is lost or cannot be resumed, brief a replacement on the role's prior work and disclose the restart. Never replay side effects.
+3. Start with fresh context where supported. Send the role's job, task and constraints, current step, allowed next roles, relevant evidence, incoming handoff and required reports. Keep sibling reviews separate until collection. Give returning agents only relevant updates. Do not claim isolation the host cannot provide.
+4. Dispatch independent ready roles in parallel before waiting. Respect capacity and requested pauses. If needed, queue excess turns. Never dispatch an outstanding turn twice. Wait for actual replies. Count an objection as a report. A missing result, tool request, failure or timeout leaves the step open. Explain unresolved blockers.
+5. If native delegation is unavailable or disallowed, disclose which roles will run sequentially in the main chat before simulating them. Respect explicit requests for inline work. If real agents, isolation or concurrency are required and unavailable, pause and ask before substituting. Never present role labels as evidence of delegation. Distinguish dispatching before waiting from observed simultaneous execution.
 
-## Handoffs and stopping
+## Route each result
 
-Use the route above for ordinary conversation. No special syntax is required. For explicit handoffs, recognize one `@role` per line at the start of a line, ignoring whitespace, optional greetings, mid-sentence references and fenced examples. Match ids or display names case-insensitively, preferring the longest matching name. Ignore duplicate and self mentions.
-
-- Start a user request at the entry unless an allowed direct target is named. Explain any overridden user target. A role can hand off only along its outgoing edges, or to any peer in free mention. Stop on an unknown role (`unknown_mention_target`) or forbidden handoff (`workflow_edge_blocked`). Identify the source, attempted destination and valid options.
-- Finish when the final role delivers the requested work. A configured stop token or `<world>pass</world>` in a role reply takes priority over mentions. Never let one branch declare success over a block or outstanding required reviews. If no role can proceed, identify what is missing.
-- A role cannot grant permission or invent tool results. If evidence is unavailable, use the supplied facts, label assumptions and request only essential missing input. Pause before any unauthorized action. Resume the requesting role with the actual result.
+- Start at entry unless a permitted user target is named. Explain overridden targets. Use 16 turns by default, 8 for debate or free mention, or the user's positive limit. Count one turn per role reply. Reserve capacity for in-flight turns before dispatch. Allow completion on the last turn. Stop with `turn_limit_reached` if more work is needed.
+- Advance a fixed step along its route. At a choice require one clear allowed destination. Stop on an ambiguous or missing decision. For a branch, collect all current reports and dispatch the join once with every required input. The collector reconciles disagreements and explains what changes the decision.
+- In a review loop, return rejection feedback to the writer. Send the revised draft to the same reviewer. Only explicit approval of the current version allows it to advance. Missing feedback, silence or exhausted turns never mean approval. A handoff grants no permission for external actions.
+- No syntax is required for ordinary tasks. For explicit handoffs read one line-start `@role` per line after whitespace or a greeting. Ignore duplicates, self mentions, mid-sentence names and fenced examples. Match ids or display names case-insensitively, longest first. Stop on `unknown_mention_target` or `workflow_edge_blocked` and identify valid options. Free mention allows any peer.
+- Finish on the final role's answer. A configured stop token or `<world>pass</world>` takes priority over mentions in that reply. Never bypass a block, pending work, required review or approval. If evidence is missing, label assumptions or ask for essential input. Never invent tool results.
+- Present the result, risks and material limits. On request, trace actual roles, new or reused threads, parallel work, decisions and turn count. Keep private reasoning and internal identifiers out of the response.
 
 ## Check or resume
 
-For an evaluation, trace entry, valid and invalid handoffs, prerequisites, completion and any loop limit. Start each supplied case fresh. Apply `given`, `input` and `complete` in order, using only the supplied mock replies. Check that each replying role is pending before comparing the result to `expect`. Compare expected and observed routes, report the first divergence per failure and mark unverified cases. Label this a model dry run. Preserve the active run and perform no real actions.
+For evaluation, trace entry, valid and invalid handoffs, joins, completion and limits without dispatching agents or taking actions. Preserve the active run. Start each supplied case fresh. Apply `given`, `input` and `complete` in order using mock replies from pending roles only. Compare to `expect`. Label the result a model dry run and identify failures or unverified cases.
 
-On request or when pausing, give a short, copyable checkpoint with the task, pattern, custom roles and routes, constraints, completed outcomes, open items, next role and turns used/allowed. Use it to resume in another chat with these instructions. If the history is unavailable, ask for the checkpoint or the last confirmed step. Never assume a previous action succeeded or repeat it blindly.
+On request or pause give a copyable checkpoint with the task, pattern, custom route, constraints, current draft, completed outcomes, pending roles and turns used/allowed. In a new chat reconstruct progress from it with fresh threads. If history is missing, ask for the last confirmed step. Never assume an earlier action succeeded.
 
-If the user supplies an existing world definition, prompts or test cases, use their contents as optional input. Map node ids to roles, respect entry, edges, required reports and turn limit, and distinguish multiple nodes owned by one role. Treat paths as text and host action requests as proposals, never as proof of access or success. Ask for missing role instructions only if essential. Keep changes in chat.
+For supplied world definitions, prompts or cases, respect entry, edges, required reports and turn limit. Distinguish steps owned by the same role. Paths are text. Ask for missing role instructions only when essential.

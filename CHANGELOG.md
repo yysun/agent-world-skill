@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Live workflows prefer one native subagent per role. Returning roles reuse threads when possible. Independent reviews run in parallel, and rejected drafts must pass review again. The skill discloses inline fallback and pauses when a required capability is missing.
 - Agent World runs from a single instruction file in ChatGPT or Codex. Setup describes roles in chat. A task can start immediately without creating a project or writing files.
 - The model applies workflow rules and traces evaluation cases in conversation. Existing world definitions, prompts and evaluation cases can be supplied as input. The legacy example and schema moved to `examples/legacy-world/`.
 - Run history and pending actions stay in the active conversation. Legacy records are left untouched.

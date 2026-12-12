@@ -8,11 +8,17 @@ Open [SKILL.md](skills/agent-world/SKILL.md) and copy from the `# Agent World` h
 
 If your workspace has [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), you can also use **Plugins → Skills → Add → Create with editor**. Name it `agent-world` and use the description and instructions in the file. In Codex, install the [agent-world folder](skills/agent-world/) and invoke `$agent-world`.
 
-Try one message.
+## Run with native subagents
 
-> Agent World, run a debate about whether we should make registration mandatory before checkout. We want fewer abandoned carts, and we have no conversion data yet. Give me the verdict and one experiment that could change it.
+Ask for [subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) explicitly in a supported chat. Availability depends on the host and mode. Try this after supplying the instructions.
 
-The pro and con roles argue the decision. The judge weighs both cases and proposes a test. Without independent agents, the same model performs each role in sequence. Agreement between roles adds no independent evidence.
+> Agent World, use native subagents to debate mandatory registration before checkout. We have no conversion data. Have pro respond to con before the judge rules. Show the turn trace. If native agents are unavailable, stop.
+
+The parent coordinates the run. Each role gets a subagent when its first turn is ready. Pro returns to the same thread for the rebuttal where supported. The judge receives both sides. Independent reviews run concurrently when capacity allows. Each additional agent turn uses model capacity.
+
+If delegation is unavailable, the skill discloses the limitation and runs the roles in sequence in the main chat. If you require native execution, it pauses instead. Check the host’s agent activity to verify delegation. Role names in a transcript alone prove nothing about how the work ran.
+
+In a ChatGPT web trial with these instructions, Instant reported no native agents. GPT-6.2 Sol Medium completed a debate, a two-reviewer workflow and a revision loop. When the first combined request stopped after the debate, we ran the remaining workflows separately and clarified how to track several tasks. A follow-up request completed two workflows in order. Both reviewers were dispatched before waiting. Their exact execution overlap was unverified.
 
 ## Work across turns
 
