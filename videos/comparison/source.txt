@@ -1,0 +1,491 @@
+# Agent World in ChatGPT · A beginner’s guide
+
+**Recording script · English narration and matching English captions · About 14 minutes 45 seconds**
+
+## Follow along
+
+Open [ChatGPT](https://chatgpt.com/) and keep this page beside it. If you already have Agent World, skip to [the first example at 02:00](#at-0200). Otherwise, open the [instructions to copy during setup](../examples/Agent-World.txt) in another tab.
+
+Start a **new chat for every example**, including each practice task. Type `@agent`, choose **agent world** under **Skills**, then paste the example’s entire prompt and click **Send**. Pause whenever you need time to try it. You can start with any example.
+
+| I want to… | Jump to |
+| --- | --- |
+| Find a specialist | [02:00 · Write an invitation](#at-0200), or [07:00 · Choose the right helper](#at-0700) |
+| Make a plan | [04:00 · Plan dinner](#at-0400), or [09:15 · Build a weekend itinerary](#at-0915) |
+| Check a plan or compare choices | [04:45 · Review a trip](#at-0445), or [05:30 · Compare destinations](#at-0530) |
+| Hear different opinions | [06:15 · Ask about a pet](#at-0615), or [08:30 · Hear a debate](#at-0830) |
+| Track progress or fix a draft | [07:45 · Clean a list](#at-0745), or [10:45 · Review an announcement](#at-1045) |
+| Let the helpers decide what to investigate | [10:00 · Explore restaurant complaints](#at-1000) |
+| Try it myself | [03:15 · Write a prompt](#at-0315), [11:30 · Practice](#at-1130), or [13:45 · Get unstuck](#at-1345) |
+
+<a id="at-0000"></a>
+
+## 00:00 · What is Agent World?
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 00:00–00:12 | Show a family’s day plan. Reveal **$60 to spend**, **Museum $36**, **Travel $10**, **Picnic $18** and **Forecast · Rain all day**. Hold for two seconds. | You’ve got sixty dollars for a family day out. Can you spot the two problems with this plan? |
+| 00:12–00:23 | Circle the picnic. Add up the three costs and highlight **$64** beside the limit. | The forecast says rain all day. Even if the sun comes out, you’re still four dollars over budget. |
+| 00:23–00:36 | Show the selected **agent world** skill and the family plan in one ChatGPT message. Zoom in on “check the money” and “check the weather.” | I gave that plan to Agent World. It’s a skill you save once in ChatGPT. It brings several AI helpers together in one chat. |
+| 00:36–00:48 | Use chat 03. Show the lead, the two reviews and the final helper. Trace both findings into the recommendation. | One helper split the job. Two checked costs and weather separately. A fourth used both reports. I never had to copy answers between chats. |
+| 00:48–01:00 | Swap **$18 picnic** for **$14 packed lunch**. Show **$60 total**. Keep **Check indoor seating and food rules** visible. | Pack a fourteen-dollar lunch and eat inside the museum. That fits our budget. We still need to check whether we can eat there. |
+
+<a id="at-0100"></a>
+
+## 01:00 · Set up Agent World once
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 01:00–01:10 | In ChatGPT on the web, open **Plugins → Skills → Installed**. Point to the shortcut **Already installed? Skip to 02:00**. | That teamwork is a workflow. To try one, open Plugins and choose Skills. Already installed? Skip to the invitation. |
+| 01:10–01:21 | Show **Shared with me**. If Agent World appears there, point to **… → Install**. Show **Installed it? Skip to 01:48**. | If someone shared Agent World with you, choose Install from its menu. Once installed, skip the editor. |
+| 01:21–01:34 | Choose **Add → Create with editor**. Copy the name and description from the setup card below into their fields. | Choose Add, then Create with editor. Copy the name and short description from the setup card. You only need to do this once. |
+| 01:34–01:48 | Open the linked text file. Select and copy the entire text. Paste into the instructions field. Save and complete the installation if prompted. | Open the instructions linked below. Read them, then copy all the text into the instructions box. Save the skill and follow any installation prompt. |
+| 01:48–02:00 | Show **Installed** and point to Agent World. Hold on the name. Show the help link if Skills is missing. | Check that Agent World appears under Installed. If Skills is missing, open the access guide below or ask your workspace administrator. |
+
+### Setup card
+
+- **Name** — `agent-world`
+- **Description** — Coordinate AI assistants in ChatGPT to write, review, compare options and revise work when I ask for Agent World.
+- **Instructions** — Copy the full contents of [Agent-World.txt](../examples/Agent-World.txt), beginning with `# Agent World`. If the file opens on GitHub, use **Raw** to see just the text.
+
+Keep this card for setup. The examples below each need only the selected skill and one prompt. See [OpenAI’s guide to installing skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) for access and installation options.
+
+<a id="at-0200"></a>
+
+## 02:00 · Chat 01 · Write a birthday invitation
+
+**Use this when you know who should finish the task.** One helper gathers the details and a writer turns them into an invitation.
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 02:00–02:12 | Click **New chat**. Show the model picker and **6.2 Sol Medium** used in the earlier test. | Start a new chat. I’m using Medium. It let ChatGPT give each assistant a separate job in our test. Your choices may look different. |
+| 02:12–02:24 | Type `@agent` slowly. Under **Skills**, click **agent world**. Zoom in on the selected skill beside the cursor. | Type the at sign followed by the word agent. Choose Agent World under Skills. Here the name appears as two words. |
+| 02:24–02:37 | Expand **Copy the invitation prompt**. Copy the whole block. Paste after the selected skill. Point to **Saturday**, **3 pm** and **Oak Park**. | A prompt is the message you give ChatGPT. Copy this one and paste it beside the skill. Pause here if you’d like to try it. |
+| 02:37–02:48 | Highlight the last line. Click **Send**. Show the first assistant starting. Label the selected name **agent world** and the saved name **agent-world**. | ChatGPT calls these helpers subagents. The last line asks for a separate assistant for each job. Click Send. |
+| 02:48–03:01 | Open **Subagents**. Point to the organizer and writer. Show each status changing to **Done** if visible. | Open Subagents. The organizer collects the details and the writer uses them. Wait for Done beside both names. If either stops early, check why. |
+| 03:01–03:15 | Hold on the actual invitation. Highlight the day, time and place. Count the words. Show **Check before sharing**. | Your invitation may sound different from mine. Does it say Saturday at three, at Oak Park? Is it under twenty words? Those are the checks that matter. |
+
+<details>
+<summary>Copy the invitation prompt</summary>
+
+```text
+Write a friendly birthday invitation for Saturday at 3 pm in Oak Park.
+Have an organizer give the details to a writer. Show who did what,
+then give me the invitation in fewer than 20 words. Don’t send it.
+
+Use direct-handoff with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0315"></a>
+
+## 03:15 · Write a prompt of your own
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 03:15–03:26 | Keep the invitation visible. Highlight **Goal** and the first sentence. | Start with your goal. What do you need, and what facts should the helpers use? Here, it’s an invitation with a time and place. |
+| 03:26–03:37 | Highlight **Roles** over organizer and writer. Draw an arrow labeled **Order** between them. | Next, name the jobs. Say who goes first and who needs their work. Our organizer gives the details to the writer. |
+| 03:37–03:48 | Highlight **Result** over “fewer than 20 words.” Change birthday to picnic and Saturday to Sunday on the example card. | Finally, say what a useful answer looks like. Try changing just the occasion and the day. You can leave the last line alone. |
+| 03:48–04:00 | Show the fill-in card. Point to the workflow name on the last line. Keep this as a writing exercise without sending a second task. | The last line picks a workflow. You can skip the name when writing your own prompt. Just describe the jobs in everyday language. |
+
+**Your turn.** Fill in the four blanks with your own details.
+
+> I want to [goal]. Ask [helpers] to work together. Have them [steps in order]. Give me [result].
+
+**Example** — “I want to invite my neighbors to a picnic on Sunday at noon in Oak Park. Ask an organizer to check the details, then have a writer turn them into a two-sentence invitation.”
+
+<a id="at-0400"></a>
+
+## 04:00 · Chat 02 · Plan a dinner party
+
+**Use this when each step depends on the previous one.** The shopping list depends on the menu.
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 04:00–04:10 | **New chat → `@agent` → agent world**. Show six place settings and the vegetarian requirement. | We’re cooking for six, and two guests are vegetarian. Let’s plan one dinner everyone can share. |
+| 04:10–04:21 | Paste the dinner prompt. Highlight “one vegetarian main dish.” Click **Send**. | Tell the team what matters before it chooses a dish. Once there’s a menu, the next helper can make a shopping list. |
+| 04:21–04:33 | Open **Subagents**. Show the menu, then the list, then the review. Keep the final plan visible. | Each helper needs the previous answer. If the menu changes, the shopping list needs to change too. That’s why the order matters. |
+| 04:33–04:45 | Match an ingredient in the chosen dish to the shopping list. Highlight the quantity for six. | Choose one ingredient and find it on the list. Did the team include enough for six people? Check that the whole meal is vegetarian. |
+
+<details>
+<summary>Copy the dinner prompt</summary>
+
+```text
+Plan dinner for six. Two guests are vegetarian.
+Have one helper list our needs, a planner choose one vegetarian main dish
+for everyone, and a shopper list ingredients and quantities.
+Ask a reviewer to check the list against the dish and serving count.
+Have an editor give me the menu and checked list. Show the steps in order.
+
+Use sequential-pipeline with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0445"></a>
+
+## 04:45 · Chat 03 · Check a family day out
+
+**Use this when you want different people to check different risks.** Each reviewer gets a separate question.
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 04:45–04:55 | **New chat → `@agent` → agent world**. Return to the rainy picnic from the opening. | Open a new chat. Type the at sign, then “agent.” Select Agent World and copy the day-out prompt. |
+| 04:55–05:06 | Paste the day-out prompt. Highlight the two assignments. Click **Send**. | Paste it and click Send. One helper checks our sixty-dollar budget. Another checks whether our picnic works in the rain. |
+| 05:06–05:18 | Open **Subagents**. Match the two reviews with their questions. Show $36 + $18 + $10 = $64. | The first reviewer should catch that we’re four dollars over budget. The second should flag the outdoor lunch. Fixing just one leaves a problem. |
+| 05:18–05:30 | Reveal **$36 + $10 + $14 = $60**. Underline the assumptions about indoor seating and outside food. | The museum and travel cost forty-six dollars. That leaves fourteen for lunch. Does the museum have indoor seating and allow outside food? |
+
+<details>
+<summary>Copy the day-out prompt</summary>
+
+```text
+Check our family day out. Our limit is $60. The museum costs $36,
+a picnic costs $18 and travel costs $10. Rain is forecast all day.
+Have a lead ask one reviewer to check the money and another to check
+the weather plan independently. Have a final helper wait for both.
+Show both findings, the original total and how far it is over budget.
+Suggest one fix with a sheltered lunch spot and a revised total.
+Label any assumptions.
+
+Use multi-agent-fan-out with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0530"></a>
+
+## 05:30 · Chat 04 · Compare three holiday destinations
+
+**Use this when you want a recommendation you can check against the original facts.**
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 05:30–05:40 | **New chat → `@agent` → agent world**. Show three fictional trips and two limits. | We want a weekend away for up to three hundred dollars, within two hours of home. Which trip fits? |
+| 05:40–05:51 | Paste the trip prompt. Highlight price and travel time. Click **Send**. | One helper puts the facts in a table. A second compares the options. Give the last helper both the table and the comparison. |
+| 05:51–06:03 | Open **Subagents**. Place the comparison beside the numbers. Mark the coast’s travel time and the city’s cost. | The coast is cheapest, but it’s three hours away. The city is close, but too expensive. You can check both conclusions against the original numbers. |
+| 06:03–06:15 | Highlight the lake row. Hold on **$280 · 2 hours**. | The lake meets both limits. Try changing the budget to two hundred and fifty dollars. Would any of these trips still qualify? |
+
+<details>
+<summary>Copy the trip prompt</summary>
+
+```text
+Choose a trip costing at most $300 and taking at most two hours to reach.
+Lake costs $280 and takes 2 hours. Coast costs $240 and takes 3 hours.
+City costs $320 and takes 1 hour.
+Have a researcher make a table, then an analyst compare the options.
+Give a final helper both the original table and the comparison.
+Show me the table and explain the choice in one sentence.
+
+Use fan-in-collector with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0615"></a>
+
+## 06:15 · Chat 05 · Ask three people the same question
+
+**Use this when you want different perspectives on one question.** Everyone gets the same wording.
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 06:15–06:25 | **New chat → `@agent` → agent world**. Show the question on a single card. | Our family is thinking about adopting a dog. What should we check before we decide? Let’s ask three helpers. |
+| 06:25–06:36 | Paste the adoption prompt. Highlight the quoted question. Click **Send**. | Give everyone exactly the same question. One helper looks for missing information, one spots problems, and one thinks about daily routines. |
+| 06:36–06:48 | Open **Subagents**. Show the question above three separate replies. Highlight one distinct point from each. | On the rainy trip, each reviewer had a different assignment. Here, everyone starts with the same question. Notice which concerns come up more than once. |
+| 06:48–07:00 | Hold on one unresolved question. Show an example if it applies, such as “Who walks the dog at lunchtime?” | Pick one question the family can answer this week. Even if all three helpers agree, the family still needs to check the facts. |
+
+<details>
+<summary>Copy the adoption prompt</summary>
+
+```text
+Have a host send this exact question separately to a researcher,
+a critic and a planner.
+“We’re away from home for eight hours on weekdays.
+What should we check before adopting a dog?”
+Ask each to answer independently. Have a final helper wait for all three,
+then show their views side by side and give us one thing to check first.
+
+Use broadcast with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0700"></a>
+
+## 07:00 · Chat 06 · Find the right person to help
+
+**Use this when you know the problem and need someone to choose a specialist.**
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 07:00–07:10 | **New chat → `@agent` → agent world**. Show “I can’t find my receipt.” | A customer can’t find a receipt. Do they need clearer instructions, a software fix, or someone to look into their order? |
+| 07:10–07:21 | Paste the receipt prompt. Underline “The download works.” Click **Send**. | Include what you already know. We checked the download and it works. The customer just needs help finding it. |
+| 07:21–07:33 | Open **Subagents**. Point to the helper who chose the specialist and the one who answered. | Here the first helper chose order support. Yours might pick a help writer. Check why it chose that person and who actually replied. |
+| 07:33–07:45 | Match the reply to **Orders → Select order → Download receipt**. | Could the customer follow the answer? It should tell them where to start, which order to open and where to find the receipt. |
+
+<details>
+<summary>Copy the customer help prompt</summary>
+
+```text
+A customer asks, “Where is my receipt?” The download works.
+In our shop, open Orders, select the order and choose Download receipt.
+Have one helper choose exactly one specialist from help writing,
+software repair or order support. Explain the choice, then have only
+that specialist draft a two-sentence reply. Don’t send it.
+
+Use intent-router with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0745"></a>
+
+## 07:45 · Chat 07 · Clean up a shopping list
+
+**Use this when you want to see how far a task has progressed.**
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 07:45–07:55 | **New chat → `@agent` → agent world**. Show a list with repeated items, capitals and blank spaces. | Three people have added groceries to the same list. Milk appears twice, and someone left an empty line. |
+| 07:55–08:06 | Paste the grocery prompt. Highlight the four stage names. Click **Send**. | Ask the helpers to label each step. We’ll see the original list, the plan, the cleanup and the final check. |
+| 08:06–08:18 | Open **Subagents**. Match the four labels in the response to the four steps. Pause at the review. | If the answer stops after the plan, you know the list still needs work. Find the final check before you take it shopping. |
+| 08:18–08:30 | Put the original beside **milk, bread, apples**. Trace the first occurrence of each item. | Read the list in order. Milk, bread, apples. Each appears once. A quick comparison shows whether anything disappeared by mistake. |
+
+<details>
+<summary>Copy the grocery prompt</summary>
+
+```text
+Clean this shopping list. Each entry names an item, not a quantity.
+“ Milk ”, “BREAD”, “milk”, “ ”, “Apples”, “bread”.
+Use four helpers in order. Label their steps [STATE=INTAKE], [STATE=PLAN],
+[STATE=EXECUTE] and [STATE=REVIEW]. Remove extra spaces, blanks and repeats.
+Use lowercase and keep the first appearance of each item.
+Show the four steps and the checked list.
+
+Use fsm-state-token with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0830"></a>
+
+## 08:30 · Chat 08 · Hear both sides of a decision
+
+**Use this when you want an objection and a chance to answer it.**
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 08:30–08:40 | **New chat → `@agent` → agent world**. Show **Buy** and **Lease** above a family car. | Imagine you’re choosing a family car. You drive a lot, and you’re wondering whether to buy or lease. |
+| 08:40–08:51 | Paste the car prompt. Point to the first speaker getting a second chance. Click **Send**. | Ask one helper to make the case for buying. Let another argue for leasing. Then give the first speaker a chance to respond. |
+| 08:51–09:03 | Open **Subagents**. Highlight each reply in order. Show the judge speaking last. | Count the replies. One helper speaks twice, so three helpers can give four replies. Did the first speaker actually answer the objection? |
+| 09:03–09:15 | Hold on the information the judge says is missing. Highlight an item the viewer can look up. | We haven’t given them prices or a lease agreement. A useful answer tells us what to compare before we choose, such as mileage limits. |
+
+<details>
+<summary>Copy the car debate prompt</summary>
+
+```text
+Help us compare buying and leasing a family car. We drive a lot.
+One helper argues for buying, another argues for leasing, then the first
+answers the strongest objection. Ask a judge to finish with two things
+we should check in real offers. Show all four replies in order.
+We have no prices or contract terms. Don’t invent any.
+
+Use debate-ping-pong-loop with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-0915"></a>
+
+## 09:15 · Chat 09 · Put a weekend plan together
+
+**Use this when different people can make different parts of one finished result.**
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 09:15–09:25 | **New chat → `@agent` → agent world**. Show a blank calendar with Saturday and Sunday. | Let’s plan a weekend by the lake. It’s easier to divide the work if each helper knows which part to plan. |
+| 09:25–09:36 | Paste the weekend prompt. Highlight **Saturday** and **Sunday** in different colors. Click **Send**. | A coordinator gives Saturday to one planner and Sunday to another. Both get the same limits on time and activities. |
+| 09:36–09:48 | Open **Subagents**. Frame the schedule so viewers see both plans in one calendar. Skip unrelated image cards. | This time, we need two pieces of one schedule. Ask an editor to wait for both days and put them together. |
+| 09:48–10:00 | Count two activities per day. Check for a repeated outing and circle the Sunday finish time. | Read the whole weekend once. Does an activity appear twice? Will you finish by three on Sunday? Those checks matter when the plans come together. |
+
+<details>
+<summary>Copy the weekend prompt</summary>
+
+```text
+Plan a quiet weekend at a lake cabin. We have books, board games,
+a marked walking trail and a picnic area. Choose two activities per day.
+Have a coordinator assign Saturday and Sunday to separate planners.
+Have an editor combine both plans into one schedule with no repeated
+activities. Finish by 3 pm Sunday. Use only the options I listed.
+
+Use orchestrator-worker with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-1000"></a>
+
+## 10:00 · Chat 10 · Investigate restaurant complaints
+
+**Use this when the next question depends on the last answer.**
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 10:00–10:10 | **New chat → `@agent` → agent world**. Show two review cards, “Slow service” and “Cold food.” | A restaurant’s ratings have fallen. Some guests mention slow service. Others mention cold food. Where should the manager start? |
+| 10:10–10:21 | Paste the restaurant prompt. Highlight “choose who to ask next.” Click **Send**. | Let the team decide who to ask next. A researcher can examine the comments. A critic can question the explanation. |
+| 10:21–10:33 | Open **Subagents**. Follow one actual question to its recipient. Point to a name such as `@critic` only if it appears. | A helper can pass a question along by putting a name like “at critic” on its own line. The team handles that part. |
+| 10:33–10:45 | Show where the team stopped. In rehearsal the critic finished on reply three of six. Distinguish a completed answer from a run that reached the limit. | Did they suggest something the manager can check, like the time between cooking and serving? A few reviews alone can’t tell us the cause. |
+
+<details>
+<summary>Copy the restaurant prompt</summary>
+
+```text
+Our restaurant’s ratings fell. Six reviews mention slow service and
+three mention cold food. We have no timing records.
+Start with a coordinator. Let the coordinator, researcher and critic
+choose who to ask next. To pass a question along, put one teammate’s
+actual name on a line by itself, like @critic, then ask one question.
+Show who asked whom. Finish within six replies with one thing to check and why.
+
+Use free-mention with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-1045"></a>
+
+## 10:45 · Chat 11 · Fix a misleading announcement
+
+**Use this when a draft needs approval before anyone can use it.**
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 10:45–10:55 | **New chat → `@agent` → agent world**. Show “Everything is half price!” beside “Mugs only · Saturday only.” | A shop wants to announce a sale. The draft says everything is half price. The actual offer covers mugs on Saturday only. |
+| 10:55–11:06 | Paste the sale prompt. Highlight the rule for sending a draft back. Click **Send**. | Give the reviewer the real offer. If the writer makes a mistake, the same reviewer must check the revision. |
+| 11:06–11:18 | Open **Subagents**. Follow the first decision, the revision and the next decision. Show the reviewer’s final response. | Look for two decisions. The first should explain what was wrong. The second should approve the corrected wording before the editor gets it. |
+| 11:18–11:30 | Show the editor’s line beside the offer. In rehearsal it read “Half-price mugs this Saturday!” Highlight the item, discount and day. | Would a shopper know what’s half price and when? Check those details yourself. The editor’s job is to return exactly what the reviewer approved. |
+
+<details>
+<summary>Copy the sale prompt</summary>
+
+```text
+Our only offer is half-price mugs on Saturday.
+Have the writer start with “Everything is half price!”
+Ask the reviewer to check the item, discount and day on every draft.
+Send mistakes back to the same writer, then have the same reviewer recheck.
+Only after the reviewer says APPROVE on the latest draft may the editor
+return it unchanged. Show each decision and the final line. Don’t publish anything.
+
+Use custom-dag with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-1130"></a>
+
+## 11:30 · Chat 12 · Practice deciding whether shoppers need accounts
+
+**Try it first.** Which speaker should get a second chance to speak?
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 11:30–11:40 | **New chat → `@agent` → agent world**. Show **Require an account** and **Allow guest checkout**. | Now it’s your turn. Should shoppers have to create an account before they can buy something? Think about both sides. |
+| 11:40–11:51 | Paste the checkout prompt. Highlight the order of speakers. Click **Send**. Hold on **Pause and predict**. | Pause here and run this in a fresh chat. Which speaker should get a chance to answer the other side’s strongest objection? |
+| 11:51–12:03 | Open **Subagents**. Highlight the first and third replies, then the judge’s conclusion. | The person arguing for accounts speaks again. Compare their two replies. Did they respond to the objection or simply repeat the first point? |
+| 12:03–12:15 | Underline the evidence that could change the decision. | Your judge may choose differently from mine. We have no sales figures. Look for one piece of evidence that could change the recommendation. |
+
+<details>
+<summary>Copy practice prompt 1</summary>
+
+```text
+Should our shop require an account before checkout? We have no sales data.
+Ask one helper to argue for accounts and another to defend guest checkout.
+Let the first answer the objection. Have a judge recommend an option
+and name one fact that could change the decision. Show all four replies.
+
+Use debate-ping-pong-loop with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-1215"></a>
+
+## 12:15 · Chat 13 · Practice checking email receipts
+
+**Try it first.** Would a receipt that always arrives still worry you?
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 12:15–12:25 | **New chat → `@agent` → agent world**. Show a sample receipt without personal details. | Our shop wants to email a receipt after each purchase. What could go wrong even if every email arrives? |
+| 12:25–12:36 | Paste the receipt review prompt. Highlight **Don’t send any email**. Click **Send**. Show **Pause and predict**. | Start a separate chat for this exercise. Pause and think of one delivery problem and one privacy problem. We’re only planning checks. |
+| 12:36–12:48 | Open **Subagents**. Highlight a delivery check and a privacy check in the two reports. | One reviewer might catch duplicate receipts. The other might ask whether the receipt could go to the wrong person. Find both kinds of concern. |
+| 12:48–13:00 | Show the final recommendation. Mark each proposed check that still needs to be tried. | Did the last helper consider both reports? Before the shop starts sending receipts, someone still needs to try the proposed checks. |
+
+<details>
+<summary>Copy practice prompt 2</summary>
+
+```text
+We want to email a receipt after checkout. Don’t send any email.
+Have a lead ask two reviewers separately what could go wrong.
+One checks delivery and the other checks customer privacy.
+Have a final helper wait for both reports and recommend what to do next.
+Give me one proposed check for each concern.
+
+Use multi-agent-fan-out with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-1300"></a>
+
+## 13:00 · Chat 14 · Practice checking a revised announcement
+
+**Try it first.** Can you spot the two things the first draft gets wrong?
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 13:00–13:10 | **New chat → `@agent` → agent world**. Show “All customers can export now.” Hold on the original line. | One last new chat. A company says everyone can download their data. Only people testing an early version actually can. |
+| 13:10–13:21 | Paste the announcement prompt. Highlight **beta testers** and **CSV**. Click **Send**. Show **Pause and predict**. | Those people are beta testers. The file type is called C S V. Pause and spot both problems in the announcement. |
+| 13:21–13:33 | Open **Subagents**. Show the request for changes and the reviewer’s response to the revised draft. | The writer should narrow the audience and name the file type. Find the second review. Did the reviewer approve that exact version? |
+| 13:33–13:45 | Compare the approved draft with the editor’s final line. Highlight the matching words in both. | The final line should tell us who can download the file and what kind it is. Check that the editor kept the approved wording. |
+
+<details>
+<summary>Copy practice prompt 3</summary>
+
+```text
+The writer must start with “All customers can export now.”
+The only confirmed fact is that beta testers can export CSV files.
+Have the reviewer check who can export and what file type they get.
+If either detail is wrong or missing, ask the same writer to revise,
+then have the same reviewer check again. Show the decisions and drafts.
+Only after the reviewer says APPROVE on the latest draft may the editor
+return it unchanged. Don’t publish it.
+
+Use custom-dag with a separate native subagent for each role. Stop if unavailable.
+```
+
+</details>
+
+<a id="at-1345"></a>
+
+## 13:45 · Choose a workflow and get unstuck
+
+| Time | On screen | English narration |
+| --- | --- | --- |
+| 13:45–13:57 | Show **One writer → Invitation**, **Several steps → Dinner**, **Independent checks → Day out**. | Start with the job. For a quick invitation, ask a writer. A dinner plan needs steps in order. A trip might need two independent checks. |
+| 13:57–14:08 | Show **Two sides → Debate** and **Approval needed → Review and revise**. | If you’re weighing two choices, try a debate. If a mistake would mislead someone, ask for a review after every change. |
+| 14:08–14:20 | Show `@agent` and **Skills → Installed**. Point to the exact name and the current workspace. | Can’t find Agent World? Check the account and workspace where you installed it. Look under Installed, then type the at sign again. |
+| 14:20–14:33 | Show the model picker and **Subagents**. Use a help card if the live panel is missing. | Try Medium in a fresh chat and select the skill again. Without the Subagents panel, you can’t confirm who worked on your request. |
+| 14:33–14:45 | Return to the invitation. Highlight its day, time and place. Show **New chat · Select the skill · Change the facts · Check the answer**. | Your wording can differ from mine. Pick one example, open a new chat and change the facts. What would you check before using the answer? |
+
+---
+
+## Recording notes
+
+- **One example per chat.** Show **New chat**, type `@agent`, select **agent world** under **Skills**, paste the full prompt and click **Send** for each of the 14 chats. The introduction previews chat 03. The writing exercise uses the invitation on screen without sending another request.
+- **Keep the task visible.** Show one action at a time. Enlarge the cursor, the sentence being discussed and the result. Put the workflow name from the last prompt line in a small secondary label. Read only the narration column aloud. Caption the spoken words in English, spelling out interface labels exactly and rendering “C S V” as “CSV.”
+- **Give viewers time.** Hold briefly after each click and on each final result. Trim waiting time with a visible “Wait shortened” label. Allow a quiet pause on each prediction card. Keep the full prompt available beside each chapter.
+- **Check the real run.** All 14 prompts completed in [separate rehearsal chats](Agent-World-Tutorial-Rehearsal.md) using the installed skill on 6.2 Sol Medium. The one-time installation steps still need a first-time walkthrough. For each recording, compare the Subagents panel with the work shown in the answer. Role names in an answer alone cannot confirm separate assistants. If a helper is unavailable or a run stops early, show what happened and avoid presenting it as complete.
+- **Match the take.** Show actual labels, decisions and outputs. Use fixed facts for checks and allow different recommendations. Update any wording that depends on a specific reply. An AI reviewer compares the result with the facts supplied in the prompt. The viewer still decides whether to use the result.
+- **Reference material.** [Agent World workflow definitions](../skills/agent-world/SKILL.md) · [OpenAI’s skill selection guide](https://learn.chatgpt.com/docs/build-skills#how-chatgpt-and-codex-use-skills)

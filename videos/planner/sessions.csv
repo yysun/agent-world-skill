@@ -1,0 +1,27 @@
+group,role,model,effort,turns,start,end,active,cached,fresh,output,net,total,records,verified,references
+plan16,plan16,gpt-6.3-astra,high,1,2026-12-15T19:44:06.841Z,2026-12-15T19:48:07.441Z,240.6,1021393,36125,2946,39071,1060464,25,1,20001066 build-skills check.py evidence.md skills/agent-world source.txt web__run
+plan16,plan16/planner,gpt-6.3-astra,high,1,2026-12-15T19:44:14.293Z,2026-12-15T19:44:28.519Z,14.226,65659,12571,477,13048,78707,3,1,check.py evidence.md skills/agent-world source.txt
+plan16,plan16/writer,gpt-6.3-astra,high,2,2026-12-15T19:44:36.969Z,2026-12-15T19:47:44.248Z,150.662,568994,29634,8049,37683,606677,16,1,check.py evidence.md skills/agent-world source.txt
+plan16,plan16/beginner,gpt-6.3-astra,high,2,2026-12-15T19:46:50.641Z,2026-12-15T19:47:59.481Z,25.334,227155,30393,839,31232,258387,7,1,evidence.md source.txt
+plan16,plan16/evidence,gpt-6.3-astra,high,2,2026-12-15T19:46:55.715Z,2026-12-15T19:48:03.291Z,33.079,397054,36887,1082,37969,435023,10,1,20001066 build-skills evidence.md skills/agent-world source.txt web__run
+plan47,plan47,gpt-6.3-astra,high,1,2026-12-15T19:48:10.203Z,2026-12-15T19:52:09.212Z,239.009,856460,34953,3181,38134,894594,22,1,20001066 build-skills check.py evidence.md skills/agent-world source.txt video-spec-builder web__run
+plan47,plan47/planner,gpt-6.3-astra,high,1,2026-12-15T19:48:18.188Z,2026-12-15T19:48:32.905Z,14.717,72772,12477,507,12984,85756,3,1,check.py evidence.md skills/agent-world source.txt
+plan47,plan47/writer,gpt-6.3-astra,high,2,2026-12-15T19:48:46.645Z,2026-12-15T19:51:54.511Z,164.55,807728,34800,8575,43375,851103,19,1,check.py evidence.md pacing-rules skills/agent-world source.txt video-spec-builder
+plan47,plan47/beginner_reviewer,gpt-6.3-astra,high,2,2026-12-15T19:51:14.019Z,2026-12-15T19:52:04.474Z,27.434,293011,32393,903,33296,326307,8,1,check.py evidence.md source.txt
+plan82,plan82,gpt-6.3-astra,high,1,2026-12-15T19:52:13.849Z,2026-12-15T19:55:24.362Z,190.513,661982,31523,2658,34181,696163,18,1,20001066 build-skills check.py evidence.md skills/agent-world source.txt web__run
+plan82,plan82/planner,gpt-6.3-astra,high,1,2026-12-15T19:52:20.871Z,2026-12-15T19:52:41.585Z,20.714,160132,18924,737,19661,179793,6,1,check.py evidence.md pacing-rules skills/agent-world source.txt video-spec-builder
+plan82,plan82/writer,gpt-6.3-astra,high,1,2026-12-15T19:52:49.640Z,2026-12-15T19:54:50.392Z,120.752,378110,30883,6417,37300,415410,10,1,check.py evidence.md pacing-rules skills/agent-world source.txt video-spec-builder
+plan82,plan82/teaching,gpt-6.3-astra,high,1,2026-12-15T19:54:53.361Z,2026-12-15T19:55:09.620Z,16.259,124230,22502,560,23062,147292,5,1,check.py evidence.md skills/agent-world source.txt
+plan82,plan82/evidence,gpt-6.3-astra,high,1,2026-12-15T19:54:58.667Z,2026-12-15T19:55:19.559Z,20.892,192765,17810,684,18494,211259,7,1,20001066 build-skills evidence.md skills/agent-world source.txt web__run
+blind11,blind11,gpt-6.3-astra,high,1,2026-12-15T19:55:30.409Z,2026-12-15T19:55:46.297Z,15.888,138346,21024,590,21614,159960,5,1,
+blind21,blind21,gpt-6.3-astra,high,1,2026-12-15T19:55:33.579Z,2026-12-15T19:55:48.395Z,14.816,138535,21164,600,21764,160299,5,1,
+blind31,blind31,gpt-6.3-astra,high,1,2026-12-15T19:55:36.859Z,2026-12-15T19:55:53.306Z,16.447,138065,21012,671,21683,159748,5,1,
+blind12,blind12,gpt-6.3-astra,high,1,2026-12-15T19:55:49.076Z,2026-12-15T19:56:05.361Z,16.285,138200,21018,586,21604,159804,5,1,
+blind22,blind22,gpt-6.3-astra,high,1,2026-12-15T19:55:52.000Z,2026-12-15T19:56:09.424Z,17.424,138416,21207,643,21850,160266,5,1,
+blind32,blind32,gpt-6.3-astra,high,1,2026-12-15T19:55:57.872Z,2026-12-15T19:56:15.000Z,17.128,138235,20945,605,21550,159785,5,1,
+blind13,blind13,gpt-6.3-astra,high,1,2026-12-15T19:56:13.123Z,2026-12-15T19:56:28.072Z,14.949,138893,21564,579,22143,161036,5,1,
+blind23,blind23,gpt-6.3-astra,high,1,2026-12-15T19:56:16.200Z,2026-12-15T19:56:30.742Z,14.542,138658,21273,575,21848,160506,5,1,
+blind33,blind33,gpt-6.3-astra,high,1,2026-12-15T19:56:19.380Z,2026-12-15T19:56:37.222Z,17.842,139437,21619,574,22193,161630,5,1,
+blind14,blind14,gpt-6.3-astra,high,1,2026-12-15T19:56:31.089Z,2026-12-15T19:56:47.419Z,16.33,139306,21558,573,22131,161437,5,1,
+blind24,blind24,gpt-6.3-astra,high,1,2026-12-15T19:56:33.947Z,2026-12-15T19:56:48.700Z,14.753,138677,21275,576,21851,160528,5,1,
+blind34,blind34,gpt-6.3-astra,high,1,2026-12-15T19:56:40.219Z,2026-12-15T19:57:06.444Z,26.225,138948,21666,621,22287,161235,5,1,

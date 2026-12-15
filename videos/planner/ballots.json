@@ -1,0 +1,254 @@
+[
+  {
+    "id": "blind11",
+    "block": "1",
+    "scripts": {
+      "A": "p16.md",
+      "B": "g14.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "A narrowly wins for someone following along alone. At 02:48 it distinguishes completion from order and points straight to troubleshooting. At 03:15–04:00 it changes both day and length, rebuilds the checklist and prints a complete safe example. B keeps the word limit and makes me retrieve the last line from the earlier prompt. Both distinguish independent answers at 06:25 from rebuttal at 08:51, then show how combining two days at 09:15 differs from reviewing one revision at 11:06. Both give time to predict all three answers. A explicitly says to keep prompts closed at 11:30, preventing a reader from copying the answer before guessing. At 14:20 A tells me when to stop after a failed retry. B gives enough to recognize an unverified run but leaves that final decision implicit. B’s strongest advantage is its shop story. At 00:23 it discloses that the bad sign was planted. The Friday shopper returns at 10:45, and the last shot at 14:33 checks the promise against the offer. B also explains why clicking Send is safe at 02:37."
+  },
+  {
+    "id": "blind12",
+    "block": "1",
+    "scripts": {
+      "A": "g14.md",
+      "B": "p16.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "111101",
+      "errors": [],
+      "barriers": [
+        "Task 5, 11:30–11:51. Following the instruction to paste the whole prompt exposes ‘Let the first answer the objection’ before I predict speaker three. The video mask protects only viewers who aren’t following along."
+      ]
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B makes independent practice easier. At 02:48 it immediately separates helper completion from reported order. At 03:26–04:00 I can replace the word limit with two sentences, update my checklist and copy the safeguards intact. Both teach independent views at 06:15 and rebuttal at 08:51. B’s 07:45 carton example explains when removing duplicates loses information. B tells me to guess before opening each practice prompt. At 12:25, a receipt that always arrives forces me to discover the privacy risk myself. At 14:20 I know when to stop retrying. A has the stronger story. At 00:00–00:36 the Friday shopper with a plate exposes both mistakes and I learn the bad line was planted. The callback at 10:45 and final sign at 14:33 reward that attention. A also covers workspace shares at 01:10 and gives a usable recheck rule at 11:18."
+  },
+  {
+    "id": "blind13",
+    "block": "1",
+    "scripts": {
+      "A": "p16.md",
+      "B": "w63.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B wins narrowly. At 00:00 the viewer spots both mistakes before a Friday shopper brings a plate to the till. At 11:18 the viewer checks the approved words against the offer personally. At 13:33 that same risk of overpromising returns with the export announcement. Both scripts make the two Done rows and 19-word limit checkable at 02:48–03:15. B adds the workspace sharing route at 01:10. Neither tested first-time creation. At 08:40 B directly contrasts independent opinions with answering an objection. At 09:25 it explains why the two days can be planned separately, unlike dinner’s dependent steps. At 14:20 it gives an exact repair for a 20-word draft and tells me which facts to recheck. A’s strongest case is independent practice. At 03:37 its updated checklist and template preserve both safeguards. At 11:30–13:21 it explicitly keeps all three prompts closed while I predict. B’s masked video still allows predictions, but opening its first copy panel early reveals who returns. A also says explicitly to stop if helpers remain unavailable at 14:20."
+  },
+  {
+    "id": "blind14",
+    "block": "1",
+    "scripts": {
+      "A": "w63.md",
+      "B": "p16.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B narrowly wins for a beginner working alone. At 02:48 B explains why two Done rows cannot establish order. At 03:37 it replaces the Saturday and length checks alongside the prompt, a habit reinforced when the 2:30 finish fails a changed deadline at 09:48. At 11:30 B tells me to keep the prompt closed. Following A’s general copy instructions could reveal the returning speaker on my own screen despite the video mask. B’s 12:25 puzzle lets me discover the wrong-inbox risk before naming privacy. At 13:33 it separates confirmed beta access from unknown launch timing. At 14:20 I know when to stop retrying. A’s strongest advantage is its shop story. Predicting the mistake at 00:08 and facing a Friday shopper gives the 10:45 review a real purpose. A also covers workspace shares at 01:10, directly contrasts opinions with debate at 08:40 and gives a concrete repair for a 20-word draft at 14:20."
+  },
+  {
+    "id": "blind21",
+    "block": "2",
+    "scripts": {
+      "A": "p47.md",
+      "B": "g52.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "A narrowly wins on what a beginner can repeat safely. Both show two Done rows and check the invitation against three facts and a 19-word ceiling at 02:48–03:15. At 03:15–04:00 A demonstrates changing the event and length while preserving the handoff, draft restriction and stop condition. B’s picnic example drops those safeguards. I could still adapt B’s original by combining its 02:24 copying instruction with 14:33’s advice to swap facts. Both distinguish independent answers at 06:15 from a returning speaker at 08:30. A’s 11:18 instruction to get another review even after a punctuation change gives a concrete recovery step. Its 13:00 exercise lets me identify the two issues myself. B labels the categories before I predict. B has the stronger business story. At 00:23 it explains the deliberately planted mistake, saves the correction for 11:18 and returns to the teapot customer’s expectation. Its 13:57 comparison of dinner, cabin and sign also makes choosing a workflow easier."
+  },
+  {
+    "id": "blind22",
+    "block": "2",
+    "scripts": {
+      "A": "g52.md",
+      "B": "p47.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "110111",
+      "errors": [],
+      "barriers": [
+        "Task 3, 03:15–04:00. I can change the occasion and length, but the model picnic prompt drops both “Don’t send it” and the separate-helper stop rule. I can’t tell which instructions must survive the edit."
+      ]
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "Both guide me from Installed at 01:00 to two Done rows and a 19-word maximum by 03:15. Neither claims a tested first installation. B wins because I can compare my picnic request against a complete edit at 03:48 and recover the same safety rules at 14:33. At 06:15 and 08:51 both distinguish independent views from answering an objection. B gives a useful test for a weak rebuttal by asking whether the speaker simply repeated the opening. Both allow three predictions. B’s chapter facts and concealed instructions at 13:10 let me spot the export errors without opening the prompt. At 11:18 B tells me to request another review even if the editor changed punctuation. A has the stronger story. The teapot question at 00:00 makes me decide what to charge, and the corrected sign at 11:18 resolves it. B gives away the resolution by 00:36."
+  },
+  {
+    "id": "blind23",
+    "block": "2",
+    "scripts": {
+      "A": "p47.md",
+      "B": "w91.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111101",
+      "errors": [],
+      "barriers": [
+        "Task 5, Follow along and 11:40. Opening Copy first as directed reveals “Let the first answer the objection” before I predict. The video hides its own paste, but my panel gives away the turn. At 13:10 the pasted prompt also names both checks before the pause."
+      ]
+    },
+    "comparison": "A narrowly wins for a beginner working alongside the video. At 03:01 both check the three facts and 19-word ceiling. At 03:48 A gives me the complete edited picnic prompt, including the stop rule. At 06:25 and 08:51 I can distinguish independent answers from a returning speaker tackling an objection. A’s closed panels and facts above each exercise let me predict, then compare, even when jumping straight to 13:00. At 11:18 A tells me to get another review if the editor changes anything. B makes the stronger business case. At 00:12 the plate costs margin or customer trust, and 10:45 brings that shopper back. B also covers both shared lists at 01:10, explains the editor’s duplicate check at 09:36 and explicitly holds an unapproved announcement at 13:33. Both explain missing verification at 14:20."
+  },
+  {
+    "id": "blind24",
+    "block": "2",
+    "scripts": {
+      "A": "w91.md",
+      "B": "p47.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B wins narrowly for someone following along. Both check two Done rows and cap the invitation at 19 words at 02:48–03:15. At 03:48 B gives the complete edited picnic prompt, including the stop condition, so I can compare my copy directly. Both distinguish independent views at 06:15 from a rebuttal at 08:51, and combining days at 09:36 from rechecking edits at 11:06. B explicitly requests another review if the editor changes punctuation at 11:18. B’s follow-along instructions keep all three practice panels closed until I predict. A’s video protects the checkout answer at 11:40, but following its general copy instructions early could reveal who returns. At 13:10 B also hides the two review criteria. Both explain the limits of missing Subagents at 14:20. A makes the stronger business case. At 00:12 the shopkeeper faces losing money or disappointing a customer, and at 11:18 the plate returns as a test of the corrected sign. A also covers trusted workspace shares at 01:10 and gives a more complete workflow recap at 13:45."
+  },
+  {
+    "id": "blind31",
+    "block": "3",
+    "scripts": {
+      "A": "g87.md",
+      "B": "p82.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "110111",
+      "errors": [],
+      "barriers": [
+        "Task 3 at 03:48. I can change the invitation, but the completed picnic example drops the draft-only and separate-helper stopping instructions. The four blanks give me no way to identify which safeguards to retain."
+      ]
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B makes the lesson easier to repeat safely. At 02:48 it separates completed helpers from the reported handoff. At 03:01 I count only invitation words, and at 03:48 I can copy a complete adaptation with safeguards intact. The plate at 00:00 returns at 10:45, giving the shop a concrete reason to insist on exact approved wording. At 09:25 two planners choosing the same trail explains why combining work requires a check. At 12:48 B turns two risks into checks I could perform. Its 13:57 recap separates independent views, risk checks, debate and approval. At 14:20 I know exactly how to retry. A’s strongest advantage is practice. It explicitly tells readers to predict before opening prompts and waits until 11:48 to paste the speaking order. B hides answers on video, but following its general copy instructions could spoil that round. A also defines beta testers and CSV at 13:00."
+  },
+  {
+    "id": "blind32",
+    "block": "3",
+    "scripts": {
+      "A": "p82.md",
+      "B": "g87.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111101",
+      "errors": [],
+      "barriers": [
+        "5 · 11:40. Following the instruction to paste every prompt alongside the demo exposes ‘Let the first answer the objection’ before the silent prediction. The video crop protects only viewers watching without copying."
+      ]
+    },
+    "B": {
+      "tasks": "110111",
+      "errors": [],
+      "barriers": [
+        "3 · 03:48. The picnic template drops ‘Don’t send it’ and the separate-helper and stop instructions. I can change the event but cannot tell which safeguards to preserve from the adaptation lesson."
+      ]
+    },
+    "comparison": "A wins narrowly because I could reuse it safely after the lesson. At 00:12 the plate and a Friday visit make both consequences of the bad sign tangible. At 03:01 A counts only invitation words and gives the exact ceiling. At 06:36 and 08:51 both distinguish separate perspectives from answering an objection. A’s repeated trail at 09:25 makes the editor’s cross-day check memorable. At 10:45 the plate returns and 11:18 shows when to request another review. At 14:20 A gives a full retry sequence and closes with the adapted checklist. B’s strongest advantage is practice. It delays all three prompts until predictions are made, defines beta testers and CSV at 13:00, and at 14:33 asks viewers to anticipate a mistake in their own task."
+  },
+  {
+    "id": "blind33",
+    "block": "3",
+    "scripts": {
+      "A": "w75.md",
+      "B": "p82.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "A wins narrowly for someone following along alone. At 00:12 the Friday plate costs the shop money or customer trust. At 10:45 even the improved mugs line still fails without Saturday. That second decision makes the opening pay off. At 01:10 A includes trusted workspace shares. At 03:01 it teaches correction and recounting immediately. At 08:40 it connects independent dog advice to the reason for debate, and at 09:48 gives the editor a concrete fix for duplicate walks. In all three practice rounds A waits until after prediction to paste the prompt. B hides revealing lines in the video, but a viewer copying along at 11:40 could read who answers before guessing. Both protect drafts and explain missing helpers at 14:20. A adds explicit recovery for wrong answers despite completed roles. B’s strongest advantage is transfer. At 03:15 its reusable template preserves the safeguards and updates the checks. At 12:48 it shows exactly how to test both receipt risks. At 14:33 it returns to the adapted invitation with a concrete guest’s test. B also makes the deliberate opening error explicit at 00:36."
+  },
+  {
+    "id": "blind34",
+    "block": "3",
+    "scripts": {
+      "A": "p82.md",
+      "B": "w75.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B makes the stakes and the recovery steps clearer. At 00:00–00:23 I spot two errors myself and see the shop’s choice between disappointing a customer and losing money. At 10:45 the partial fix tests whether I remember Saturday. At 03:01 B tells me to correct a failed invitation and recheck. Its closing recovery card separates stopped helpers from wrong answers. Both explain setup and disclose that creation remains untested. B’s 08:40 links independent adoption opinions directly to the car rebuttal. At 09:48 it gives an actual repair for duplicate activities. Both allow all three predictions on video. B waits until after each pause to paste (11:40, 12:25, 13:10). A hides the text on camera, but following along at 11:40 could expose the returning speaker when I copy the prompt. A’s strongest advantage is its reusable 03:15 card. It keeps the draft restriction and stopping rule attached to the blanks, while B’s bare template depends on reading the picnic example. A also gives concrete receipt checks at 12:48 and recalls combining weekend plans at 13:45."
+  }
+]

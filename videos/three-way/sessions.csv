@@ -1,0 +1,40 @@
+phase,code,agent,model,effort,turns,start,end,seconds,active,cached,fresh,output,net,total,records,verified,flags
+trial,63,trial63,gpt-6.3-astra,high,1,2026-12-15T17:42:10.690Z,2026-12-15T17:46:05.294Z,234.604,234.604,688254,10332,2156,12488,700742,27,1,skills/agent-world
+trial,17,trial17,gpt-6.3-astra,high,1,2026-12-15T17:42:14.495Z,2026-12-15T17:44:09.465Z,114.97,114.97,235999,40371,6211,46582,282581,7,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+trial,63,trial63/writer,gpt-6.3-astra,high,2,2026-12-15T17:42:18.024Z,2026-12-15T17:45:42.649Z,204.625,164.71,795880,44206,8043,52249,848129,16,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+trial,63,trial63/accuracy,gpt-6.3-astra,high,3,2026-12-15T17:44:46.378Z,2026-12-15T17:45:52.221Z,65.843,19.498,168550,15525,533,16058,184608,6,1,evidence.md
+trial,63,trial63/story,gpt-6.3-astra,high,3,2026-12-15T17:44:49.371Z,2026-12-15T17:46:01.530Z,72.159,26.25,168564,15463,477,15940,184504,6,1,evidence.md
+trial,63,trial63/beginner,gpt-6.3-astra,high,3,2026-12-15T17:44:58.471Z,2026-12-15T17:46:00.347Z,61.876,18.737,168564,15429,461,15890,184454,6,1,evidence.md
+trial,91,trial91,gpt-6.3-astra,high,1,2026-12-15T17:46:08.007Z,2026-12-15T17:49:23.467Z,195.46,195.46,491404,8664,1884,10548,501952,20,1,skills/agent-world
+trial,26,trial26,gpt-6.3-astra,high,1,2026-12-15T17:46:12.210Z,2026-12-15T17:48:23.168Z,130.958,130.958,437126,42685,7243,49928,487054,10,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+trial,91,trial91/writer,gpt-6.3-astra,high,2,2026-12-15T17:46:15.360Z,2026-12-15T17:49:07.051Z,171.691,137.176,658177,42783,7449,50232,708409,14,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+trial,91,trial91/accuracy,gpt-6.3-astra,high,2,2026-12-15T17:48:26.768Z,2026-12-15T17:49:14.425Z,47.657,14.983,105642,13568,434,14002,119644,4,1,evidence.md
+trial,91,trial91/story,gpt-6.3-astra,high,2,2026-12-15T17:48:30.418Z,2026-12-15T17:49:17.544Z,47.126,14.258,105636,13450,403,13853,119489,4,1,evidence.md
+trial,91,trial91/beginner,gpt-6.3-astra,high,2,2026-12-15T17:48:41.304Z,2026-12-15T17:49:20.267Z,38.963,14.496,105642,13612,471,14083,119725,4,1,evidence.md
+trial,75,trial75,gpt-6.3-astra,high,1,2026-12-15T17:49:27.676Z,2026-12-15T17:53:02.435Z,214.759,214.759,492587,7989,1817,9806,502393,20,1,skills/agent-world
+trial,84,trial84,gpt-6.3-astra,high,1,2026-12-15T17:49:30.673Z,2026-12-15T17:51:51.222Z,140.549,140.549,529526,41346,7385,48731,578257,12,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+trial,75,trial75/writer,gpt-6.3-astra,high,2,2026-12-15T17:49:38.363Z,2026-12-15T17:52:41.344Z,182.981,150.21,674796,43956,7740,51696,726492,14,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown source.txt video-spec-builder web__run
+trial,75,trial75/accuracy,gpt-6.3-astra,high,2,2026-12-15T17:52:02.822Z,2026-12-15T17:52:49.815Z,46.993,13.707,106488,12830,402,13232,119720,4,1,evidence.md
+trial,75,trial75/story,gpt-6.3-astra,high,2,2026-12-15T17:52:06.414Z,2026-12-15T17:52:52.102Z,45.688,13.398,106496,12830,409,13239,119735,4,1,evidence.md
+trial,75,trial75/beginner,gpt-6.3-astra,high,2,2026-12-15T17:52:16.559Z,2026-12-15T17:52:58.860Z,42.301,13.604,106500,12811,391,13202,119702,4,1,evidence.md
+trial,42,trial42,gpt-6.3-astra,high,2,2026-12-15T17:53:05.017Z,2026-12-15T17:56:28.226Z,203.209,198.134,1270575,70278,10064,80342,1350917,22,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+trial,58,trial58,gpt-6.3-astra,high,2,2026-12-15T17:53:07.969Z,2026-12-15T17:56:28.035Z,200.066,194.322,967352,60233,9464,69697,1037049,18,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+trial,31,trial31,gpt-6.3-astra,high,2,2026-12-15T17:53:12.089Z,2026-12-15T17:56:24.985Z,192.896,189.408,1039342,64531,10110,74641,1113983,19,1,20001066 brief.md build-skills check.py evidence.md openai-docs pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+ballot,01,ballot01,gpt-6.3-astra,high,1,2026-12-15T17:56:38.991Z,2026-12-15T17:56:55.352Z,16.361,16.361,139891,22432,579,23011,162902,5,1,A.md B.md judge.md
+ballot,02,ballot02,gpt-6.3-astra,high,1,2026-12-15T17:56:41.832Z,2026-12-15T17:56:57.910Z,16.078,16.078,138677,21662,525,22187,160864,5,1,A.md B.md judge.md
+ballot,03,ballot03,gpt-6.3-astra,high,1,2026-12-15T17:56:44.796Z,2026-12-15T17:57:01.913Z,17.117,17.117,138688,21768,621,22389,161077,5,1,A.md B.md judge.md
+ballot,04,ballot04,gpt-6.3-astra,high,1,2026-12-15T17:57:00.239Z,2026-12-15T17:57:15.749Z,15.51,15.51,138632,21639,551,22190,160822,5,1,A.md B.md judge.md
+ballot,05,ballot05,gpt-6.3-astra,high,1,2026-12-15T17:57:04.419Z,2026-12-15T17:57:20.273Z,15.854,15.854,139954,22324,539,22863,162817,5,1,A.md B.md judge.md
+ballot,06,ballot06,gpt-6.3-astra,high,1,2026-12-15T17:57:07.594Z,2026-12-15T17:57:25.555Z,17.961,17.961,140018,22444,591,23035,163053,5,1,A.md B.md judge.md
+ballot,07,ballot07,gpt-6.3-astra,high,1,2026-12-15T17:57:19.396Z,2026-12-15T17:57:44.675Z,25.279,25.279,138369,21367,536,21903,160272,5,1,A.md B.md judge.md
+ballot,08,ballot08,gpt-6.3-astra,high,1,2026-12-15T17:57:24.210Z,2026-12-15T17:57:49.791Z,25.581,25.581,139664,22175,534,22709,162373,5,1,A.md B.md judge.md
+ballot,09,ballot09,gpt-6.3-astra,high,1,2026-12-15T17:57:28.808Z,2026-12-15T17:57:54.877Z,26.069,26.069,138859,21845,609,22454,161313,5,1,A.md B.md judge.md
+ballot,10,ballot10,gpt-6.3-astra,high,1,2026-12-15T17:57:48.146Z,2026-12-15T17:58:05.883Z,17.737,17.737,139615,22208,567,22775,162390,5,1,A.md B.md judge.md
+ballot,11,ballot11,gpt-6.3-astra,high,1,2026-12-15T17:57:54.572Z,2026-12-15T17:58:11.130Z,16.558,16.558,138991,21685,597,22282,161273,5,1,A.md B.md judge.md
+ballot,12,ballot12,gpt-6.3-astra,high,1,2026-12-15T17:57:59.849Z,2026-12-15T17:58:16.057Z,16.208,16.208,138453,21383,552,21935,160388,5,1,A.md B.md judge.md
+ballot,13,ballot13,gpt-6.3-astra,high,1,2026-12-15T17:58:08.706Z,2026-12-15T17:58:27.588Z,18.882,18.882,139087,21686,549,22235,161322,5,1,A.md B.md judge.md
+ballot,14,ballot14,gpt-6.3-astra,high,1,2026-12-15T17:58:14.368Z,2026-12-15T17:58:37.341Z,22.973,22.973,139380,22032,555,22587,161967,5,1,A.md B.md judge.md
+ballot,15,ballot15,gpt-6.3-astra,high,1,2026-12-15T17:58:20.232Z,2026-12-15T17:58:48.370Z,28.138,28.138,139181,21886,654,22540,161721,5,1,A.md B.md judge.md
+ballot,16,ballot16,gpt-6.3-astra,high,1,2026-12-15T17:58:31.253Z,2026-12-15T17:58:59.358Z,28.105,28.105,139088,21777,630,22407,161495,5,1,A.md B.md judge.md
+ballot,17,ballot17,gpt-6.3-astra,high,1,2026-12-15T17:58:40.909Z,2026-12-15T17:59:06.181Z,25.272,25.272,139739,22333,548,22881,162620,5,1,A.md B.md judge.md
+ballot,18,ballot18,gpt-6.3-astra,high,1,2026-12-15T17:58:51.585Z,2026-12-15T17:59:11.701Z,20.116,20.116,139431,22053,575,22628,162059,5,1,A.md B.md judge.md

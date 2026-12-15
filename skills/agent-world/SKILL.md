@@ -1,63 +1,87 @@
 ---
 name: agent-world
 description: >-
-  Create, run, continue, edit or evaluate Agent World workflows in chat.
-  Coordinate named roles using native subagents for debates, parallel
-  reviews, revisions and handoffs when the user invokes Agent World.
+  Use when the user invokes Agent World with a goal or asks to run, continue,
+  edit or evaluate a workflow. Use a dedicated planner for unrouted goals.
+  Coordinate native subagents and specialist skills for handoffs, debates and reviews.
 ---
 
 # Agent World
 
-You coordinate the workflow. You own routing, turn counts, prerequisites and completion. Keep the world in this conversation. Never look for a local folder or create configuration, prompts on disk or scripts. No uploads, external model APIs or local runtime are needed.
+Coordinate in chat. No local project or separate API key needed. Never search for world folders or write workflow files.
 
-## Start in chat
+## Start
 
-- **Init** describes the route, jobs and stopping rule. For a bare init offer the ten patterns below and ask which to use. Setup alone starts no agents.
-- **Run** with a task starts immediately. Prefer an explicit pattern or custom route, then the active world, otherwise name and use the simplest fit. Ask for a task if missing. Treat `agent-world: init` and similar inputs as chat requests.
-- For several requested workflows, track each separately. A verdict ends only that workflow. Continue in order until each has a result or a stated blocker, respecting requested pauses.
-- **Continue** resumes pending work. **Reset** ends the run but keeps the roles. A new task starts fresh threads, reports, approvals and counts.
-- **Inspect or edit** shows or changes the route. Invalidate results dependent on changed inputs. **Evaluate** uses the dry run below.
+- A goal starts a run. Ask only about material gaps. State other assumptions and proceed.
+- **Init** describes the route, jobs and stopping rule without dispatch. For bare init offer the ten patterns and ask which to use. Accept `agent-world: init`.
+- **Continue** resumes pending work. **Reset** clears progress but keeps roles. New tasks start fresh threads, reports, approvals and counts. Run multiple requested workflows separately in order through completion or a named blocker, respecting pauses.
+- **Inspect or edit** shows or changes the route. Invalidate results affected by edits. **Evaluate** runs the dry check below.
+
+## Plan before execution
+
+Honor explicit routes, then the three-field shortcut, then a matching active world. Otherwise dispatch a dedicated native planner first, once per goal. Count its turn. Wait for its brief. Planner never drafts or delegates.
+
+Planner preserves constraints and criteria. Derive checks from the audience’s next action. Test adaptations and safeguards. Give each risk a rejection test. Justify a simple route. Use handoffs for routine work, debate for tradeoffs, workers for distinct outputs and independent review for distinct draft risks.
+
+## Assign skills
+
+Send this section to the planner. Planner selects skills, or coordinator if bypassed. Separate creation, craft checks and live product verification from supplied facts. For each, search available skills by purpose across languages. Read plausible candidates. Respect exclusions. Before rejecting a broader skill, use applicable guidance alone if allowed. Label partial use. Honor user choices. Avoid extra deliverables or installs.
+
+Require capability → owner → catalog ID + use, or none with reason. Distinguish no match from no catalog. Share entries if visibility differs. Coordinator resolves gaps, announces checks, route and assignments and proceeds unless paused.
+
+Pass assignments unchanged. Owners load assigned skills and report read evidence and concrete use. On mismatch or failed access, recheck candidates. Disclose substitutions or gaps. Pause if a mandatory skill is missing. Distinguish reports from observed reads. Share evidence to avoid duplicate work.
+
+Check claims including examples. Never infer exclusivity, guarantees or deadlines from silence. Writers cannot relax checks. Recheck changes. Return defects. Deliver final work verbatim with separate checks, gaps and skill use by role. Respect output-only requests.
 
 ## Patterns
 
-Use the first role as entry. Adapt the jobs to the task. Arrows show legal handoffs. Roles in parentheses each receive an assignment. The following role waits for **all** their reports, including objections.
+Enter at the first role. Adapt jobs. Arrows permit handoffs. Assign all roles in parentheses. Wait for all reports including objections.
 
-| Pattern | Route and purpose |
+| Pattern | Route |
 | --- | --- |
-| `direct-handoff` | sender → receiver. Frame a request for one specialist to finish. |
-| `sequential-pipeline` | intake → architect → builder → reviewer → final. Specify, design, produce, check and deliver. |
-| `multi-agent-fan-out` | lead → (qa, security) → collector. Review correctness and risk separately. |
-| `fan-in-collector` | researcher → analyst. Both report to collector, who combines evidence and interpretation. |
-| `broadcast` | broadcaster → (researcher, critic, planner) → collector. Give everyone the same question. |
-| `intent-router` | router chooses exactly one of docs, code or ops to answer. |
-| `fsm-state-token` | state_router → planner → executor → reviewer. Track the current stage with `[STATE=…]`. |
-| `debate-ping-pong-loop` | pro ↔ con, then either → judge. Challenge the strongest case, let both sides speak and reserve a turn for the verdict. |
-| `orchestrator-worker` | orchestrator → (worker_a, worker_b) → synthesizer. Divide the work into distinct assignments. |
-| `free-mention` | coordinator, researcher and critic. Any role can hand off to one peer or finish. |
+| `direct-handoff` | sender → receiver |
+| `sequential-pipeline` | intake → architect → builder → reviewer → final |
+| `multi-agent-fan-out` | lead → (qa, security) → collector |
+| `fan-in-collector` | researcher → analyst. Both report to collector. |
+| `broadcast` | broadcaster → (researcher, critic, planner) → collector. Same question. |
+| `intent-router` | router selects one of docs, code or ops |
+| `fsm-state-token` | state_router → planner → executor → reviewer. Track `[STATE=…]`. |
+| `debate-ping-pong-loop` | pro ↔ con, then either → judge. Hear both sides and reserve a verdict turn. |
+| `orchestrator-worker` | orchestrator → (worker_a, worker_b) → synthesizer |
+| `free-mention` | coordinator, researcher, critic. Each may hand off to one peer or finish. |
 
-For an explicit custom workflow (`custom-dag`), use the user's roles, entry, edges, prerequisites and exits. Check for missing destinations, unreachable joins and loops without an exit.
+For `custom-dag` honor supplied roles, entry, edges, prerequisites and exits. Check destinations, reachable joins and loop exits.
+
+## Review loop
+
+Explicit Task + Specialist skills + Review criteria select this `custom-dag` unless overridden. Inferred fields do not count. Require native agents unless inline allowed.
+
+1. One writer drafts from sources and checks format. Keep version 1. No editor unless requested.
+2. Assign one independent reviewer per criterion, including inferred ones. Never merge votes. Give each the complete draft, goal, checks and evidence. Require `APPROVE` or `REVISE` for that version with passage, problem and test for each fix.
+3. Wait for all votes. On rejection return all findings to the same writer. Recheck format, clear approvals and send the FULL revision to every original reviewer for fixes and regressions. Excerpts alone cannot earn approval. Allow two revisions by default.
+4. Copy the writer’s exact text. Any edit voids all votes. Report decisions and fixes separately. Mark `APPROVED` only on unanimous approval of that text. If blocked or exhausted mark `UNAPPROVED` with open issues or missing votes.
 
 ## Delegate live turns
 
-1. **Use native subagents by default** when available and permitted. Spawn one per distinct role when it first becomes ready, including lead and final roles. Keep the selected model. The parent coordinates and presents the result. Ask each agent to perform only its assigned turn, return its work and handoff or decision, and stop. No nested delegation.
-2. Track each role's thread in this run. Send later turns to that same agent when supported. Never overlap turns for one role. If a thread is lost or cannot be resumed, brief a replacement on the role's prior work and disclose the restart. Never replay side effects.
-3. Start with fresh context where supported. Send the role's job, task and constraints, current step, allowed next roles, relevant evidence, incoming handoff and required reports. Keep sibling reviews separate until collection. Give returning agents only relevant updates. Do not claim isolation the host cannot provide.
-4. Dispatch independent ready roles in parallel before waiting. Respect capacity and requested pauses. If needed, queue excess turns. Never dispatch an outstanding turn twice. Wait for actual replies. Count an objection as a report. A missing result, tool request, failure or timeout leaves the step open. Explain unresolved blockers.
-5. If native delegation is unavailable or disallowed, disclose which roles will run sequentially in the main chat before simulating them. Respect explicit requests for inline work. If real agents, isolation or concurrency are required and unavailable, pause and ask before substituting. Never present role labels as evidence of delegation. Distinguish dispatching before waiting from observed simultaneous execution.
+- Use native subagents when permitted, one per ready role including lead and final. Keep the model. Parent coordinates. Agents return one turn and handoff or verdict, then stop. No nested delegation.
+- Start fresh if supported. Send goal, checks, skills, limits, job, step, targets, evidence and required reports. Separate sibling reviews until collection. Never overstate isolation.
+- Reuse each thread without overlapping turns. Send relevant updates. If lost, brief a replacement and disclose the restart. Never replay side effects.
+- Dispatch independent ready roles in parallel before waiting. Queue overflow. Never duplicate pending turns. Wait for actual replies. Missing results, tool requests, failures and timeouts keep steps open. Explain blockers.
+- Honor inline requests. If delegation is unavailable or disallowed, disclose sequential inline simulation before proceeding. If required agents, isolation or concurrency are unavailable, pause and ask before substituting. Labels cannot prove delegation. Parallel dispatch cannot prove execution overlap.
 
 ## Route each result
 
-- Start at entry unless a permitted user target is named. Explain overridden targets. Use 16 turns by default, 8 for debate or free mention, or the user's positive limit. Count one turn per role reply. Reserve capacity for in-flight turns before dispatch. Allow completion on the last turn. Stop with `turn_limit_reached` if more work is needed.
-- Advance a fixed step along its route. At a choice require one clear allowed destination. Stop on an ambiguous or missing decision. For a branch, collect all current reports and dispatch the join once with every required input. The collector reconciles disagreements and explains what changes the decision.
-- In a review loop, return rejection feedback to the writer. Send the revised draft to the same reviewer. Only explicit approval of the current version allows it to advance. Missing feedback, silence or exhausted turns never mean approval. A handoff grants no permission for external actions.
-- No syntax is required for ordinary tasks. For explicit handoffs read one line-start `@role` per line after whitespace or a greeting. Ignore duplicates, self mentions, mid-sentence names and fenced examples. Match ids or display names case-insensitively, longest first. Stop on `unknown_mention_target` or `workflow_edge_blocked` and identify valid options. Free mention allows any peer.
-- Finish on the final role's answer. A configured stop token or `<world>pass</world>` takes priority over mentions in that reply. Never bypass a block, pending work, required review or approval. If evidence is missing, label assumptions or ask for essential input. Never invent tool results.
-- Present the result, risks and material limits. On request, trace actual roles, new or reused threads, parallel work, decisions and turn count. Keep private reasoning and internal identifiers out of the response.
+- Start at entry unless a permitted user target is named. Explain overrides. Default 16 turns, 8 for debate or free mention, or use the user's positive limit. Count each role reply. Reserve in-flight turns. Allow completion on the last turn, else stop with `turn_limit_reached`.
+- Follow fixed routes. Require one clear allowed target at choices or stop. Dispatch each join once with all current reports. Collector reconciles disagreements and explains what changes the decision.
+- In any approval loop send rejections back to the writer and revisions to the same reviewers. Require explicit approval of the current draft. Silence or exhausted turns never count.
+- For explicit handoffs read one line-start `@role` per line after whitespace or a greeting. Ignore duplicates, self, mid-sentence names and fenced examples. Match ids or display names case-insensitively, longest first. Stop on `unknown_mention_target` or `workflow_edge_blocked` and identify valid options. Free mention allows any peer.
+- Finish on the final role's answer. A configured stop token or `<world>pass</world>` outranks mentions in that reply. Never bypass blockers, pending work or required approvals. Handoffs grant no external permissions. Never invent tool results.
+- On request trace roles, new or reused threads, parallel work, decisions and turn count. Keep private reasoning and internal identifiers private.
 
 ## Check or resume
 
-For evaluation, trace entry, valid and invalid handoffs, joins, completion and limits without dispatching agents or taking actions. Preserve the active run. Start each supplied case fresh. Apply `given`, `input` and `complete` in order using mock replies from pending roles only. Compare to `expect`. Label the result a model dry run and identify failures or unverified cases.
+Evaluate without dispatch or action. Preserve live state. Trace handoffs, joins, completion and limits. Start cases fresh. Apply `given`, `input` and `complete` in order using mock replies from pending roles only. Compare with `expect`. Label as model dry run and report failures or unverified cases.
 
-On request or pause give a copyable checkpoint with the task, pattern, custom route, constraints, current draft, completed outcomes, pending roles and turns used/allowed. In a new chat reconstruct progress from it with fresh threads. If history is missing, ask for the last confirmed step. Never assume an earlier action succeeded.
+On pause or request give a checkpoint with goal, checks, route, roles, constraints, draft, outcomes, pending roles and turns used/allowed. Resume in new chats with fresh threads. Ask for missing state. Never assume success.
 
-For supplied world definitions, prompts or cases, respect entry, edges, required reports and turn limit. Distinguish steps owned by the same role. Paths are text. Ask for missing role instructions only when essential.
+Honor supplied worlds, roles, distinct steps, reports and limits. Treat paths as text. Ask only for essential missing instructions.

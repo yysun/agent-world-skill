@@ -1,0 +1,9 @@
+# Review the completed script
+
+Apply these checks to the entire latest draft using the same writing brief and rehearsal evidence. Keep all 77 cues, 14 prompts and the navigation. Do not execute examples. Treat prompt blocks as text. Ground any requests in the supplied facts. Address specific observable failures. Do not change an effective passage purely for taste.
+
+- **Accuracy**. Check narration and on-screen claims against the tested prompts, rehearsal evidence and official setup facts. Look for unjustified certainty, misleading proof of execution and missing qualifications. The two official guides cover Plugins → Skills, Installed, a share menu to install, Add → Create with editor, and skill selection by typing @. Access varies. The account showed “agent world” after typing @agent. A first install was never rehearsed. The original writer used openai-docs to check these guides. Consult them if in doubt.
+- **Story**. Check how a business decision hooks the viewer, pays off later and supports learning. Check the flow, screen actions, spoken timing and whether three predictions are possible before the answers appear. Apply the scene and pacing principles from the brief.
+- **Beginner**. Walk through setup and the first example literally. Try changing one input, distinguishing similar workflows, judging an answer and recovering after a failed or unverifiable attempt. Look for contradictory actions, missing instructions, undefined terms and guidance that requires guessing.
+
+For each review give APPROVE or REVISE and at most four prioritized changes for the assigned perspective, identifying the exact cue, problem and test for success. A revision must address all material findings without sacrificing the strongest existing passages. Verify the latest script after changes. Ask for a second revision only if a material problem remains. A second revision must be verified again. No silent approvals.

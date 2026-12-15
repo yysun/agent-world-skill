@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- A goal alone starts a run. A dedicated planner takes one turn to choose a workflow, assign evidence and define checks for actual use. The coordinator shares the plan before execution. Explicit workflows take precedence.
+- The planner searches available skills for each job and assigns a specific skill and purpose to an agent or explains why none fits. The coordinator handles selection when planning is skipped. Agents report what they used, disclose missing access and distinguish observed reads from self-reports.
+- A task, specialist skills and review criteria now start a review loop. Each criterion gets an independent reviewer. The original reviewers check each revision, with up to two revisions by default.
+
 ### Changed
 
 - Live workflows prefer one native subagent per role. Returning roles reuse threads when possible. Independent reviews run in parallel, and rejected drafts must pass review again. The skill discloses inline fallback and pauses when a required capability is missing.

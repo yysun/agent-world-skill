@@ -1,0 +1,130 @@
+[
+  {
+    "id": "pair11",
+    "block": "1",
+    "scripts": {
+      "A": "w63.md",
+      "B": "g14.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "A wins narrowly for someone trying a second task unaided. At 00:00 the viewer can spot both mistakes because the real offer is already visible. At 02:48 A warns that names alone prove nothing. At 03:15–04:00 its complete picnic rewrite changes the time and acceptance test, preserves the safety line and catches stale details. B asks viewers to append that line themselves. A’s 08:40 explanation makes the choice between independent opinions and rebuttal explicit. At 09:36 and 11:18 the viewer checks for duplicate activities across pieces and exact wording after approval. Both protect five seconds for each prediction at 11:46, 12:31 and 13:16. A’s 14:20 repair for a twenty-word invitation includes rechecking all three facts. B’s strongest advantage is its shop story. At 00:23 it discloses the deliberately planted error, at 11:18 it sends any changed wording back for review, and at 14:33 it closes on the corrected sign. B also speaks the missing-panel warning at 14:20, where A relies on the card."
+  },
+  {
+    "id": "pair12",
+    "block": "1",
+    "scripts": {
+      "A": "g14.md",
+      "B": "w63.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [
+        "03:48–04:00 tells viewers to fill four blanks. The template has three bracketed fields covering task, helpers and result, plus a fourth for steps."
+      ],
+      "barriers": []
+    },
+    "comparison": "B makes recovery easier for someone working alone. At 02:48 it explains why names alone cannot verify helpers. At 03:48 its complete picnic example preserves the workflow line and prompts a check for conflicting times. At 08:40 it directly contrasts independent opinions with answering an objection. At 14:20 it shows how to shorten a failed invitation and recheck all three facts. A has the stronger shop story. At 00:23 it discloses the planted error, at 11:18 it sends altered copy back for review, and at 14:33 it closes on the corrected sign. Its 06:03 budget change also teaches when to reject every option. Both allow predictions at 11:46, 12:31 and 13:16 if viewers watch before opening the copy panels. The first full prompt gives away the returning speaker."
+  },
+  {
+    "id": "pair21",
+    "block": "2",
+    "scripts": {
+      "A": "w91.md",
+      "B": "g52.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "110111",
+      "errors": [],
+      "barriers": [
+        "3 · 03:48–04:00. The picnic example drops the draft-only instruction and separate-helper stop rule. The 02:24 copying advice covers the supplied prompt, but the four blanks give me no way to check which safeguards must survive a rewrite."
+      ]
+    },
+    "comparison": "A makes the first independent attempt safer. At 01:10 it covers workspace shares and checking the source. At 03:37–04:00 I can change the deadline and length while preserving the handoff and draft restrictions. Both give me the 19-word ceiling at 03:01. A’s 08:30 comparison tells me exactly when to request a rebuttal. At 13:33 it explicitly tells me to hold an unapproved or changed announcement. Both warn against trusting role names alone at 14:20. B has the stronger story. At 00:23 it explains the deliberately planted mistake and saves the corrected sign for the teapot payoff at 11:18. B also keeps all three practice prompts closed until prediction time. In A I’d pause at 13:00 on the unmarked draft because pasting the prompt at 13:10 cues both checks."
+  },
+  {
+    "id": "pair22",
+    "block": "2",
+    "scripts": {
+      "A": "g52.md",
+      "B": "w91.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "110111",
+      "errors": [],
+      "barriers": [
+        "Task 3, 03:15–04:00. I can change the picnic details, but the fill-in card and worked example omit the draft-only instruction and separate-helper stop rule. Following the card alone gives me no way to tell which safeguards to preserve."
+      ]
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B makes the shopkeeper weigh a lost discount against a disappointed customer at 00:12. At 01:10 it checks both shared lists and the source. Both scripts let me verify two completions and a 19-word maximum at 02:48–03:15. B’s 03:37–04:00 edit keeps the draft unsent and preserves the entire workflow paragraph. At 08:30 it explains when a rebuttal adds value, and at 13:57 it pairs that choice with the other review options. Both allow three predictions. B explicitly holds an unapproved or altered announcement at 13:33 and gives a full-prompt retry at 14:20. A’s strongest advantage is the teapot story. It discloses the planted error at 00:23, saves the corrected sign for 11:18 and returns to it at 14:33. B reveals the payoff immediately and leaves the deliberate setup unclear until the later prompt."
+  },
+  {
+    "id": "pair31",
+    "block": "3",
+    "scripts": {
+      "A": "w75.md",
+      "B": "g87.md"
+    },
+    "vote": "A",
+    "A": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "A wins on what a beginner can safely repeat. At 00:12 a customer bringing a plate on Friday makes both errors costly. At 10:45 the viewer must decide whether fixing just the item is enough. At 01:10 A covers trusted workspace shares. At 03:01 it isolates the invitation for counting and gives a correction step. Both teach the organizer-to-writer handoff, but A’s 03:48 picnic keeps the draft-only and separate-helper instructions visible. B’s paper exercise drops them, though 14:33 lets me adapt the original by swapping facts. A explicitly connects independent adoption advice to the car rebuttal at 08:40 and gives a repair for duplicate weekend activities at 09:48. Both protect three predictions and require fresh approval after edits. A’s 14:20 recovery card and accompanying text also cover a wrong result despite completed roles. B’s strongest advantage is transparency. At 00:12 it explains who supplied the bad draft, at 11:06 it counts the five turns, and at 13:00 it defines export before asking beginners to compare claims. Its 12:48 reminder that delivery still needs testing is especially useful."
+  },
+  {
+    "id": "pair32",
+    "block": "3",
+    "scripts": {
+      "A": "g87.md",
+      "B": "w75.md"
+    },
+    "vote": "B",
+    "A": {
+      "tasks": "110111",
+      "errors": [],
+      "barriers": [
+        "Task 3, 03:37–04:00. I can change the picnic details, but the model adaptation drops both the draft-only instruction and the separate-helper stop rule. The card gives me no way to tell which safeguards to retain."
+      ]
+    },
+    "B": {
+      "tasks": "111111",
+      "errors": [],
+      "barriers": []
+    },
+    "comparison": "B makes the cost of the bad promise tangible with Friday’s plate at 00:12, then tests a plausible partial fix at 10:45. Both walk me through setup and the first chat. B’s 03:01 isolates the invitation for counting, and 03:48 preserves the safeguards when I adapt it. At 08:40 B directly connects independent dog advice to the car debate. At 09:48 I can fix duplicate walks in a combined schedule, while 11:18 sends changed wording back for approval. Both leave prediction time before all three reveals. B’s 11:51 asks me to locate the rebuttal, and its closing recovery card tells me when to stop or correct and recheck. A’s strongest advantage is transparency. At 00:12 it makes clear the bad draft was supplied for testing. Its 13:00 glossary also explains export before asking beginners to spot the errors."
+  }
+]

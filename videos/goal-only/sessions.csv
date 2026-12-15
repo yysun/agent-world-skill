@@ -1,0 +1,18 @@
+group,role,model,effort,turns,start,end,active,cached,fresh,output,net,total,records,verified,references
+goal14,goal14,gpt-6.3-astra,high,1,2026-12-15T19:28:35.158Z,2026-12-15T19:32:21.392Z,226.234,745472,39053,2570,41623,787095,18,1,20001066 build-skills check.py evidence.md pacing-rules skills/agent-world source.txt video-spec-builder web__run
+goal14,goal14/producer,gpt-6.3-astra,high,1,2026-12-15T19:28:47.925Z,2026-12-15T19:29:14.760Z,26.835,200763,27390,821,28211,228974,6,1,20001066 build-skills check.py evidence.md pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+goal14,goal14/writer,gpt-6.3-astra,high,2,2026-12-15T19:29:26.733Z,2026-12-15T19:32:11.542Z,150.751,793784,41614,8876,50490,844274,17,1,20001066 build-skills check.py evidence.md pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+goal52,goal52,gpt-6.3-astra,high,1,2026-12-15T19:32:24.294Z,2026-12-15T19:36:44.503Z,260.209,1658033,48104,3551,51655,1709688,32,1,20001066 build-skills check.py evidence.md pacing-rules skills/agent-world source.txt video-spec-builder web__run
+goal52,goal52/writer,gpt-6.3-astra,high,3,2026-12-15T19:32:39.083Z,2026-12-15T19:36:21.940Z,154.971,996635,44182,8411,52593,1049228,21,1,20001066 build-skills check.py evidence.md pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+goal52,goal52/learner,gpt-6.3-astra,high,3,2026-12-15T19:34:47.809Z,2026-12-15T19:36:33.767Z,28.005,429485,56038,945,56983,486468,10,1,check.py evidence.md pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder
+goal52,goal52/evidence,gpt-6.3-astra,high,3,2026-12-15T19:34:53.042Z,2026-12-15T19:36:40.965Z,48.34,712433,54810,1700,56510,768943,15,1,20001066 build-skills check.py evidence.md pacing-rules skills/agent-world source.txt video-spec-builder web__run
+goal87,goal87,gpt-6.3-astra,high,1,2026-12-15T19:36:47.093Z,2026-12-15T19:40:24.401Z,217.308,1154601,45991,3187,49178,1203779,24,1,20001066 build-skills check.py evidence.md pacing-rules skills/agent-world source.txt video-spec-builder web__run
+goal87,goal87/writer,gpt-6.3-astra,high,2,2026-12-15T19:36:59.913Z,2026-12-15T19:39:58.118Z,144.43,698107,42728,7846,50574,748681,15,1,20001066 build-skills check.py evidence.md pacing-rules scene-breakdown skills/agent-world source.txt video-spec-builder web__run
+goal87,goal87/facts,gpt-6.3-astra,high,2,2026-12-15T19:39:09.050Z,2026-12-15T19:40:08.442Z,27.2,307805,38946,970,39916,347721,8,1,20001066 evidence.md skills/agent-world source.txt video-spec-builder web__run
+goal87,goal87/teaching,gpt-6.3-astra,high,2,2026-12-15T19:39:14.465Z,2026-12-15T19:40:18.499Z,29.789,317543,41478,1133,42611,360154,8,1,check.py evidence.md pacing-rules source.txt video-spec-builder
+pair11,pair11,gpt-6.3-astra,high,1,2026-12-15T19:40:34.416Z,2026-12-15T19:40:52.605Z,18.189,190929,31159,605,31764,222693,6,1,
+pair21,pair21,gpt-6.3-astra,high,1,2026-12-15T19:40:41.193Z,2026-12-15T19:40:59.545Z,18.352,138495,21268,679,21947,160442,5,1,
+pair31,pair31,gpt-6.3-astra,high,1,2026-12-15T19:40:44.104Z,2026-12-15T19:41:01.108Z,17.004,190982,31156,613,31769,222751,6,1,
+pair12,pair12,gpt-6.3-astra,high,1,2026-12-15T19:40:55.897Z,2026-12-15T19:41:14.073Z,18.176,190015,31127,646,31773,221788,6,1,
+pair22,pair22,gpt-6.3-astra,high,1,2026-12-15T19:41:04.797Z,2026-12-15T19:41:22.986Z,18.189,138360,21186,597,21783,160143,5,1,
+pair32,pair32,gpt-6.3-astra,high,1,2026-12-15T19:41:07.612Z,2026-12-15T19:41:24.057Z,16.445,180814,22130,625,22755,203569,6,1,
