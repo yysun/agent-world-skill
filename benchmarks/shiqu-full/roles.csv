@@ -1,0 +1,29 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+production,sv1p,1,gpt-6.3-astra,high,2026-12-15T23:07:23.240Z,2026-12-15T23:08:27.433Z,64.232,0,4,30181,404593,2797,32978,437571,UI assignment creative density docs engine hierarchy research slides video
+production,sv2p,1,gpt-6.3-astra,high,2026-12-15T23:07:25.339Z,2026-12-15T23:08:24.139Z,58.851,0,4,12760,232833,2265,15025,247858,assignment engine research slides video
+production,sv3p,1,gpt-6.3-astra,high,2026-12-15T23:07:27.865Z,2026-12-15T23:08:23.689Z,55.867,0,4,16294,303466,2307,18601,322067,assignment creative density engine research slides video
+production,sv3t,1,gpt-6.3-astra,high,2026-12-15T23:08:26.535Z,2026-12-15T23:09:31.218Z,64.747,0,0,13171,233639,3599,16770,250409,assignment captions engine evidence manuscripts plan specialist tests
+production,sv2t,1,gpt-6.3-astra,high,2026-12-15T23:08:28.586Z,2026-12-15T23:09:45.408Z,76.879,0,0,14525,237571,4630,19155,256726,assignment captions engine evidence manuscripts plan specialist tests
+production,sv1t,1,gpt-6.3-astra,high,2026-12-15T23:08:30.294Z,2026-12-15T23:09:42.732Z,72.489,0,0,15622,272075,4093,19715,291790,assignment captions engine evidence manuscripts plan sources specialist tests text
+production,sv3r,1,gpt-6.3-astra,high,2026-12-15T23:09:34.886Z,2026-12-15T23:10:35.697Z,60.883,13,0,23292,339276,2852,26144,365420,assignment captions density engine evidence plan sources specialist tests
+production,sv1r,1,gpt-6.3-astra,high,2026-12-15T23:09:44.792Z,2026-12-15T23:10:53.726Z,68.982,13,0,27025,458338,3173,30198,488536,UI assignment captions density engine evidence hierarchy plan sources specialist tests
+production,sv2r,1,gpt-6.3-astra,high,2026-12-15T23:09:47.864Z,2026-12-15T23:10:43.869Z,56.029,13,0,23089,337381,2491,25580,362961,assignment captions engine evidence plan sources specialist tests
+production,sv3c,1,gpt-6.3-astra,high,2026-12-15T23:10:37.465Z,2026-12-15T23:11:06.519Z,29.096,0,0,10031,145577,1055,11086,156663,art art-questions assignment engine evidence plan recover recovery tests text text-questions
+production,sv2c,1,gpt-6.3-astra,high,2026-12-15T23:10:45.940Z,2026-12-15T23:11:03.241Z,17.347,0,0,10136,115607,888,11024,126631,art art-questions assignment engine evidence plan recover tests text text-questions
+production,sv1c,1,gpt-6.3-astra,high,2026-12-15T23:10:55.513Z,2026-12-15T23:11:34.050Z,38.579,0,0,10485,146052,1900,12385,158437,art art-questions assignment engine evidence plan recover tests text text-questions
+production,sv2e,1,gpt-6.3-astra,high,2026-12-15T23:11:08.764Z,2026-12-15T23:12:25.622Z,76.897,13,0,36088,290907,4615,40703,331610,art assignment captions concerns draft editor engine evidence manuscripts plan tests text
+production,sv3e,1,gpt-6.3-astra,high,2026-12-15T23:11:13.327Z,2026-12-15T23:12:40.904Z,87.612,13,0,35630,440502,4996,40626,481128,art assignment captions concerns draft editor engine evidence manuscripts plan tests text
+production,sv1e,1,gpt-6.3-astra,high,2026-12-15T23:11:39.289Z,2026-12-15T23:13:30.991Z,111.732,13,0,40505,652161,6448,46953,699114,art assignment captions concerns draft editor engine evidence manuscripts plan tests text
+production,sv2v,1,gpt-6.3-astra,high,2026-12-15T23:12:30.055Z,2026-12-15T23:13:48.456Z,78.458,13,0,32989,286555,4662,37651,324206,all assignment audit captions engine evidence frozen manuscripts tests verifier
+production,sv3v,1,gpt-6.3-astra,high,2026-12-15T23:12:45.386Z,2026-12-15T23:14:12.645Z,87.313,13,0,35122,375115,5023,40145,415260,all assignment captions engine evidence frozen manuscripts tests verifier
+production,sv1v,1,gpt-6.3-astra,high,2026-12-15T23:13:36.094Z,2026-12-15T23:14:55.685Z,79.644,13,0,35757,339312,4741,40498,379810,all assignment captions engine evidence frozen manuscripts tests verifier
+judge,svjudge3,1,gpt-6.3-astra,high,2026-12-15T23:13:53.831Z,2026-12-15T23:14:36.639Z,42.851,13,0,30660,380313,2025,32685,412998,W X Y Z captions evidence judge manuscripts
+production,sv3e,2,gpt-6.3-astra,high,2026-12-15T23:14:17.729Z,2026-12-15T23:14:35.975Z,18.246,0,0,7255,175571,924,8179,183750,audit corrected frozen
+production,sv3v,2,gpt-6.3-astra,high,2026-12-15T23:14:42.159Z,2026-12-15T23:15:46.090Z,63.931,0,0,14307,241830,4138,18445,260275,all captions evidence frozen revision tests
+judge,svjudge4,1,gpt-6.3-astra,high,2026-12-15T23:14:44.813Z,2026-12-15T23:15:32.966Z,48.196,13,0,30950,413951,2358,33308,447259,W X Y Z captions evidence judge manuscripts
+production,sv1e,2,gpt-6.3-astra,high,2026-12-15T23:15:02.688Z,2026-12-15T23:15:38.532Z,35.844,0,0,9100,328252,1969,11069,339321,audit frozen
+production,sv1v,2,gpt-6.3-astra,high,2026-12-15T23:15:44.472Z,2026-12-15T23:16:44.428Z,59.955,0,0,14767,299612,3669,18436,318048,all captions evidence revision tests
+judge,svjudge5,1,gpt-6.3-astra,high,2026-12-15T23:15:50.963Z,2026-12-15T23:16:26.227Z,35.308,13,0,30114,353841,1519,31633,385474,W X Y Z captions evidence judge manuscripts
+judge,svjudge6,1,gpt-6.3-astra,high,2026-12-15T23:15:53.475Z,2026-12-15T23:16:32.013Z,38.582,13,0,30152,379227,1539,31691,410918,W X Y Z captions evidence judge manuscripts
+judge,svjudge1,1,gpt-6.3-astra,high,2026-12-15T23:16:49.083Z,2026-12-15T23:17:23.990Z,34.951,13,0,30132,354077,1505,31637,385714,W X Y Z captions evidence judge manuscripts
+judge,svjudge2,1,gpt-6.3-astra,high,2026-12-15T23:16:51.744Z,2026-12-15T23:17:32.362Z,40.673,13,0,30448,412153,1747,32195,444348,W X Y Z captions evidence judge manuscripts

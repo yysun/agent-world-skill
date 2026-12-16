@@ -1,0 +1,3 @@
+按图文、分镜、叙事及英文近义词查宿主目录，读候选说明和相关段落。html-ppt、qiaomu-bento-ppt 偏演示制作，creative-production:intake / produce 面向画板，均不用。图审仅借 video-spec-builder 第46–52行逐镜说明信息或节奏作用，不执行启动、计时、联网、制作。
+
+临时审阅方法已调研。文审取 [V&A 展签指南](https://www.vam.ac.uk/blog/wp-content/uploads/VA_Gallery-Text-Writing-Guidelines_online_Web.pdf) 的公众视角、引导观察和承认未知。带参数博客打不开，改核原指南。图审用[哥大教师学院](https://advancingliteracy.tc.columbia.edu/blog/reading-between-the-panels-four-essential-lessons-for-graphic-novel-readers-in-grades-2-5/)的遮文读图、推断间隙，与[耶鲁教学单元](https://teachers.yale.edu/curriculum/units/2025/3/2/3)的转场分析互证，结合展签方法检验图文互补。只借方法。幅数由逐篇试删推导。史实只用本地卡，后续各岗不联网。

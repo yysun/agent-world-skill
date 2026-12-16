@@ -1,0 +1,3 @@
+- 甲　Nieman Storyboard（哈佛大学尼曼基金会）[Natural Narratives](https://niemanstoryboard.org/2007/02/16/natural-narratives/)。从读者未知处起步，测试开篇能否提出值得追下去的问题。与乙交叉核对揭示顺序，决定哪些背景后移。
+- 乙　Picture Book Builders，编辑 Carol Hinz [谈绘本分页](https://picturebookbuilders.com/2020/02/carol-hintz-talks-about-picture-book-pagination/)。翻页带来变化，插图增加意义。测试相邻幅合并是否削弱转折、停顿或图像独有信息，不套用书籍页数。
+- 丙　美国国会图书馆 [Teaching with the Library](https://blogs.loc.gov/teachers/2022/05/using-claim-evidence-and-reasoning-cer-with-primary-source-analysis/)。分开所见与推论，逐项检查依据。结合乙检查插画额外暗示，超出证据卡时收回断言或改构图。插画只用于判断阅读效果。

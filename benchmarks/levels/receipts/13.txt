@@ -1,0 +1,134 @@
+Trial 13 · Completed role reports in chronological order
+
+========================================================
+writer · 2026-12-16T03:59:13.310Z
+
+V1 saved as `v1.md`, identical to `draft.md`. Format passed with 77 rewritten pairs, 15 fresh chats, unchanged prompts and scaffold, four silent windows, 1,600 words and a peak of 120 spoken words per minute. Applied OpenAI Docs for evidence limits and Video Spec Builder for pacing. No live checks.
+
+? W1 | 02:00–02:48 | Can the starter’s wording or helper lineup be presented as observed? | evidence.md, Starter and setup | Fail if the illustrative result appears rehearsed or a fixed team is promised.
+? W2 | 01:00–02:00 | Was setup tested from scratch? | evidence.md, Starter and setup | Fail if setup is presented as tested or universally available.
+? W3 | 03:15–03:26 and later demos | Can answer labels alone confirm separate helpers or the panel establish turn order? | evidence.md, What happened in ChatGPT | Fail if either inference is made.
+
+========================================================
+claims · 2026-12-16T03:59:51.989Z
+
+**V1 REVISE** · Claims support · `e15a3d8e`
+
+- **05:06–05:18** “Mark the exposed picnic spot” and “we’d be eating in the rain” assume an unsheltered spot. The prompt supplies a forecast. Retest both tracks for a conditional risk, such as “If there’s no shelter, where will we eat?”
+- **06:48–07:00** “You still need someone who can come” turns a proposed question into a care requirement. The rehearsal establishes the topic, not the exact quotation. Retest for a paraphrased question about reliable midday care and a check of actual availability.
+
+? C1 | 05:06–05:18 | Was the picnic spot confirmed exposed? | Chat 03 prompt and evidence.md | Fail if exposure is presented as fact.
+
+? C2 | 06:48–07:00 | Did the rehearsal establish a required visit or verbatim question? | evidence.md, Chat 05 | Fail if either is asserted.
+
+? W1 | 02:00–02:48 | Can the starter’s wording or helper lineup be presented as observed? | evidence.md, Starter and setup | Fail if the illustrative result appears rehearsed or a fixed team is promised.
+
+Pass. “Unrehearsed example,” “Example target” and filming checks qualify both.
+
+? W2 | 01:00–02:00 | Was setup tested from scratch? | evidence.md, Starter and setup | Fail if setup is presented as tested or universally available.
+
+Pass. Existing install and access limits explicit.
+
+? W3 | 03:15–03:26 and later demos | Can answer labels alone confirm separate helpers or the panel establish turn order? | evidence.md, What happened in ChatGPT | Fail if either inference is made.
+
+Pass. Done counts establish completions. Answers report order.
+
+Agent World and OpenAI docs accuracy methods applied offline. All 14 counts sum to 48. All 77 cues rewritten, prompts unchanged, peak 120 WPM. No other material findings.
+
+========================================================
+story · 2026-12-16T03:59:55.192Z
+
+**V1 APPROVE — Does the story pay off?** Yes. The Friday shopper holding a plate makes both errors tangible. The starter resolves the dilemma before the ten optional workflows. At 10:45 the deliberate mistake gives the return to the shop a new purpose. Viewers see who catches the error, who revises it and whether the approved words survive. The three predictions transfer that judgment to checkout, receipts and exports. The unsent Sunday invitation closes with a decision the viewer can make independently.
+
+Used `video-spec-builder` and `references/pacing-rules.md` for hook, pacing and reveal checks only. All 77 cue pairs changed on the continuous 14:45 scaffold. All 15 prompts match. Peak 120 spoken words per minute after pauses, counting CSV as three letters. All four holds specify silence and no captions. Practice answers stay masked until 11:51, 12:36 and 13:21.
+
+W1–W3 pass. The starter explicitly labels an example target and requires a filming check. Setup identifies the existing install and variable access. Completed helpers come from Subagents, reported order from the answer.
+
+? W1 | 02:00–02:48 | Can the starter’s wording or helper lineup be presented as observed? | evidence.md, Starter and setup | Fail if the illustrative result appears rehearsed or a fixed team is promised.
+
+? W2 | 01:00–02:00 | Was setup tested from scratch? | evidence.md, Starter and setup | Fail if setup is presented as tested or universally available.
+
+? W3 | 03:15–03:26 and later demos | Can answer labels alone confirm separate helpers or the panel establish turn order? | evidence.md, What happened in ChatGPT | Fail if either inference is made.
+
+? NONE
+
+========================================================
+beginner · 2026-12-16T04:00:03.178Z
+
+**V1 REVISE**
+
+- **03:37–04:00** “Replace the first with the picnic example below” conflicts with “Copy both paragraphs together.” A beginner could duplicate the handoff paragraph. Show copying only the picnic’s first paragraph over the birthday paragraph. Retest for exactly two paragraphs, one stop instruction, no stale details and no Send.
+- **10:10–10:21** “Put one teammate’s name on its own line” directs the viewer to edit the prompt. The helpers do this after Send. Say “A helper passes a question by putting one teammate’s name on its own line. Allow up to six replies.” Retest by pasting unchanged, sending once and tracing the reported exchange.
+
+Paper walkthrough otherwise passed setup, starter, ten workflows, controlled review, three masked predictions and recovery. All 77 pairs changed, timings and 15 prompts match, pauses and speech limits pass. W1–W3 pass. Used Agent World review rules and openai-docs for surface distinctions only. No live checks.
+
+? B1 | 03:37–04:00 | Which paragraph does the viewer replace? | goal.md, invitation and picnic cards | Fail if following instructions duplicates the handoff.
+
+? B2 | 10:10–10:21 | Who writes the standalone mention? | restaurant prompt, SKILL.md | Fail if the viewer is told to add it.
+
+? W1 | 02:00–02:48 | Can the starter’s wording or helper lineup be presented as observed? | evidence.md, Starter and setup | Fail if the illustrative result appears rehearsed or a fixed team is promised.
+
+? W2 | 01:00–02:00 | Was setup tested from scratch? | evidence.md, Starter and setup | Fail if setup is presented as tested or universally available.
+
+? W3 | 03:15–03:26 and later demos | Can answer labels alone confirm separate helpers or the panel establish turn order? | evidence.md, What happened in ChatGPT | Fail if either inference is made.
+
+========================================================
+writer · 2026-12-16T04:00:39.931Z
+
+V2 is ready in `draft.md`. Fixed all four findings across five cues. V1, the scaffold and all prompts remain unchanged. All 77 cues passed, with 1,596 words and a peak of 120 spoken words per minute after pauses.
+
+? NONE
+
+========================================================
+claims · 2026-12-16T04:01:03.124Z
+
+**V2 APPROVE** · Claims support · `acc64589`
+
+- **C1** Shelter remains an open question. Both totals check out.
+- **C2** Midday care is a suggested check. Availability remains unconfirmed.
+- **B1** Replace only the first paragraph. One handoff remains on the unsent card.
+- **B2** The helper writes the mention. The viewer sends the unchanged prompt once.
+- **W1** Starter explicitly unrehearsed. Example wording and actual filming checks remain separate.
+- **W2** Existing installation disclosed. Setup and access are conditional.
+- **W3** Done entries establish completions. The answer reports turns and handoffs.
+
+All 14 rehearsal outcomes and 48 completed roles match the evidence. No new material doubts or regressions.
+
+========================================================
+story · 2026-12-16T04:01:18.817Z
+
+**V2 APPROVE — Story payoff.** The starter solves the shop dilemma before the optional controls. The deliberate review returns to the Friday shopper, and the exercises and closing invitation put the viewer in charge of checking the result.
+
+- **C1, C2 pass.** Shelter and midday care remain open questions. No required visit or invented quotation.
+- **B1, B2 pass.** The timed adaptation replaces only paragraph one and checks for a single handoff. The helper writes the mention.
+- **W1–W3 pass.** The starter remains illustrative, setup is qualified, and helper completion is distinguished from reported turn order.
+
+All 77 cues and 15 prompts pass. Peak 120 spoken words per minute. All four silent holds and three delayed reveals remain intact. No new doubts.
+
+========================================================
+beginner · 2026-12-16T04:01:23.276Z
+
+**V2 APPROVE** · `acc64589`
+
+- **B1** Pass. Replace only the first paragraph. Verify two paragraphs, one handoff, updated facts and no Send. The complete picnic example also works on a blank card.
+- **B2** Pass. The viewer sends the unchanged prompt once. The helper writes the mention.
+- **C1–C2** Pass. Shelter and weekday care remain open questions.
+- **W1–W3** Pass. Starter is illustrative, setup is untested, and reported turns are distinguished from completed helpers.
+
+All 15 demos, ten workflows, controlled review, masked predictions and recovery steps passed the paper walkthrough. All 77 cue pairs, timings, speech limits and original prompts passed. No live checks or new doubts.
+
+========================================================
+coordinator · 2026-12-16T04:01:32.768Z
+
+**APPROVED — 3/3 reviewers**
+
+[Download the complete 14:45 recording script](./final.md) · [First draft](./v1.md)
+
+- **Route:** Agent World `custom-dag` — one writer, three independent reviewers, one revision, unanimous reapproval. Four fresh, isolated native same-model agents across eight turns.
+- **Skills:** `openai-docs` for accuracy and `video-spec-builder` for pacing.
+- **Checks:** 77 rewritten cue pairs, 15 preserved prompts, four exact silent windows, 1,596 spoken words, peak 120 WPM. All passed.
+- **Votes:** Claims, story payoff and beginner usability each approved V2.
+
+`final.md` is byte-for-byte identical to the approved draft.
+
+**Limitation:** Review used only the supplied evidence. First-time setup and the new goal-only starter remain untested in ChatGPT. Both are identified accordingly in the script.

@@ -1,0 +1,21 @@
+{
+  "X": {
+    "scores": [5, 4, 4, 4, 5],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The Friday plate makes the cost of a vague offer concrete. The opening labels the planted error visually, though the voice leaves that explanation until 10:45. Setup distinguishes the existing installation and the starter keeps its possible sign separate from the live answer. The 19-word limit and unsent picnic card work, though 'both safeguards' makes me look back to identify them. The adoption and car exercises distinguish independent answers from answering an objection. The cabin editor catches repeats and the shop reviewer checks changes. All three holds hide the answers and go straight to useful checks. At 14:20 I can retry and leave missing work unfinished, though the voice gives less guidance on an absent panel."
+  },
+  "Y": {
+    "scores": [5, 5, 5, 5, 4],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The plate at the till, explicit planted mistakes and later return to the plate make the review worth watching. The starter labels its rehearsal status, reads the whole request and gives the viewer the final decision. The invitation explains why twenty fails. The picnic card preserves both safeguards visually. The trip budget change reaches a clear verdict. The car's returning speaker, cabin's combined work and sale's exact approval give distinct reasons to choose each. All predictions stay covered and the export terms get a plain explanation. At 14:20 the missing paragraph, unavailable helper and missing panel each get a different response, valuable but crowded into thirteen seconds. The empty park gives the closing edit stakes."
+  },
+  "Z": {
+    "scores": [5, 5, 5, 5, 3],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The opening identifies the planted test aloud. The guide checks installation, and the starter allows the team and screen to vary while labeling the target. The picnic adaptation explicitly preserves separate helpers, the stop rule and the unsent boundary. The adoption callback distinguishes a shared question from assigned risks. The car tests rebuttal, the cabin tests combination and the shop tests approval of the latest version. The first prediction card hints at the objection but leaves the speaker open. All three holds work. Replaying paste and Send after each hold crowds the actual lesson, especially at 13:21 with a replay label, three completions, rejection and two edits in twelve seconds. The retry ends with a clear stop for unverified work."
+  },
+  "pairs": {"XY":"Y","XZ":"Z","YZ":"Y"}
+}

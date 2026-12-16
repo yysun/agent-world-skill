@@ -1,0 +1,4 @@
+pair,first,second,first_block_wins,second_block_wins,split
+ab,3.0,3.0,1,1,1
+ac,4.0,2.0,1,0,2
+bc,6.0,0.0,3,0,0

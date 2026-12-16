@@ -1,0 +1,19 @@
+FAIL
+
+SHA-256 416395e503bf973a3364e8ca8e531facf9893f5bbe2d8e1cd72b0955483e4757 matches 1c/frozen.md.
+
+1. PASS. Prescribed audit yielded 77 cues, 1,645 words, peak 130.9 wpm and no errors. Independently checked continuous times from 00:00 to 14:45, deducting 3/5/5/5 seconds for the holds. Peak stays 24 words in 11 seconds even splitting hyphens and spelling out CSV. Both tracks use the narration column. Scaffold, rewrite and prompt preservation rely on the supplied validator.
+2. PASS. At 00:12 a Friday shopper expects a half-price plate. At 00:23–01:00 a reviewer catches the scope and day errors and a writer repairs them. 01:00–02:00 labels the existing install and covers trusted sharing, editor with full instructions, and Installed, consistent with the setup evidence.
+3. PASS. The exact one-paragraph starter precedes any workflow selection. 02:24 calls it unrehearsed and requires verification during filming. The planner chooses approach, helpers and checks. 02:37 checks only mugs, fifty percent, this Saturday and draft only.
+4. PASS. All 15 sequences show New chat, @agent, agent world under Skills, full paste, Send, Subagents and answer inspection. Selection and paste are split across cues. Practice pastes run under cover, shortened waits labeled. Checks in sequence cover the sign, invitation facts and length, portions, $64 to $60, lake limits, weekday care, Orders path, item order, mileage and cost, Sunday finish, timing stages, approved copy, rebuttal, two receipt risks and export scope. Counts for 01–14 sum to 48 per evidence. See R2 for recovery.
+5. PASS. Chats 01–10 demonstrate organizer to writer, menu to shopping list, two risk reports merged, recommendation checked against raw figures, identical question to three perspectives, one specialist selected, labeled cleaning stages, buyer rebuttal, two days combined and self-directed restaurant questions. 02:48 starts the invitation, 03:37 adapts it off chat. 10:45 explicitly plants an error and 11:06–11:30 shows rejection, correction and approved copy.
+6. FAIL. All four holds exclude speech and captions. Checkout and receipts pose questions and explain answers after silence. Cue 70 at 13:10 asks “Would you approve this draft or send it back?” then immediately says “Find two problems.” This tells viewers the draft is defective before they decide. The first words of cue 71 confirm the implied choice, “Send it back.” Either ask solely which changes to request, or keep the binary choice and replace the last instruction with “Why?” Use the same neutral question on the card. Retest through 13:20 with the reveal hidden. The presenter should supply only the facts and question, leaving viewers to decide whether problems exist. Verify 13:21 still explains the audience and file type and rerun the full audit.
+
+W1. PASS. “Example target” labels the line separately from the actual reply. Missing panel means “Separate helpers unconfirmed.” Names alone prove nothing.
+W2. PASS for masking. Cues 62, 66 and 70 cover Copy before expansion, expose Send only for the click and keep just facts and questions during silence. The spoken clue in cue 70 precedes the hold and is addressed in test 6.
+R1. PASS. 01:48 directs viewers to help only if Skills is missing or neither route works.
+R2. PASS. 02:24 points to 14:20. Missing helpers alone trigger one fresh retry with the complete request, another panel check and unfinished status if unresolved.
+R3. PASS. 11:18 conditions review on an edit. The preserved line matches rehearsal 11.
+R4. PASS. 11:30 explicitly applies prediction before Copy to all three exercises. The cards repeat that direction before the masked clicks.
+R5. PASS. 12:36 says “could” and labels duplicate delivery “Example.” Evidence 13 supports the two proposed checks.
+R6. PASS. Spelling C S V yields 23 and 24 words against 27 allowed per cue.

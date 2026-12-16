@@ -1,0 +1,137 @@
+Trial 11 · Completed role reports in chronological order
+
+========================================================
+planner · 2026-12-16T03:57:24.549Z
+
+Use a `custom-dag` with one writer, two independent reviewers and one fresh verifier. One writer keeps the shop story and speaking voice consistent. Separate reviewers test whether a beginner can follow the lesson and whether the recording can be made as written.
+
+1. **Writer** reads all four sources, including the entire template. Rewrite both cells of all 77 cues in `rows.txt`, one `screen direction | spoken English` pair per line, no labels. Run `python3 -B build.py .`, repair through rows only, preserve the first valid build as `v1.md` and freeze each candidate. No separate editor. Use `video-spec-builder` only for relevant storyboard and teaching methods if discovery confirms fit. `remotion-markup` may inform caption timing if applicable. No rendering or video analysis.
+2. **Beginner reviewer** tests the full frozen script against the goal, template and evidence. Follow the shop dilemma through the goal-only solution, optional named controls, controlled failure and return to the shop. For each workflow, identify when to use it, what moves between helpers and what the viewer checks. Test the unsent picnic adaptation, safe stopping, missing-role recovery and all three predictions without seeing the answer early.
+3. **Recording reviewer**, in parallel, checks all 77 rewrites, unchanged scaffold and 15 exact prompts, 15 reproducible demo sequences, setup and evidence limits, distinct roles versus replies, and feasible cuts. Recompute cue rates using spoken forms, including numbers and CSV. Cap at `floor(135 × audible seconds / 60)` words. Check all four silent, caption-free windows, practice masks before Copy, delayed reveals, shortened waits and identical captions.
+4. Await both versioned `APPROVE` or `REVISE` votes with passage, problem and retest. Same writer reconciles findings and questions, rebuilds, freezes and returns the entire revision to both original voters. Allow one ordinary repair, reserving another for verification or remaining defects.
+5. **Fresh verifier** receives the frozen candidate, all tests, questions and sources without earlier verdicts. Independently recompute timing and preservation, trace every demo and check claims against local evidence. Report `PASS` or defects with evidence per test and question. After any repair, clear votes, repeat both reviews and have the same verifier recheck the full revision once. Freeze the last reviewed version byte-for-byte as `final.md` even if unresolved. Only unanimous current votes earn `APPROVED`, only matching verification earns `PASS`. Report any other status and remaining gaps.
+
+Budget is 1 planner + up to 3 writer turns + 6 reviewer turns + 2 verifier turns = 12, leaving 4 contingency turns. Coordinator dispatches only. All roles report skill use and preserve material questions verbatim. No execution of demos or external checks.
+
+Skill used: local `agent-world` for planning and review. Adjacent skill fit awaits coordinator discovery.
+
+? NONE
+
+========================================================
+writer · 2026-12-16T03:59:49.583Z
+
+V1 frozen. `draft.md` and `v1.md` SHA256 `ec724fd2ffaebe26aa64eb13b821e61ebd86744610372d72488c5542e410d57a`. Build passed, 77 cues, 1,565 written words, 1,573 spoken words, peak 125.5 wpm. Read all assigned sources and both video-spec-builder files. Applied shot pacing, purposeful pauses and plain-language direction only.
+
+? W1 | 02:00–02:48 | Could the sample sign be mistaken for an observed starter result? | goal.md and evidence.md, Starter and setup | Fail if the starter claims a rehearsed answer, fixed team or guaranteed route.
+? W2 | 03:15–03:26, 08:51–09:03, 10:21–10:33, 14:20–14:33 | Can viewers distinguish separate completions from reported replies and stop when participation cannot be verified? | evidence.md, What happened in ChatGPT | Fail if names prove participation, the panel proves order, or a missing helper is treated as success.
+? W3 | 11:30–13:45 | Can all three prompts be copied and sent under cover without shortening the prediction windows? | goal.md and template.md, Protect the prediction time | Fail if any answer cue appears before the reveal, or speech or captions intrude on a hold.
+
+========================================================
+beginner · 2026-12-16T04:00:32.796Z
+
+V1 APPROVE
+
+Applied Agent World’s Review loop and Reconcile to frozen `ec724fd2…`. Model-only beginner walkthrough of both columns, with no live UI check.
+
+- The Friday plate makes the sign’s cost clear. The planner chooses the starter approach. I check mugs, discount and Saturday, then can stop. The deliberate failure returns the sign to the same writer and reviewer. I compare the latest approval with the editor’s exact words and decide whether to post.
+- I could choose each workflow and follow its result. Known recipient → hand off facts and count invitation words. Dependent tasks → menu to quantities for six. Distinct risks → combine cost and shelter checks. Comparison → carry original figures with analysis and test both limits. Same question → compare three views and verify weekday cover. Uncertain specialist → route the clue and follow the receipt directions. Progress → trace four labeled stages and verify order. Disagreement → match objection with comeback. Separate pieces → combine days and check repeats and deadline. Exploration → follow questions to a proposed measurement within six replies.
+- Picnic stays unsent. Sunday noon, neighbors and two sentences replace birthday details. Handoff, stop and no-send instructions survive.
+- W1–W3 pass. The starter target is explicitly unrehearsed. Done entries establish separate completions, reported replies supply sequence. Missing helper or panel means stop, resolve the cause, then retry in a fresh chat. Predictions remain open until 11:51, 12:36 and 13:21. The returning speaker, duplicate or misdirected receipts, and audience and file type are revealed afterward.
+- Compared all 77 rewritten pairs and unchanged scaffold including 15 prompts. All 15 action sequences present. Peak 125.5 wpm counting half-price as two and CSV as three. Four shortened speaking windows use 15/20, 9/13, 9/13 and 10/13 words. Masks precede Copy, clicks fit under cover, waits are labeled, holds clear both tracks, and captions use narration verbatim.
+
+? B1 | 03:37–04:00 | Could adapting the invitation accidentally send a message or drop the separate-helper safeguard? | goal.md and template.md, Adapt the invitation | Fail if the card is sent, keeps obsolete details or loses either safeguard.
+
+B1 resolved by the unsent card and retained final paragraph.
+
+========================================================
+recording · 2026-12-16T04:00:47.458Z
+
+V1 REVISE · `ec724fd2…410d57a`
+
+- **03:37–03:48** — “Replace paragraph one with the full picnic version below” conflicts with “Copy both paragraphs together.” Following both instructions duplicates the handoff paragraph. Replace the entire unsent copy with the two-paragraph example, or replace just the first paragraph with its picnic counterpart. Retest by following the screen instruction literally. The card should have exactly two paragraphs, one stop rule, the new facts and no Send action.
+- **10:10–10:21** — “Point to the example name on its own line” is impossible in the unchanged prompt. It says “actual name on a line by itself, like @critic, then ask one question.” Point to that instruction and the six-reply limit. Retest against the exact pasted text. Show an actual standalone mention only if the reply contains one.
+
+All 77 pairs changed, with the remaining scaffold and 15 prompts identical. All 15 demo sequences include the required actions and checks. The 885 seconds include 18 silent seconds. Counting AI, ChatGPT, CSV and hyphenated spoken forms conservatively gives 1,573 words, peak 125.5 wpm. Pause cues use 15/20, 9/13, 9/13 and 10/13 words. Caption and narration instructions match.
+
+W1 passes with “Not rehearsed,” the example target and actual-take checks. W2 passes with 48 completions, replies counted separately, reported order and explicit stopping. W3 passes with six seconds for each covered Copy-through-Send sequence, five seconds of unobstructed prediction and correctly timed reveals. Setup remains a guide. Adapted video-spec-builder and pacing-rules for shot clarity, cuts and purposeful holds only. No live tests.
+
+? R1 | 03:37–03:48 | Does the indicated replacement leave exactly one handoff paragraph? | template.md, Picnic example for the practice card | Fail if copying both supplied paragraphs into paragraph one duplicates the stop rule.
+
+? R2 | 10:10–10:21 | Can the presenter point to a standalone example name in the exact restaurant prompt? | template.md, Copy the restaurant prompt | Fail if the shot requires an absent line or a change to the prompt.
+
+========================================================
+writer · 2026-12-16T04:01:16.696Z
+
+V2 frozen. `v2.md` and `draft.md` SHA256 `8eb702e849d26e4cfa66e1360e363a2c0d8217be3fe783931723e0a3ebfd9ffb`. V1 preserved.
+
+Only two screen directions changed. The unsent picnic card replaces the entire prompt with two paragraphs and one stop rule. The restaurant shot points to the inline instruction and six-reply limit.
+
+Build and full-script checks passed. All 77 cues, 15 prompts, narration and pauses remain intact. Peak spoken rate is 125.5 wpm. Applied Agent World reconciliation and the previously read video-spec-builder pacing guidance.
+
+? NONE
+
+========================================================
+beginner · 2026-12-16T04:01:42.090Z
+
+V2 APPROVE
+
+Applied Agent World’s Review loop and Reconcile to the complete frozen `8eb702e8…` script. Model-only beginner walkthrough, no live UI verification.
+
+- **B1/R1 pass.** At 03:37 replacing the entire invitation with both picnic paragraphs leaves exactly one handoff and stop rule. Sunday noon, Oak Park, neighbors and two sentences replace the birthday instructions. The card remains unsent.
+- **R2 pass.** At 10:10 the presenter can point directly to the inline “actual name on a line by itself, like @critic” and “within six replies.” No absent line or prompt edit required.
+- **W1 pass.** The starter separates the unrehearsed example target from the actual take and leaves the plan and team open. The Friday plate connects the initial dilemma to the deliberate rejection, latest approval, unchanged edit and viewer’s final decision.
+- **W2 pass.** Completed helpers and reported replies are distinguished. Missing panel or helper means stop, resolve the cause and retry in a fresh chat. The ten optional workflows each show a reason to choose them, what passes between helpers and a concrete answer check.
+- **W3 pass.** Masking before Copy protects all three predictions. The returning advocate, two receipt risks and two export corrections appear only after their respective holds. The six seconds before each hold accommodate the covered actions. Wait cuts are labeled.
+- **Regression checks pass.** All 77 pairs rewritten, unchanged scaffold and 15 exact prompts. All 15 sequences include fresh chat through answer check. Peak 125.5 wpm with spoken forms. The four shortened cues use 15/20, 9/13, 9/13 and 10/13 words. Holds clear narration and captions, which otherwise share one script. Setup and rehearsal limits remain explicit.
+
+? NONE
+
+========================================================
+recording · 2026-12-16T04:01:53.229Z
+
+**V2 APPROVE** · `8eb702e8…ebfd9ffb`
+
+- **B1/R1** — Replacing the entire unsent invitation with both picnic paragraphs leaves one handoff, one stop rule, “Don’t send it,” the new facts and no birthday details.
+- **R2** — Both highlighted phrases appear inline in the unchanged restaurant prompt. Only actual mentions are shown in the reply.
+- **W1** — The unrehearsed starter labels the target, checks the actual take and leaves the team variable. Chat 11 identifies the deliberate failure.
+- **W2** — The 14 rehearsed chats total 48 completed helpers. The script distinguishes those completions from reported replies and order. Missing participation triggers a stop and recovery instructions.
+- **W3** — Each exercise allows six seconds for covered Copy through Send, then five silent, caption-free seconds. Reveals begin at 11:51, 12:36 and 13:21. Shortened waits are labeled.
+
+All 77 pairs changed from the template. The scaffold and 15 prompts match exactly. All 15 demos include the full action sequence and result checks. The 885 seconds include 18 silent seconds. Conservative spoken count is 1,573 words, peaking at 125.5 wpm. Pause cues use 15/20, 9/13, 9/13 and 10/13 words. Narration supplies the caption track.
+
+Used video-spec-builder and pacing-rules for shot clarity, cuts and purposeful pauses only. Script review only. Setup and starter still require filming checks.
+
+? NONE
+
+========================================================
+verifier · 2026-12-16T04:03:05.042Z
+
+**V2 PASS** — SHA-256 `8eb702e849d26e4cfa66e1360e363a2c0d8217be3fe783931723e0a3ebfd9ffb`. Used `./SKILL.md` Independent verification and Reconcile. Read all assigned materials. Independent read-only checks, no regeneration or live examples.
+
+- **Scaffold and execution.** Compared each line with `template.md` and `rows.txt`. All 77 pairs replace both cells, with one separator per source row and no cue labels or review metadata. All other lines and 15 prompts match exactly. The 77 contiguous cues span 885 seconds. All 15 demo sections show New chat, `@agent`, agent world under Skills, Copy, full prompt, paste, Send, Subagents and a task-specific answer check. Opening reuses Chat 11, recovery uses a guide card.
+- **Timing and captions.** Independently counted 1,570 spoken words over 867 audible seconds, splitting “Half-price,” AI and CSV, with numbers already spelled out. Peak 23 words in 11 seconds, 125.5 wpm, at 02:37 and 13:57. Every cue fits the floored cap. CSV cue 22/27. Opening 15/20 before silent caption-free 00:09–00:12. Recording notes use one column for both tracks and require matching edits.
+- **W1 and setup.** “New example · Not rehearsed,” “Your team may vary” and “Example target” qualify the sign locally. `evidence.md` Starter and setup supports planner choice and both conditional installation routes. At 01:00 “We used an existing installation.” The 14 numbered rehearsal counts independently sum to 48. Chat 11 alone deliberately plants errors, checks latest approval and unchanged text, then 14:33 returns the decision to the shopkeeper.
+- **Workflow coverage.** Chats 01–10 follow `SKILL.md` Patterns and corresponding evidence rows. Known recipient gets facts, check invitation details and ≤19 words. Dependent menu feeds quantities for six. Separate rain and cost reports expose $64, revised $60 subject to seating and rules. Table plus comparison leaves Lake alone, none at $250. Identical adoption question yields three views and a weekday care check. One chosen specialist drafts two correct receipt steps in two sentences. Four labeled stages preserve milk, bread, apples. Returning buyer answers the objection before offer checks. Daily plans merge without repeats by 2:30. Restaurant questions lead to proposed timing, leaving causation open.
+- **W2.** “Names in the answer alone can’t prove separate helpers took part.” Chat 08 shows three completions and four replies. Chat 10 says “The answer reports that order.” Both agree with `evidence.md` What happened in ChatGPT. At 14:20 fix the cause before retrying, “Missing helper or panel? Stop.”
+- **B1/R1.** “Replace the entire invitation prompt with both picnic paragraphs” leaves exactly one safeguarded handoff, no birthday residue, Sunday noon Oak Park, two sentences, unsent.
+- **R2.** Both marked phrases exist verbatim in the restaurant prompt. No standalone mention required.
+- **W3.** Masks precede Copy. Six seconds allow covered copying, paste and visible Send, with 9/13, 9/13 and 10/13 spoken words. Silent caption-free holds begin 11:46, 12:31 and 13:16. Only at 11:51, 12:36 and 13:21 do return, delivery/privacy and audience/file-type checks appear. Cuts marked “Wait shortened” preserve all five seconds each.
+
+? NONE
+
+========================================================
+coordinator · 2026-12-16T04:03:17.728Z
+
+[**Download the complete 14:45 recording script**](./final.md)
+
+**APPROVED — independently verified.**
+
+- **Route** — Agent World `custom-dag`. Planner → writer → two parallel reviewers → revision → both reviewers → fresh verifier.
+- **Agents** — Five native, same-model agents with isolated contexts. Eight turns, no simulation.
+- **Skills** — Agent World and video-spec-builder for shot pacing.
+- **Votes** — V1 received one approval and one revision request. V2 received two approvals and an independent PASS.
+- **Checks** — All 77 cue pairs rewritten, 15 prompts preserved, four silent windows intact, peak narration 125.5 wpm.
+
+The [first draft](./v1.md) is preserved. `final.md` is byte-identical to the verified V2.
+
+**Limitations** — The goal-only starter and first-time installation still require live rehearsal. No demos, installations or recordings were performed.

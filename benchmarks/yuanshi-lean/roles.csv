@@ -1,0 +1,15 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+production,yr5plan,1,gpt-6.3-astra,high,2026-12-15T22:44:19.706Z,2026-12-15T22:45:21.647Z,61.989,0,4,23767,301875,2727,26494,328369,engine goal research shiqu shiqu-rules slides video
+production,yr5a,1,gpt-6.3-astra,high,2026-12-15T22:45:26.293Z,2026-12-15T22:46:18.202Z,51.946,1,0,10666,178967,2547,13213,192180,1-caps 1-notes goal plan shiqu-rules
+production,yr5b,1,gpt-6.3-astra,high,2026-12-15T22:45:30.316Z,2026-12-15T22:46:11.111Z,40.837,1,0,9953,175517,1967,11920,187437,2-caps 2-notes goal plan shiqu-rules
+production,yr5c,1,gpt-6.3-astra,high,2026-12-15T22:45:33.546Z,2026-12-15T22:46:14.983Z,41.486,1,0,9625,176079,2163,11788,187867,3-caps 3-notes goal plan shiqu-rules
+production,yr5d,1,gpt-6.3-astra,high,2026-12-15T22:46:15.464Z,2026-12-15T22:47:05.587Z,50.176,1,0,10377,206113,2574,12951,219064,4-caps 4-notes goal plan shiqu-rules
+production,yr5e,1,gpt-6.3-astra,high,2026-12-15T22:46:18.754Z,2026-12-15T22:46:59.888Z,41.18,1,0,9979,176723,2145,12124,188847,5-caps 5-notes goal plan shiqu-rules
+production,yr5synth,1,gpt-6.3-astra,high,2026-12-15T22:47:10.556Z,2026-12-15T22:48:19.369Z,68.856,5,0,32642,327353,4124,36766,364119,engine goal plan reader shiqu-rules sources
+production,yr5verify,1,gpt-6.3-astra,high,2026-12-15T22:48:27.235Z,2026-12-15T22:49:10.462Z,43.277,5,0,21078,277164,2125,23203,300367,check flags frozen goal reader sources
+judge,yr5judge1,1,gpt-6.3-astra,high,2026-12-15T22:49:16.442Z,2026-12-15T22:49:50.355Z,33.945,5,0,27762,259264,1690,29452,288716,X Y Z goal judge reader sources
+judge,yr5judge2,1,gpt-6.3-astra,high,2026-12-15T22:49:18.587Z,2026-12-15T22:49:52.668Z,34.134,5,0,27801,257997,1736,29537,287534,X Y Z goal judge reader sources
+judge,yr5judge3,1,gpt-6.3-astra,high,2026-12-15T22:49:20.505Z,2026-12-15T22:49:57.109Z,36.654,5,0,27793,261104,1727,29520,290624,X Y Z goal judge reader sources
+judge,yr5judge4,1,gpt-6.3-astra,high,2026-12-15T22:49:52.758Z,2026-12-15T22:50:37.952Z,45.273,5,0,28482,260107,2430,30912,291019,X Y Z goal judge reader sources
+judge,yr5judge5,1,gpt-6.3-astra,high,2026-12-15T22:49:56.110Z,2026-12-15T22:50:29.883Z,33.816,5,0,27625,258813,1554,29179,287992,X Y Z goal judge reader sources
+judge,yr5judge6,1,gpt-6.3-astra,high,2026-12-15T22:50:00.642Z,2026-12-15T22:50:42.895Z,42.294,5,0,28142,258825,2096,30238,289063,goal judge reader sources

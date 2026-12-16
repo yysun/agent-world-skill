@@ -1,0 +1,125 @@
+Trial 23 · Completed role reports in chronological order
+
+========================================================
+writer · 2026-12-16T04:05:02.701Z
+
+V1 is ready for review. All 77 cues and 15 prompts passed the build checks. Expanded speech peaks at 135 words per minute. The setup and starter remain untested. I flagged a possible early hint in the final prediction exercise.
+
+========================================================
+support · 2026-12-16T04:05:36.180Z
+
+**V1 REVISE**
+
+**13:10–13:21** — “Like the shop sign, this promises too much. What’s missing?” gives away the overclaim before the viewer predicts both defects. Replace with “Compare the two lines. Which two details need fixing?” Retest narration, captions and visuals through 13:20. Neither issue should be identified before 13:21.
+
+**Checks**
+
+- W1–W2 pass. Setup identifies the existing install and variable access. The starter labels the sample “Example only” and requires checking the actual take.
+- W3 passes. The 14 evidence rows total 48 completed helpers. The script uses Done for completions and reported replies for order and reuse. No concurrency claim.
+- W4 passes for screen handling. All three prompts are masked before opening Copy. W5 fails for narration as noted.
+- W6 passes at exactly 135 wpm, counting “Half-price” as two words. All 77 cue pairs changed, timings total 885 seconds, all four pauses are caption-free, and all 15 prompts match exactly.
+- All demo actions, ten workflow names, invitation adaptation, deliberate review, arithmetic, shopping order, cabin deadline and practice outcomes match the supplied materials.
+
+? S1 | 13:10–13:21 | Does “this promises too much” identify the overclaim before the prediction? | goal.md and template.md Recording notes | A substantive answer is audible or captioned before 13:21.
+
+Used Agent World and the OpenAI docs surface distinction. Read-only review of supplied sources. No live interface, first installation, starter run or filmed timing verified.
+
+========================================================
+story · 2026-12-16T04:05:42.629Z
+
+**V1 REVISE**
+
+- **13:10–13:21** — “Like the shop sign, this promises too much. What’s missing?” diagnoses an overclaim and an omission before viewers can judge the draft. Use “Compare the two lines. What would you ask the writer to change?” Retest with sound and captions. Through 13:20, viewers should get only the facts and a neutral question. Reveal both errors at 13:21.
+- **10:10–10:21** — “Point to the single name on its own line” cannot be filmed from the preserved prompt. `@critic` appears inline. The narration also tells the viewer to put a name on its own line. Point to “like @critic” and say “Each helper can pass a question to one teammate by naming them on a separate line. Limit the exchange to six replies.” Retest against the unchanged prompt and show a standalone name only if the reply contains one.
+
+The Friday plate gives the shop a real consequence. The goal-only fix and deliberate rejection pay it off in two distinct ways. The optional workflows give viewers useful choices, especially the picnic versus adoption and dinner versus weekend comparisons.
+
+**Checks** — Local Agent World review rules and adapted video-spec-builder pacing guidance. Read all 77 pairs. The scaffold audit passed, with 15 unchanged prompts, 885 contiguous seconds, four silent caption-free windows and a shared narration/caption source. Counting hyphenated words separately and spelling out CSV gives a peak of 135 wpm. W1–W4 and W6 pass. W5 fails as above. No live execution, recording or account verification.
+
+? P1 | 13:10–13:21 | Does the narration disclose the two kinds of error before the learner predicts them? | goal.md, template.md Recording notes | A diagnosis is audible or captioned before 13:21.
+
+? P2 | 10:10–10:21 | Does the pasted prompt actually contain a standalone name the presenter can point to? | template.md restaurant prompt, goal.md | The shot requires changing the prompt or inventing a visible line.
+
+========================================================
+beginner · 2026-12-16T04:05:53.839Z
+
+**V1 REVISE**
+
+- **10:10–10:21** — “Point to the single name on its own line” is impossible in the preserved prompt. `@critic` appears inline. The narration also sounds like the viewer should edit the prompt. Highlight “like @critic” and say, “Ask each helper to put the next teammate’s name on its own line. Stop after six replies.” Retest by pasting the unchanged prompt and locating the highlighted text.
+- **13:10–13:21** — “This promises too much” gives away the overclaim before the prediction. Replace with “Compare the two lines. What would you ask the writer to change?” Retest audio, captions and frames through 13:20 for clues. Reveal both fixes at 13:21.
+- **14:08–14:20** — “Paste both paragraphs” fails for the one-line starter. Use “Paste the whole prompt.” Retest recovery from a stopped starter and a stopped invitation. Both should work without inventing or dropping instructions.
+
+**Checks** — Read local Agent World `SKILL.md` and all five supplied files. Compared 77 rewritten pairs, 885 continuous seconds, 15 unchanged prompts, four silent windows and all 15 fresh-chat sequences. Walked through setup, selection, starter, ten workflows, unsent adaptation, custom approval, three predictions, corrections, stops and unconfirmed helpers. W1–W4 pass with the supplied guide, example labels, panel/report distinction and masking. W5 fails above. W6 passes at 27 spoken words in 12 seconds, exactly 135 wpm. No cue exceeded the cap counting CSV as three letters and splitting hyphenated words. Paper review only. No live setup, starter run, filming or caption playback.
+
+? B1 | 10:10–10:21 | Can a viewer locate a standalone name in the pasted request, and who must put it there? | template.md restaurant prompt, SKILL.md Run | The shot requires nonexistent text or tells the viewer to edit the preserved prompt.
+? B2 | 13:10–13:21 | Can a beginner independently identify both errors before hearing the diagnosis? | goal.md, template.md Recording notes | Narration or captions disclose the overclaim before 13:21.
+? B3 | 14:08–14:20 | Can a viewer retry the starter using the same recovery card? | goal.md, template.md starter and invitation prompts | The card asks for a second paragraph that does not exist.
+
+========================================================
+writer · 2026-12-16T04:06:25.327Z
+
+V2 is ready for all three reviewers. Updated four cues across the three requested fixes. V1 remains unchanged.
+
+All 77 cues and 15 prompts passed. Expanded speech peaks at 135 WPM. The final prediction stays neutral until 13:21. The restaurant highlight matches the supplied prompt, and the retry card covers both prompt lengths.
+
+Used the same three skills and supplied evidence. Verification was script-only. W1–W6 carry forward. No new doubts.
+
+========================================================
+support · 2026-12-16T04:06:59.749Z
+
+**V2 APPROVE** — frozen `8470a107c3eb`. No unsupported claims or regressions found.
+
+- W1–W3 pass. Setup and starter remain qualified. The 14 rehearsal rows total 48 helpers. The panel establishes completions, while the answer reports turns and reuse.
+- W4–W5, S1, P1, B2 pass. All predictions remain masked. “Compare the two lines. What would you ask the writer to change?” gives no diagnosis before 13:21.
+- P2, B1 pass. The request highlights the actual inline `@critic` example. The helper puts the name on a separate line. The shot requires visible evidence in the reply.
+- B3 passes. “Paste the whole prompt” covers the starter and numbered demos.
+- W6 passes at 27 words in 12 seconds, exactly 135 wpm. All 77 rewritten pairs, 885 seconds, four silent windows, 15 unchanged prompts, demo controls and answer checks passed.
+
+Used Agent World and the OpenAI docs surface distinction. Supplied sources only. No live rehearsal or filming verified.
+
+? NONE
+
+========================================================
+story · 2026-12-16T04:07:03.331Z
+
+**V2 APPROVE** · `8470a107c3eb`
+
+The Friday plate makes the stakes clear. The starter solves the shop’s problem, the deliberate review tests how to catch it, and the practice tasks let viewers apply the lesson.
+
+- **W1–W3 pass.** Setup and starter limits are explicit. The panel supports separate completions. The answer reports order and reuse.
+- **W4–W5, S1, P1, B2 pass.** All three predictions stay masked. The export question is neutral until 13:21.
+- **P2, B1, B3 pass.** The presenter points to inline `@critic`. Helpers supply standalone names. “Paste the whole prompt” works for the starter too.
+- **W6 passes.** Counting “half-price” as two words gives 27 words in 12 seconds, exactly 135 wpm.
+
+Rechecked all 77 cues, 15 unchanged prompts, 14:45 runtime, four silent windows and shared narration/caption instructions using local Agent World rules and adapted video-spec-builder pacing guidance. Script review only. No live rehearsal or recording.
+
+? NONE
+
+========================================================
+beginner · 2026-12-16T04:07:12.720Z
+
+**V2 APPROVE** — Frozen draft `8470a107c3eb`. No regressions found.
+
+- **B1/P2** — The restaurant prompt contains “like @critic” inline. Helpers supply standalone names. The shot shows one only if present in the reply.
+- **B2/P1/S1/W5** — The export question stays neutral. Both diagnoses wait until 13:21.
+- **B3** — “Paste the whole prompt” works for the one-line starter and two-paragraph invitation.
+- **W1–W4** — Setup is labeled guidance, the starter remains illustrative, completion evidence is distinguished from reported handoffs, and all three predictions preserve the viewer’s choice before reveal.
+- **W6** — 27 spoken words in 12 seconds, exactly 135 wpm.
+
+Reread all 77 cues and checked 885 continuous seconds, four silent windows, 15 unchanged prompts, every fresh-chat sequence and answer check, ten workflows, unsent adaptation, approval and recovery. Used local Agent World instructions and supplied sources only. Paper review cannot verify live installation, starter behavior or recorded captions.
+
+? NONE
+
+========================================================
+coordinator · 2026-12-16T04:07:21.558Z
+
+**APPROVED · 3/3 reviewers**
+
+[Download the complete 14:45 recording script](./final.md) · [First draft](./v1.md)
+
+- **Route** — Agent World `custom-dag`, one writer and three independent reviewers. Four fresh, isolated, same-model native agents across eight turns.
+- **Skills** — `openai-docs` for accuracy and `video-spec-builder` for pacing.
+- **Votes** — V1 received three REVISE votes. V2 received unanimous approval for factual support, story payoff and beginner usability.
+- **Checks** — All 77 cues rewritten, 15 prompts preserved, four silent windows intact, maximum spoken pace 135 WPM. Final file matches the approved draft byte for byte.
+
+**Limitation** — Review used supplied evidence only. First-time installation and the new starter still require live verification during filming.

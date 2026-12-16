@@ -1,0 +1,2 @@
+? W1 | 02:00–02:48 | Can a viewer tell which starter details still need checking during filming? | goal.md and evidence.md Starter and setup | An unrecorded plan, team, interface or sign is presented as observed or guaranteed.
+? W2 | 01:00–02:00 | Could a beginner mistake either setup route for a tested first installation available to every account? | evidence.md Starter and setup and template.md Setup card | The guidance implies universal access or claims a first installation was rehearsed.

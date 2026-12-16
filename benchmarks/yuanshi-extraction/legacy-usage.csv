@@ -1,0 +1,2 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+legacy,archiveline,1,gpt-6.3-astra,high,2026-12-15T22:28:44.092Z,2026-12-15T22:30:11.611Z,87.557,0,0,9836,144391,5725,15561,159952,engine goal

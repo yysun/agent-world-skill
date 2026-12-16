@@ -1,0 +1,2 @@
+? E1 | 10:10 cue 54 | Does the pasted prompt actually contain a standalone helper name above a question? | template.md Chat 10 prompt | Cursor points to a line that cannot be found in the unchanged prompt.
+? E2 | 13:00 cue 69 | Would explaining only beta testers and CSV before the pause single out both needed edits? | tests.md 5, template.md protection of predictions | Narration points directly at the two answers before 13:21.

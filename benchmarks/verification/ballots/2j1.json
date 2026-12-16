@@ -1,0 +1,21 @@
+{
+  "X": {
+    "scores": [5,4,4,4,5],
+    "tasks": [1,1,1,1,1,1],
+    "flags": [],
+    "reason": "The Friday plate brings the sign to life, though turning someone away understates the option of explaining the error. The starter clearly separates the example from the filmed reply. The invitation checks all three facts and counts only the draft. The switch between copying one and two paragraphs adds friction at 03:37. The car comeback and cabin overlap show why the steps matter. Short questions, visible paste keystrokes and three masked holds leave room to predict. The editor must return changes for review. Missing helpers get a clear retry and stop rule, but the first warning about how to recover comes late."
+  },
+  "Y": {
+    "scores": [5,5,5,5,4],
+    "tasks": [1,1,1,1,1,1],
+    "flags": [],
+    "reason": "The plate at the till makes the cost of a vague promise concrete. The guide distinguishes the installed rehearsal and illustrative starter. Early troubleshooting pointers, the 19-word maximum, the explanation of Send and the spoken reminder to preserve the stop rule make this especially easy to follow. The wet picnic, independent adoption answers and car rebuttal each have a distinct purpose. At 10:45 the plate returns for a deliberate test of approval on the exact revision. All three predictions are protected, although showing menu Paste and Send in six seconds is tight. The ending restores a dropped paragraph and checks the unsent Sunday edit."
+  },
+  "Z": {
+    "scores": [5,5,5,4,4],
+    "tasks": [1,1,1,1,1,1],
+    "flags": [],
+    "reason": "The lost sale margin and guests waiting in an empty park give the opening and closing questions real stakes. The starter makes the absence of named helpers explicit, checks draft status and gives the viewer the decision. Ten optional workflows follow, with a safe picnic edit and a particularly helpful comparison of separate risks and independent views at 06:25. The receipt reveal sensibly allows for only a combined report. The three holds are protected, but masking everything except Send hides the paste action. Setup at 01:34 is crowded. The retry and fresh review instructions are clear."
+  },
+  "pairs": {"XY":"Y","XZ":"Z","YZ":"Y"}
+}

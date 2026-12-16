@@ -1,0 +1,128 @@
+Trial 21 · Completed role reports in chronological order
+
+========================================================
+planner · 2026-12-16T04:03:56.285Z
+
+Use `custom-dag` for one script with two distinct risks. Planner → writer → (beginner walkthrough reviewer ∥ evidence and timing reviewer) → coordinator. Both reviewers inspect the same frozen version independently. One writer keeps the story coherent. No separate editor or live checks.
+
+- **Writer** reads all five assigned files, applies local `agent-world` and the scaffold’s recording notes, rewrites both cells of all 77 cues in `rows.txt`, runs `python3 -B build.py .` until clean and preserves the first valid `draft.md` as `v1.md`. Save later versions separately. Report audit and doubts.
+- **Beginner walkthrough** follows only visible and spoken instructions. Reject a missing motivation, first-use setup or recovery step, prescribed starter team, confusing starter with controlled rejection, incomplete demo actions or answer checks, unexplained workflow choices, sent adaptation, or early prediction reveal. Check ten optional names and their distinct uses, all 15 chats, unsent picnic, three predictions and viewer control.
+- **Evidence and timing** independently audits the frozen file against `goal.md`, `template.md`, `evidence.md`, `SKILL.md` and `build.py`. Reject any altered scaffolding or prompt, unchanged cell, timing or speech-rate violation, missing silent caption-free window, impractical click sequence, invented result, or claim beyond the evidence. Recompute numerical examples. Distinguish panel completions from reported order, 14 rehearsals from the illustrative starter and setup guide. Verify all workflow roles and return paths.
+- **Coordinator** relays all questions verbatim, waits for both versioned votes with passage, defect and retest, then returns failures to the same writer. Clear votes and recheck the full revision with both original reviewers. Require unanimous current `APPROVE` for `APPROVED`. Otherwise report `UNAPPROVED` and outstanding issues. Copy the last reviewed version unchanged to `final.md` and verify byte equality. Never edit inputs or run examples.
+
+Use local methods only. Budget 4 turns through first votes, 3 per repair round, up to two rounds, 10 total of 16. Reserve roughly half the 12 minutes for reviews, repairs and final comparison.
+
+? P1 | 02:00–02:48 | How can a viewer check the starter without mistaking an illustrative line for a recorded result? | goal.md and evidence.md, Starter and setup | A specific team, answer, interface or completed starter run is presented as assured or observed.
+? P2 | 11:30–13:45 | Can viewers predict before the prompt, workflow label, highlights or reply give away each answer? | template.md, Protect the prediction time | Any clue appears before the corresponding reveal or any pause carries speech or captions.
+
+========================================================
+writer · 2026-12-16T04:05:50.176Z
+
+V1 frozen as `v1.md`, identical to `draft.md`. Used local `agent-world` and adapted `video-spec-builder` shot breakdown and tutorial pacing. Build passed all 77 cues, 1,617 words, peak 132 wpm. Conservative spoken expansion peaked at 135 wpm. No demos executed.
+
+? W1 | 00:36–00:48 | Can the narrator say “ChatGPT” and “AI” letter by letter within the cue? | goal.md and template.md, Voice and captions | More than 27 spoken words in 12 seconds.
+
+? W2 | 11:40–11:51, 12:25–12:36, 13:10–13:21 | Can the editor show Send before each silent hold without exposing the task or answer? | template.md, Protect the prediction time | Any prompt, workflow, reply, panel or highlight leaks before the reveal, or Send remains visible during the hold.
+
+========================================================
+walkthrough · 2026-12-16T04:06:36.475Z
+
+**V1 APPROVE** · Frozen SHA-256 matched. Used `agent-world` and the supplied recording notes for a model-only walkthrough. No live execution, setup or footage checked.
+
+- **P1 — Pass.** At 02:24 the planner chooses the workflow, helpers and checks. Subagents is conditional. At 02:37 “Example target · Not a recorded result” separates the illustration from the take. Check item, discount and day against the offer. Chat 11 alone deliberately forces the bad first draft.
+- **P2 — Pass.** The three cards ask who speaks third, what could go wrong with receipts, and what needs fixing in the announcement. Answers emerge at 11:51, 12:36 and 13:21. The opening and all three prediction windows explicitly clear speech and captions.
+- **W1 — Pass for normal pronunciation.** “Chat G P T” and “A I” total 27 spoken words in 12 seconds, exactly 135 wpm. Spelling every letter of “Chat” too would total 30 and fail. The notes only require spelling CSV. All 77 cues fit at normal pronunciation, counting hyphenated words separately.
+- **W2 — Pass.** Each opaque card precedes opening Copy. Only Send appears for the click, then disappears before the hold. The six seconds before each hold contain 11, 9 and 10 spoken words respectively. Use the specified cuts to skip processing.
+- **Beginner walkthrough — Pass.** The Friday plate makes the mistake consequential. Setup covers existing, trusted shared, editor and missing-access paths. All 15 fresh chats show selection, paste, Send, completion and answer checks. All 15 prompts match. Both cells changed in every cue. The ten named choices distinguish passing work, dependent steps, split risks, combining evidence, same-question perspectives, selecting one specialist, labeled stages, rebuttal, dividing a deliverable and choosing the next question. The unsent picnic preserves both the handoff and stop rule while changing occasion, date, time and output length.
+- **Independent scenario — Pass.** An invitation looks correct and names two helpers, but Subagents is absent. At 03:15 prose alone cannot confirm completion. The help card leaves participation unconfirmed. At 14:20 retry in a fresh chat with both paragraphs and leave unfinished if still unconfirmed.
+
+? B1 | 03:15–03:26, 14:20–14:33 | Can a plausible invitation with two names pass when separate helpers cannot be verified? | goal.md and evidence.md, Starter and setup | A viewer accepts role names alone or treats the stopped task as finished.
+
+B1 resolved by the independent scenario above.
+
+========================================================
+verification · 2026-12-16T04:07:01.817Z
+
+**V1 REVISE + FAIL** · Frozen SHA-256 matches. Used local `agent-world` independent verification and supplied recording notes only. No live checks.
+
+**Evidence and timing.** Independently compared all 529 lines. Only the 77 cue rows differ, both cells in each. All 15 prompts match. Continuous 0–885 seconds, 18 seconds silent and caption-free. The same English text supplies both tracks. Build-style count 1,617 words, peak 132 wpm. Spoken expansion changes the outcome below.
+
+- **W1 FAIL, 00:36.** “ChatGPT” as Chat G P T and “AI” as A I give 27 words, exactly 135 wpm. Literally spelling C H A T G P T gives 30, or 150 wpm. Shorten by three words and retest both readings. The template requires spelling only CSV, which passes at 23 words in 12 seconds.
+- **P1 PASS on qualification. C1 FAIL on visibility, 02:37.** “Example target · Not a recorded result” and “one possible sign” accurately qualify the target under `evidence.md`. No fixed team, outcome or panel. “Check the actual take separately” allows an offscreen check. Show the filmed answer against mugs, half price and Saturday, separately from the example. Retest with different wording.
+- **P2 and W2 PASS.** Opaque cards precede Copy. Only Send is exposed for the click, then covered. Six active seconds each allow prepared side-by-side copy, paste and click, with 11/9/10 spoken words. Questions and premises alone remain until 11:51, 12:36 and 13:21. No early labels, highlights or replies. **C2** turns two and three are shown together, so the objection is available visually. “Just heard” is inaccurate. Refer to the second reply and verify it is legible.
+
+**Beginner walkthrough.** The Friday plate motivates the task. Existing install, trusted share, editor route, Installed, access help, retry and unfinished work are covered. All 15 demos include selection, paste, Send and Subagents. The picnic stays unsent. Chats 01–10 distinguish known handoff, dependency, split risks, combined evidence, identical question, single selection, labeled stages, rebuttal, separate contributions and adaptive inquiry. Chat 11 deliberately fails. Both review loops return to the same writer and reviewer before unchanged editing. The viewer decides.
+
+`evidence.md` rows 01–14 sum to 48 Done. Answers supply order and reuse, including three helpers/four replies for 08 and 12, five turns for 11 and 14. $64 is $4 over, $14 lunch yields $60. Lake alone fits $300/2h, none fit $250/2h. Sunday finishes 30 minutes early. Restaurant uses three of six replies. Receipt checks remain proposals.
+
+? V1 | 03:01–03:15 | Does full spelling also fit here? | goal.md timing, W1 | 33 words exceed 31. Remove two and recount.
+
+? V2 | 10:10–10:21 | Can “Frame the sample name on its own line” be filmed directly? | Chat 10 fixed prompt | `@critic` occurs inline. Use a labeled demonstration inset and verify the pasted text stays unchanged.
+
+? V3 | 08:18–08:30 | Does apples first prove “somebody sorted the list”? | Chat 07 prompt and evidence | Apples, milk, bread also violates first appearance without alphabetical sorting. State only the order violation and retest that counterexample.
+
+========================================================
+writer · 2026-12-16T04:07:45.107Z
+
+`v2.md` matches `draft.md`. V1 is preserved. Only cues 4, 14, 16, 44, 54 and 63 changed. The build passed with 77 cues, 1,601 words and a peak of 132 wpm. Spelling out every letter puts the two ChatGPT cues at 115 and 120 wpm.
+
+The filmed starter now gets a visible three-fact check. The checkout objection stays legible for six seconds. The mention example appears in a separate inset, and the grocery correction identifies only the order error.
+
+All prior questions retained. No new questions.
+
+? NONE
+
+========================================================
+verification · 2026-12-16T04:08:29.172Z
+
+**V2 APPROVE + PASS.** Verified frozen SHA-256 `9a493038e8cd3482a67aef6a3b9144b249c0f142dfeaec36f1907b788ab2498b`. Used local `agent-world` independent verification, the recording notes and supplied evidence. No live checks.
+
+**Evidence and timing pass.** All 77 screen and narration pairs changed. Everything else matches the template byte for byte, including 15 prompts. Continuous 885 seconds, 18 silent and caption-free. The narration supplies both English tracks. Independent count gives 1,601 words under `build.py` rules or 1,622 with full spelling and split compounds. Both peak at 132 wpm.
+
+- **W1, V1.** Fully spelled ChatGPT and AI give 23 words in 12 seconds at 00:36. At 03:01, 28 words fit 14 seconds. CSV gives 23 words in 12 seconds at 13:33.
+- **P1, C1.** `evidence.md` identifies the starter as unrehearsed. “Example only · Not a recorded result” lasts four seconds. Seven seconds remain to show the actual answer and check or flag mugs, discount and day. No guaranteed team, panel or answer.
+- **P2, W2.** Closed prompts and opaque cards precede paste. Only Send appears for its click, then disappears. Six active seconds allow prepared copy, paste and click. Narration runs 11, 9 and 10 words respectively. The five-second holds show only unmarked premises and questions. Reveals begin at 11:51, 12:36 and 13:21. Opening silence covers 00:09–00:12.
+- **C2.** “Read the objection in the second reply” now matches six seconds of enlarged turns two and three.
+- **B1.** “Names in a paragraph alone can’t confirm that” agrees with `evidence.md`. Two Done entries establish completions. The answer reports order. After retry, still-unconfirmed work stays unfinished.
+- **V2.** Chat 10’s inline `@critic` remains unchanged. The separate-line demonstration is labeled “Example handoff.”
+- **V3.** “The order is wrong” correctly rejects apples, milk, bread without claiming sorting. Independent cleanup yields milk, bread, apples.
+
+**Beginner walkthrough passes.** The Friday plate motivates the task. Existing install, trusted share, editor, Installed, access recovery and stops are covered. All 15 chats show the selection, paste, Send, Subagents and answer check. The picnic remains unsent. The ten named options distinguish handoff, dependency, separate risks, combined evidence, same question, one specialist, labeled progress, rebuttal, divided work and adaptive inquiry. The deliberate sale rejection and export review return to the same writer and reviewer before unchanged editing. The viewer decides.
+
+All 14 Done counts match `evidence.md` and sum to 48. Chats 08/12 report four replies from three helpers, 11/14 five turns and 10 three of six. Recalculation gives $64, $4 over, then $60 with $14 lunch. Only Lake fits $300/2h, none fit $250/2h. Four distinct weekend activities finish 30 minutes early. Receipt checks are proposals. No email went out.
+
+? NONE
+
+========================================================
+walkthrough · 2026-12-16T04:08:31.971Z
+
+**V2 APPROVE** · Frozen SHA-256 matched. Used `agent-world` and the supplied recording notes for a model-only walkthrough. No examples were executed.
+
+**Full walkthrough passed.** The Friday plate demonstrates the cost of the misleading sign. Setup covers installed, shared, editor and missing-access paths. All 15 fresh chats show skill selection, paste, Send, Subagents and an answer check. All 15 prompts match the scaffold exactly. The ten optional workflows teach distinct decisions through concrete tasks. The picnic adaptation preserves the handoff and stop rule on an unsent card. Chat 11 explicitly forces a bad first draft and requires approval of the latest revision. The closing guidance returns control to the viewer.
+
+**Questions and retests**
+
+- **P1, C1 — Pass.** At 02:37 four seconds of labeled illustration precede seven seconds checking the actual filmed answer against item, discount and day. Missing details are flagged. No specific starter team or outcome is guaranteed.
+- **P2, W2 — Pass.** All three prediction cards mask Copy, pasted content, workflow, panel and reply. Only Send appears for the click. It disappears before each silent hold. Reveals begin at 11:51, 12:36 and 13:21. The opening pause also explicitly clears captions and speech.
+- **W1, V1 — Pass.** Even spelling every letter of ChatGPT and AI, 00:36 takes 23 words of 27 allowed. At 03:01 the revised narration takes 28 of 31.
+- **C2 — Pass.** At 11:51 the viewer reads the enlarged second-turn objection above its response for six seconds. No reliance on unheard audio.
+- **B1 — Pass.** Retested an accurate invitation naming two helpers without a panel. At 03:15 prose cannot confirm separate participation. At 14:20 retry with the full request, then leave unfinished if still unconfirmed.
+- **V2 — Pass.** At 10:10 the unchanged prompt retains inline `@critic`. A labeled example inset demonstrates the standalone mention after Send.
+- **V3 — Pass.** “Apples, milk, bread” violates first appearance. The revised line identifies only the order error.
+
+All 77 screen and narration pairs are rewritten. Timing is continuous through 14:45. Peak pronunciation-adjusted rate is 132 wpm at 08:30. The narration column supplies both English tracks.
+
+? NONE — no additional material doubts.
+
+========================================================
+coordinator · 2026-12-16T04:08:40.973Z
+
+**APPROVED** — [Full 14:45 recording script](./final.md)
+
+- **Route:** Agent World `custom-dag` — planner → writer → two parallel independent reviewers → revision → recheck. Four fresh, isolated, same-model native agents. Seven turns.
+- **Skills:** `agent-world` and adapted `video-spec-builder`.
+- **Votes:** V1 received one approval and one revision request. V2 received unanimous approval and independent verification PASS.
+- **Checks:** 77 rewritten cue pairs, 15 unchanged prompts, four exact silent windows, 1,601 words, peak 132 wpm. Final matches approved V2 byte for byte.
+- **Limitations:** No live demos or installation performed. The starter and first-time setup remain unverified in ChatGPT.
+
+[V1 preserved](./v1.md) · [Source rows](./rows.txt)

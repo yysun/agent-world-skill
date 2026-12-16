@@ -1,0 +1,21 @@
+{
+  "X": {
+    "scores": [5, 4, 4, 4, 5],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The Friday plate gives the viewer a concrete test for the unrehearsed sign. Setup offers two routes and the starter explains exactly how to type @agent. At 03:26 the three facts and 19-word ceiling are clear. At 03:37 replacing only paragraph one conflicts with the nearby instruction to copy both picnic paragraphs. The final two-paragraph card resolves it. Adoption gives everyone one question, the buyer returns to answer an objection, and the cabin editor catches repeats across separately planned days. All three masked holds leave room to predict. The ending covers retry and stopping, but the Sunday party exercise shifts attention away from the shop decision."
+  },
+  "Y": {
+    "scores": [5, 5, 4, 5, 4],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The opening identifies the planted error and shows the corrected sign immediately, reducing suspense when the shop returns. The starter explicitly calls its line an untested target. The invitation count excludes the role report, and the picnic edit preserves both the handoff and sending restriction. Separate risk reports, independent opinions, a returning advocate and the merged cabin schedule each have a visible check. The recap names when to use each. All three predictions are protected, with spoken directions to reopen Copy. At 11:51 trying the prompt competes with following the panel and comparing replies in twelve seconds. Clear recovery covers dropped checks, missing approval and unconfirmed helpers."
+  },
+  "Z": {
+    "scores": [5, 5, 5, 5, 5],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "Best first viewing. The shopper hands over half the money, and the viewer gets to solve the problem. Setup acknowledges the existing install. The new starter allows a variable team and tests the example against the offer. At 03:15–04:00 the viewer hears when to stop, exactly what to count, and which safeguards to keep. Independent adoption answers lead to a real Tuesday care gap. The car debate tests a rebuttal, the cabin combines pieces and the sale rechecks the latest wording. Short questions and unmarked cards protect all three predictions. Recovery fixes the cause before retrying and stops on missing evidence. The final plate settles the opening question and leaves posting to the viewer."
+  },
+  "pairs": {"XY": "Y", "XZ": "Z", "YZ": "Z"}
+}

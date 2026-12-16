@@ -1,0 +1,168 @@
+Trial 32 · Completed role reports in chronological order
+
+========================================================
+planner · 2026-12-16T04:09:15.463Z
+
+Use `custom-dag` with one writer and three independent reviewers. The missing Specialist skills field required planning. The three criteria warrant separate votes. No editor or additional synthesis is needed.
+
+**Route and budget**
+Planner 1 → writer 2 → claims, story and beginner reviewers 3–5 → join. On rejection, same writer 6 → original reviewers 7–9 → join. If needed, same writer 10 → original reviewers 11–13 → join. Reserve 14–16 for pending checks or replacements within the cap. Run up to three reviewers concurrently, queue overflow and await all votes. Aim for 12 minutes and 26,000 output tokens across roles.
+
+**Writer**
+Read `SKILL.md`, `goal.md`, `evidence.md`, `template.md` in full and `build.py`. Rewrite both cells in 77 `rows.txt` lines. Run `python3 -B build.py .`, repair only through rows, preserve the first clean `draft.md` as `v1.md`. Freeze each version before review. Check all 15 prompts, 885 seconds, pauses, spoken pacing including expanded numbers, matching captions and action order.
+
+**Independent tests**
+Give each reviewer the full frozen version, goal, tests, sources and every material question without prior verdicts.
+
+- **Claims** independently recomputes examples and checks each claim against supplied evidence. Reject guaranteed interface, staffing or outcomes, untested setup or starter presented as observed, and panel-based ordering claims.
+- **Story** follows the Friday shopper through the goal-only solution, optional named workflows, deliberately wrong custom review and transfer exercises. Reject spoiled predictions, missing payoff or unexplained choices.
+- **Beginner** walks all 15 chats from selection through answer checks, tests the unsent adaptation, unavailable skill, missing helpers, stops and changed drafts. Reject unreproducible steps, leaked reveals or absent recovery.
+
+Require versioned `APPROVE` or `REVISE`, passage, defect and retest. Preserve all questions verbatim. Revisions invalidate every vote. Freeze the last reviewed version unchanged as `final.md`. Unanimous current votes earn `APPROVED`, otherwise report `UNAPPROVED` and gaps separately. Stop at `turn_limit_reached` if exhausted.
+
+**Methods**
+Read local `agent-world` for routing and checks. Use supplied-source comparison, model-only narration craft and beginner walkthroughs. External skill files, live checks and production tools are outside scope. No metadata in the script.
+
+? NONE
+
+========================================================
+writer · 2026-12-16T04:11:38.432Z
+
+V1 frozen in `v1.md`, identical to `draft.md`. Build passed all 77 cues, 885 seconds, 15 unchanged prompts and four silent windows. Ordered screen actions and delayed practice reveals passed. Peak was 130.9 words per minute by build count, 135 with expanded initials and hyphens.
+
+Used Agent World and adapted video-spec-builder’s scene breakdown for screen and speech alignment. No live runs.
+
+? W1 | 01:10 | Is “Shared with you” the actual list label? | evidence.md setup and template.md recording notes | Fail if shown as a guaranteed label instead of the available sharing lists.
+
+? W2 | 02:24–02:48 | What plan, helpers and answer will the starter actually show? | evidence.md starter and goal.md | Fail if the example is presented as rehearsed or the footage is not checked against the actual take.
+
+? W3 | 11:06–11:30 | Does the panel prove who returned and which draft was approved? | evidence.md Chat 11 and panel limitations | Fail if the reported sequence is inferred from the panel instead of the answer.
+
+========================================================
+claims · 2026-12-16T04:12:33.135Z
+
+**V1 REVISE — claims**
+
+Three unsupported statements need correction.
+
+- **07:10, Chat 06** — “We’ve tried the download.” The prompt says it works. Neither the prompt nor `evidence.md` records a test by the presenters. Say “The download works.” Retest by checking that the explanation relies only on the customer’s need for directions.
+- **10:33, Chat 10** — “No one had timed the orders.” The prompt says “We have no timing records.” Past measurements could be unavailable. Say “We have no timing records.” Retest with previously timed orders whose records were lost. The cause must remain unknown.
+- **13:00, Chat 14** — “Exporting here means downloading a file.” The confirmed fact establishes CSV export only. Say “CSV is a file type.” Retest against an export saved to cloud storage. Keep both lines unmarked until 13:21.
+
+**Checks passed**
+
+- The fixed scaffold and all 15 prompts match `template.md` exactly outside the 77 rewritten pairs. All cues are contiguous through 885 seconds. The four holds remove 18 seconds. Peak pace is 130.9 wpm counting CSV as three letters and splitting hyphenated words, or 135 if ChatGPT and AI are also expanded at 00:36. One narration column supplies both tracks.
+- The 14 `evidence.md` counts sum to 48. Chats 01–05 retain the invitation’s 19-word maximum, six servings, $36 + $18 + $10 = $64, $36 + $14 + $10 = $60, the lake alone at $300 and none at $250, and weekday care. Chats 06–10 retain the Orders path, milk/bread/apples order, four debate replies from three helpers, 30 minutes spare, and three reported restaurant replies. Chats 11–14 retain the corrected sign, provisional checkout verdict, proposed checks without email, and exact CSV line.
+- **W1** passes conditionally. “Or the available sharing lists” and “if offered” keep the unverified label optional. `evidence.md` does not establish “Shared with you” as the actual label. Prefer simply “available sharing lists” when revising.
+- **W2** passes. “Example target,” “one possible answer,” and “Verify … when filming” distinguish the new starter from the 14 rehearsals. No exact team, plan or result promised.
+- **W3** passes for attribution. “Trace the answer’s five turns” confines the panel to three completions. Chat 11 evidence establishes rejection, approval and unchanged copy. The prompt requires returning roles. Confirm those identities in the filmed answer before retaining that narration.
+- All 15 walkthroughs put selection before paste and Send, then inspect completions and answers. Practice masking precedes Send and holds until each reveal. The unsent picnic, Friday shopper payoff, stop and access recovery, and changed-draft rechecks are present.
+
+**Material questions**
+
+? C1 | 07:10 | Did the presenters test the download? | Chat 06 prompt and evidence.md Chat 06 | Fail if the narration claims an observed test from a supplied fact alone.
+? C2 | 10:33 | Does a lack of timing records prove nobody timed orders? | Chat 10 prompt and evidence.md Chat 10 | Fail if missing records become a claim about past actions.
+? C3 | 13:00 | Does CSV export establish downloading as the delivery method? | Chat 14 prompt and evidence.md Chat 14 | Fail if an unconfirmed delivery method is taught as fact.
+
+Skills used — Agent World review instructions and adapted `data-analytics:validate-data` source comparison, independent computation and conclusion checks. No live examples or setup performed.
+
+========================================================
+story · 2026-12-16T04:12:45.370Z
+
+**V1 REVISE — story**
+
+- **10:10–10:21, Chat 10.** “Point to the sample name on its own line, the single question” asks the viewer to find material absent from the preserved prompt. `@critic` appears inline, and the prompt instructs the helpers to ask a question. “Put one teammate’s name above one question” also sounds like the viewer must edit the prompt. Show the instruction as written. Explain why helpers choose the next person when the next question depends on what they learn. **Retest** with the unchanged prompt and no visible live mention. The viewer can follow the cue without adding text or hunting for a missing line.
+- **10:33–10:45, Chat 10.** “No one had timed the orders” turns missing records into a conclusion about what happened. That undermines the lesson about investigating an unknown cause. **Retest** assuming someone timed an order but lost the record. Say the team had no timing records and proposed timing each stage. The explanation should still hold.
+
+**Story checks passed.** The Friday plate creates a concrete consequence at 00:12. The preview identifies the planted error, the starter checks three facts at 02:37, and the controlled review brings the shopper back at 10:45–11:30. Chats 01–09 give distinct reasons for choosing their workflows, especially the picnic versus adoption and dinner versus weekend comparisons. The three practice cards hide the prompts and workflow labels until 11:51, 12:36 and 13:21. The final Sunday edit transfers the date check to a new task. The unsent card and recovery cues preserve viewer control at 03:37–04:00 and 14:08–14:45.
+
+**Format checks passed.** All 15 prompts and the scaffold match. Both cells changed in all 77 cues. The cues span 885 seconds with four silent holds. Peak spoken pace was 130.9 wpm at 03:26, counting initialisms and hyphenated words separately. All 15 action sequences run from New chat through Subagents and an answer check. Recording notes specify one narration and caption source.
+
+**W1 passed** at 01:10 with “or the available sharing lists” and “if offered,” subject to the recording note to follow actual labels. **W2 passed** at 02:24–02:48 with filming verification, observed entries only and a separate example target, consistent with evidence.md’s unrehearsed starter. **W3 passed** at 11:06–11:30. Three completions come from the panel, five reported turns from the answer, and the approved line is compared with the editor’s output, consistent with evidence.md Chat 11 and the panel limitation.
+
+? S1 | 10:10–10:21 | Does the copied prompt contain a standalone teammate name and an actual question for the viewer to point to? | template.md Chat 10 prompt | Fail if the shot requires text absent from the prompt or asks the viewer to supply a helper’s handoff.
+? S2 | 10:33–10:45 | Does the lack of timing records establish that nobody timed the orders? | template.md Chat 10 prompt and evidence.md Chat 10 | Fail if the narration asserts the unobserved history as fact.
+
+Skills used were Agent World’s review instructions and video-spec-builder with scene-breakdown, adapted for narrative beats, screen and speech alignment, and pacing.
+
+========================================================
+beginner · 2026-12-16T04:12:45.588Z
+
+**V1 APPROVE — Beginner walkthrough.** Guided paper review only, using `agent-world` and the action → expected outcome → recovery method from `audit-ui-ops`.
+
+- All 15 chats show the complete selection, paste, Send and Subagents sequence. Each checks an answer against the task, from the three sale facts and invitation limit through the final approval comparison (lines 68–95, 139–400, 426–487).
+- Setup covers existing, shared and editor routes, with access help (40–58). The unsent picnic card preserves both safeguards (116–129). Missing skill, stop and missing-helper recovery are explicit (514–515). Changed drafts require fresh review (400, 487).
+- W1 passes conditionally (47, 526). The sharing label is unverified, with available lists allowed. W2 passes (68–82, 527–528). The starter is illustrative and filming requires a check. W3 passes (399–400, 527). The answer supplies the five turns, the panel supplies completions.
+- Prediction cards conceal all reveals until the stated times (427–428, 454–455, 485–486, 525). The scaffold and 15 prompt blocks match. All 77 pairs changed, totaling 885 seconds. Peak speech was 130.9 wpm including expanded CSV and hyphenated words. Caption matching is specified at 524.
+
+**Separate factual issue for the claims reviewer.** At 10:33, “No one had timed the orders” goes beyond the prompt’s missing records. Say “We had no timing records.” Retest with timings taken but records lost.
+
+? B1 | 10:33–10:45 | Could someone have timed the orders without retaining records? | Chat 10 prompt, lines 377–378 and evidence.md Chat 10 | Fail the factual claim if missing records are treated as proof no one timed the orders.
+
+========================================================
+writer · 2026-12-16T04:13:32.184Z
+
+V2 is ready in `draft.md`. Only the six flagged cues changed. V1 is intact. Build and action-order checks passed for all 77 cues, 15 prompts, 885 seconds and four pauses. Expanded peak was 135 wpm.
+
+Retested W1–W3, C1–C3, S1–S2 and B1. W2 and W3 still require confirmation against the recorded take. No new questions. Same skills and scope as V1.
+
+========================================================
+claims · 2026-12-16T04:14:14.119Z
+
+**V2 APPROVE — claims**
+
+- **W1–W3 pass.** Setup uses “available sharing lists” and distinguishes existing installation from first-time guidance. The unrehearsed starter requires checking actual footage. Chat 11 uses the answer for five reported turns and requires confirmation of both returning identities before retaining those claims. The panel supplies only completion counts.
+- **C1–C3, S1–S2, B1 pass.** Chat 06 attributes the working download to the request. Chat 10 highlights instructions actually present, preserves the prompt and reports missing timing records without inventing history. Chat 14 no longer assumes a download method.
+- **Full regression check passed.** All 15 prompts and the fixed scaffold match `template.md`. Both cells changed in every one of 77 contiguous cues covering 885 seconds. Four caption-free holds total 18 seconds. Peak pace is 135 wpm including expanded initials and split number words. Narration supplies captions.
+- **Evidence and examples passed.** The 14 rehearsal counts sum to 48. Checks retain 19 words maximum, six servings, $64 reduced to $60, lake alone at $300 and no trip at $250, midday care, the receipt path, original grocery order, four debate replies, 30 minutes spare, three restaurant replies, and correct sale and CSV wording. Checkout remains provisional. Email checks remain proposals.
+- All 15 chats preserve selection, paste, Send, Subagents and answer checks in sequence. The optional workflows, Friday payoff, unsent adaptation, masked predictions, recovery and reapproval checks remain intact.
+
+Used Agent World and adapted `data-analytics:validate-data` methods. No live runs or setup verification.
+
+? NONE
+
+========================================================
+story · 2026-12-16T04:14:23.146Z
+
+**V2 APPROVE — story**
+
+- **Payoff and transfer pass.** The Friday plate at 00:12 returns at 10:45 and 11:18. The starter checks the real offer. The deliberate review tests whether the bad sign gets rejected. The Sunday invitation at 14:33 transfers that lesson to a different task.
+- **Workflow choices and recovery pass.** Chats 01–10 explain when to choose each route. The unsent picnic at 03:37 preserves both safeguards. At 14:08–14:33, missing access, stops and unconfirmed helpers have recovery steps. Changed drafts require another review at 11:18 and 13:33.
+- **Predictions and pacing pass.** The three exercises hide answers and workflow names until 11:51, 12:36 and 13:21. All four silent holds are caption-free. I verified 15 unchanged prompts, 15 ordered demo sequences, 77 rewritten pairs, an unchanged scaffold, 885 seconds and a peak of 130.9 spoken wpm at 03:26. Narration and captions share one source.
+- **W1–W3 pass.** Setup uses “available sharing lists.” The starter requires filming verification and separates the example target from the actual answer. Chat 11 uses panel completions and requires the answer to confirm both returning identities and the approved text.
+- **C1 and C3 pass.** At 07:10 the request supplies the working download. At 13:00 the comparison uses the confirmed export fact without asserting delivery method.
+- **S1 passes.** At 10:10, all three highlighted instructions exist in Chat 10’s unchanged prompt. The helpers choose whom to ask, and the shot works without a live mention.
+- **C2, S2 and B1 pass.** At 10:33, “We have no timing records” matches the prompt and remains true if someone timed orders but lost the records. The measurement remains a proposal, as in evidence.md Chat 10.
+
+Used Agent World review instructions and video-spec-builder with scene-breakdown for narrative beats, action and speech alignment, and pacing.
+
+? NONE
+
+========================================================
+beginner · 2026-12-16T04:14:32.674Z
+
+**V2 APPROVE — Beginner walkthrough.** Used `agent-world` and the adapted `audit-ui-ops` method for a guided paper review. No live tests.
+
+- **W1–W2** pass. Setup uses available sharing lists and covers both routes, Installed and access recovery (46–58). The starter separates example from footage and requires checking the actual plan, completions and answer (68–82, 527–528).
+- **W3** passes. The answer must confirm both returning roles. The panel shows completions only. Any later edit needs review (399–400, 487).
+- **C1, C3** pass. Download functionality comes from the request (256, 264). The export exercise assumes no delivery method (484–487, 494).
+- **S1** passes. All highlighted instructions appear in the prompt, which the beginner sends unchanged (369, 380–382).
+- **C2, S2, B1** pass. The narration limits the claim to missing records (371, 378), even if someone timed orders and lost the records.
+- All 15 chats follow the required steps and check their answers. The unsent adaptation retains both safeguards (116–129). Missing skills, stops and unconfirmed helpers have explicit recovery paths (514–515). The Friday shopper returns for the controlled review (30–34, 397–400). All three predictions stay masked through the pauses (427–428, 454–455, 485–486, 525).
+- Verified 15 unchanged prompts, 77 rewritten pairs, 885 seconds and all four pauses. Peak speech was 130.9 wpm with CSV expanded. The script specifies identical captions (524).
+
+? NONE
+
+========================================================
+coordinator · 2026-12-16T04:14:43.298Z
+
+[**Download the complete 14:45 recording script — final.md**](./final.md)
+
+**APPROVED — 3/3 votes.** The final file matches the reviewed V2 exactly.
+
+- **Route:** Agent World `custom-dag` — planner → writer → three independent reviewers → revision → unanimous reapproval. Five fresh, isolated native same-model agents, nine turns.
+- **Skills:** Agent World, video-spec-builder, validate-data and audit-ui-ops. Specialist methods were adapted for offline review.
+- **Checks:** All 77 cues rewritten, 15 prompts preserved, four silent windows intact, maximum expanded speech rate 135 wpm. Claims, story payoff and beginner recovery passed.
+- **Limitations:** First-time setup and the new starter remain untested in ChatGPT. The script explicitly requires filming verification. No examples were executed.
+
+[First valid draft — v1.md](./v1.md)

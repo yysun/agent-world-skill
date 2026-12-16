@@ -1,0 +1,3 @@
+[苏格兰图书信托](https://www.scottishbooktrust.com/uploads/store/mediaupload/8182/file/How%20to%20write%20a%20comic%20book%20scene%202023.pdf#page=6)与[俄勒冈大学美术馆](https://jsma.uoregon.edu/sites/default/files/2024-08/Superheroes-compressed.pdf#page=30)均从动作、间隔与反应判断节奏，适合检验省略后能否读通，无固定幅数。[美国国会图书馆分析指南](https://memory.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Primary_Sources.pdf)与[教学示例](https://blogs.loc.gov/teachers/2022/05/using-claim-evidence-and-reasoning-cer-with-primary-source-analysis/)支持分开观察和推断。该馆总览访问失败，MoMA正文未显示，未采用。首轮检索未取回正文，已重查。
+
+本机可读 video-spec-builder 仅借节奏功能。creative-production:produce 依赖应用，html-ppt 制作幻灯片，audit-ui-design 面向界面，均不启用。试删、复述为编辑适配。具体幅数属判断，未查个案或实测。

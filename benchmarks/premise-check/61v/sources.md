@@ -1,0 +1,3 @@
+1. video-spec-builder 仅借逐镜辨功能。历史辨证缺专技，改用[美国国会图书馆的观察与推断](https://blogs.loc.gov/teachers/2022/05/using-claim-evidence-and-reasoning-cer-with-primary-source-analysis/)和[多份材料互证](https://blogs.loc.gov/teachers/2014/02/integrating-writing-and-u-s-history-primary-sources-and-the-library-of-congress-summer-teacher-institute/)，总览页未打开，以上两文已读。
+2. audit-ui-design 只借视觉层级与定位。跨格推断参照[耶鲁教学单元](https://teachers.yale.edu/curriculum/units/2017/1/10/4)和[芝大漫画词条](https://static.hum.uchicago.edu/faculty/wjtm/glossary2004/comics.htm)，两者均借鉴 McCloud，非独立读者实验。
+creative-production:produce 面向看板制作，排除。以上均为方法，未查个案。幅数与读者反应属编辑判断，不套视频时长规则。

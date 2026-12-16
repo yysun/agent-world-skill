@@ -1,0 +1,7 @@
+judge,order,discovery,exhaustive,lean,highest
+1,discovery exhaustive lean,93.6,99.2,94.4,exhaustive
+2,discovery lean exhaustive,92,99.2,96,exhaustive
+3,exhaustive discovery lean,89.6,98.4,92.8,exhaustive
+4,exhaustive lean discovery,90.4,96,92.8,exhaustive
+5,lean discovery exhaustive,93.6,97.6,98.4,lean
+6,lean exhaustive discovery,90.4,97.6,94.4,exhaustive

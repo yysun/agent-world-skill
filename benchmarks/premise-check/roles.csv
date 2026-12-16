@@ -1,0 +1,66 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+replay,pc_river,1,gpt-6.3-astra,high,2026-12-16T01:29:09.671Z,2026-12-16T01:29:27.619Z,17.967,0,0,8651,121450,844,9495,130945,
+replay,pc_lake,1,gpt-6.3-astra,high,2026-12-16T01:29:13.867Z,2026-12-16T01:29:29.013Z,15.16,0,0,8203,70132,781,8984,79116,premise
+production,pc61vp,1,gpt-6.3-astra,high,2026-12-16T01:29:37.697Z,2026-12-16T01:30:27.412Z,49.744,0,4,19661,293981,1901,21562,315543,UI creative density engine hierarchy premise research slides video
+production,pc62vp,1,gpt-6.3-astra,high,2026-12-16T01:29:39.642Z,2026-12-16T01:30:35.992Z,56.376,0,4,18654,298406,2100,20754,319160,creative density docs engine premise research slides video
+production,pc63vp,1,gpt-6.3-astra,high,2026-12-16T01:29:41.281Z,2026-12-16T01:30:27.782Z,46.534,0,4,16173,277484,1861,18034,295518,docs engine premise slides video
+production,pc61vw1,1,gpt-6.3-astra,high,2026-12-16T01:30:29.724Z,2026-12-16T01:31:24.091Z,54.41,0,0,11312,173133,2929,14241,187374,captions density evidence manuscripts plan sources tests
+production,pc63vw1,1,gpt-6.3-astra,high,2026-12-16T01:30:31.967Z,2026-12-16T01:31:39.136Z,67.214,0,0,11308,199847,3646,14954,214801,captions evidence manuscripts plan sources tests
+production,pc62vw1,1,gpt-6.3-astra,high,2026-12-16T01:30:38.007Z,2026-12-16T01:31:52.262Z,74.294,0,0,13819,243644,3995,17814,261458,captions docs evidence manuscripts plan sources tests w1
+production,pc61vw2,1,gpt-6.3-astra,high,2026-12-16T01:31:26.386Z,2026-12-16T01:32:47.022Z,80.684,13,0,22948,426031,3527,26475,452506,captions evidence hierarchy plan sources tests w2
+production,pc63vw2,1,gpt-6.3-astra,high,2026-12-16T01:31:42.008Z,2026-12-16T01:32:46.190Z,64.222,13,0,21419,390371,2595,24014,414385,captions evidence plan sources tests
+production,pc62vw2,1,gpt-6.3-astra,high,2026-12-16T01:31:54.405Z,2026-12-16T01:33:08.276Z,73.914,13,0,22096,400311,3217,25313,425624,captions density evidence plan sources tests
+production,pc63vr,1,gpt-6.3-astra,high,2026-12-16T01:32:48.423Z,2026-12-16T01:33:14.770Z,26.385,0,0,7873,114532,1041,8914,123446,evidence plan tests
+production,pc61vr,1,gpt-6.3-astra,high,2026-12-16T01:32:50.363Z,2026-12-16T01:33:21.533Z,31.297,0,0,8397,113973,1561,9958,123931,evidence plan tests
+production,pc62vr,1,gpt-6.3-astra,high,2026-12-16T01:33:10.995Z,2026-12-16T01:33:35.283Z,24.325,0,0,8163,120648,1159,9322,129970,evidence plan tests
+production,pc63ve,1,gpt-6.3-astra,high,2026-12-16T01:33:19.878Z,2026-12-16T01:35:23.322Z,123.481,13,0,40258,582403,7150,47408,629811,all captions engine evidence manuscripts plan premise tests
+production,pc61ve,1,gpt-6.3-astra,high,2026-12-16T01:33:25.332Z,2026-12-16T01:35:15.433Z,110.157,13,0,37164,455866,6311,43475,499341,all captions draft engine evidence manuscripts plan premise tests
+production,pc62ve,1,gpt-6.3-astra,high,2026-12-16T01:33:39.871Z,2026-12-16T01:35:32.864Z,113.028,13,0,39732,457759,6762,46494,504253,all captions draft engine evidence manuscripts plan premise tests
+production,pc61vv,1,gpt-6.3-astra,high,2026-12-16T01:35:20.113Z,2026-12-16T01:37:15.356Z,115.292,13,0,33901,409025,6524,40425,449450,audit captions evidence frozen manuscripts premise
+production,pc63vv,1,gpt-6.3-astra,high,2026-12-16T01:35:29.027Z,2026-12-16T01:37:18.488Z,109.496,13,0,34977,402917,6599,41576,444493,captions evidence frozen manuscripts premise tests
+production,pc62vv,1,gpt-6.3-astra,high,2026-12-16T01:35:37.323Z,2026-12-16T01:37:15.013Z,97.749,13,0,33485,411421,5670,39155,450576,captions evidence frozen manuscripts premise
+production,pc62vw1,2,gpt-6.3-astra,high,2026-12-16T01:37:24.914Z,2026-12-16T01:37:40.293Z,15.379,0,0,3093,178442,692,3785,182227,audit fix1
+production,pc63vw1,2,gpt-6.3-astra,high,2026-12-16T01:37:30.350Z,2026-12-16T01:37:42.563Z,12.213,0,0,3138,99283,506,3644,102927,fix1
+judge,pc61j1,1,gpt-6.3-astra,high,2026-12-16T01:37:32.600Z,2026-12-16T01:37:58.190Z,25.638,13,0,25273,256001,903,26176,282177,X Y captions evidence manuscripts
+production,pc62ve,2,gpt-6.3-astra,high,2026-12-16T01:37:43.672Z,2026-12-16T01:37:59.534Z,15.862,0,0,5267,186449,655,5922,192371,audit evidence fix1 frozen
+production,pc63ve,2,gpt-6.3-astra,high,2026-12-16T01:37:46.492Z,2026-12-16T01:37:59.703Z,13.211,0,0,7695,190515,540,8235,198750,audit fix1 frozen manuscripts
+judge,pc61j2,1,gpt-6.3-astra,high,2026-12-16T01:38:00.347Z,2026-12-16T01:38:28.475Z,28.166,13,0,25439,315619,963,26402,342021,X Y captions evidence manuscripts
+production,pc62vv,2,gpt-6.3-astra,high,2026-12-16T01:38:06.975Z,2026-12-16T01:39:40.579Z,93.606,0,0,13944,288349,5150,19094,307443,checks evidence premise revision tests
+production,pc63vv,2,gpt-6.3-astra,high,2026-12-16T01:38:10.466Z,2026-12-16T01:39:42.646Z,92.181,0,0,14802,295511,5176,19978,315489,evidence premise revision
+production,pc51vp,1,gpt-6.3-astra,high,2026-12-16T01:38:30.657Z,2026-12-16T01:39:20.898Z,50.279,0,4,19435,302034,2121,21556,323590,creative density engine premise research slides video
+production,pc51vw1,1,gpt-6.3-astra,high,2026-12-16T01:39:23.160Z,2026-12-16T01:40:08.870Z,45.745,1,0,7843,192927,1980,9823,202750,1-caps 1-notes density plan reader sources tests
+judge,pc62j1,1,gpt-6.3-astra,high,2026-12-16T01:39:45.900Z,2026-12-16T01:40:09.627Z,23.768,13,0,25208,255818,830,26038,281856,X Y captions evidence manuscripts
+judge,pc62j2,1,gpt-6.3-astra,high,2026-12-16T01:39:48.687Z,2026-12-16T01:40:18.005Z,29.357,13,0,25482,256234,1070,26552,282786,X Y captions evidence manuscripts
+production,pc51vw2,1,gpt-6.3-astra,high,2026-12-16T01:40:11.102Z,2026-12-16T01:40:47.863Z,36.802,1,0,5624,160880,1567,7191,168071,2-caps 2-notes density plan sources tests
+judge,pc63j1,1,gpt-6.3-astra,high,2026-12-16T01:40:15.592Z,2026-12-16T01:40:44.736Z,29.187,13,0,25611,291042,1031,26642,317684,X Y captions evidence manuscripts
+judge,pc63j2,1,gpt-6.3-astra,high,2026-12-16T01:40:20.020Z,2026-12-16T01:40:47.052Z,27.076,13,0,25463,292519,919,26382,318901,X Y captions evidence manuscripts
+production,pc52vp,1,gpt-6.3-astra,high,2026-12-16T01:40:46.902Z,2026-12-16T01:41:42.454Z,55.603,0,4,17203,318892,2027,19230,338122,UI creative density docs engine premise research slides video
+production,pc53vp,1,gpt-6.3-astra,high,2026-12-16T01:40:50.678Z,2026-12-16T01:41:38.882Z,48.253,0,4,15273,264820,1776,17049,281869,creative density docs engine premise research slides video
+production,pc51vw3,1,gpt-6.3-astra,high,2026-12-16T01:40:54.943Z,2026-12-16T01:41:45.466Z,50.562,1,0,7386,195854,2062,9448,205302,3-caps 3-notes density plan sources tests
+production,pc53vw1,1,gpt-6.3-astra,high,2026-12-16T01:41:40.961Z,2026-12-16T01:42:38.748Z,57.834,1,0,8189,224210,2333,10522,234732,1-caps 1-notes plan reader sources tests w1
+production,pc52vw1,1,gpt-6.3-astra,high,2026-12-16T01:41:44.957Z,2026-12-16T01:42:35.349Z,50.427,1,0,7159,194443,1867,9026,203469,1-caps 1-notes plan reader sources tests
+production,pc51vw4,1,gpt-6.3-astra,high,2026-12-16T01:41:48.270Z,2026-12-16T01:43:00.986Z,72.765,1,0,8285,247657,2386,10671,258328,4-caps 4-notes density plan sources tests
+production,pc52vw2,1,gpt-6.3-astra,high,2026-12-16T01:42:39.405Z,2026-12-16T01:43:20.035Z,40.672,1,0,6052,163718,1654,7706,171424,2-caps 2-notes plan sources tests
+production,pc53vw2,1,gpt-6.3-astra,high,2026-12-16T01:42:41.415Z,2026-12-16T01:43:20.799Z,39.428,1,0,5532,162880,1627,7159,170039,2-caps 2-notes plan sources tests
+production,pc51vw5,1,gpt-6.3-astra,high,2026-12-16T01:43:03.058Z,2026-12-16T01:43:47.946Z,44.933,1,0,6890,190476,1909,8799,199275,5-caps 5-notes density plan sources tests
+production,pc52vw3,1,gpt-6.3-astra,high,2026-12-16T01:43:22.276Z,2026-12-16T01:44:04.341Z,42.116,1,0,6386,191748,1720,8106,199854,3-caps 3-notes plan sources tests
+production,pc53vw3,1,gpt-6.3-astra,high,2026-12-16T01:43:24.520Z,2026-12-16T01:44:17.056Z,52.59,1,0,7310,192309,2197,9507,201816,3-caps 3-notes plan sources tests w3
+production,pc51vr,1,gpt-6.3-astra,high,2026-12-16T01:43:49.873Z,2026-12-16T01:44:10.668Z,20.834,0,0,10500,119065,892,11392,130457,plan sources tests
+production,pc52vw4,1,gpt-6.3-astra,high,2026-12-16T01:44:06.282Z,2026-12-16T01:44:59.658Z,53.413,1,0,7206,222063,2275,9481,231544,4-caps 4-notes plan sources tests
+production,pc51ve,1,gpt-6.3-astra,high,2026-12-16T01:44:16.131Z,2026-12-16T01:46:18.661Z,122.567,5,0,30963,300778,6506,37469,338247,all draft engine plan premise reader sources tests
+production,pc53vw4,1,gpt-6.3-astra,high,2026-12-16T01:44:20.521Z,2026-12-16T01:45:13.627Z,53.152,1,0,7811,194746,2421,10232,204978,4-caps 4-notes plan sources tests
+production,pc52vw5,1,gpt-6.3-astra,high,2026-12-16T01:45:01.873Z,2026-12-16T01:45:49.117Z,47.286,1,0,6619,192615,1973,8592,201207,5-caps 5-notes plan sources tests
+production,pc53vw5,1,gpt-6.3-astra,high,2026-12-16T01:45:15.719Z,2026-12-16T01:46:04.102Z,48.433,1,0,7302,220109,2133,9435,229544,5-caps 5-notes plan sources tests w5
+production,pc52vr,1,gpt-6.3-astra,high,2026-12-16T01:45:51.436Z,2026-12-16T01:46:26.399Z,34.997,0,0,11653,94588,1795,13448,108036,plan sources tests
+production,pc53vr,1,gpt-6.3-astra,high,2026-12-16T01:46:06.012Z,2026-12-16T01:46:30.356Z,24.384,0,0,11632,119910,1139,12771,132681,plan sources tests
+production,pc51vv,1,gpt-6.3-astra,high,2026-12-16T01:46:24.418Z,2026-12-16T01:48:02.536Z,98.169,5,0,30626,217329,6278,36904,254233,checks frozen premise reader sources tests
+production,pc52ve,1,gpt-6.3-astra,high,2026-12-16T01:46:34.859Z,2026-12-16T01:48:45.679Z,130.843,5,0,39103,404788,7526,46629,451417,all draft engine plan premise reader sources tests
+production,pc53ve,1,gpt-6.3-astra,high,2026-12-16T01:46:39.690Z,2026-12-16T01:48:41.539Z,121.863,5,0,32462,341435,7047,39509,380944,all engine plan premise reader sources tests
+judge,pc51j1,1,gpt-6.3-astra,high,2026-12-16T01:48:08.658Z,2026-12-16T01:48:31.616Z,22.997,5,0,24190,213109,880,25070,238179,X Y reader sources
+judge,pc51j2,1,gpt-6.3-astra,high,2026-12-16T01:48:33.542Z,2026-12-16T01:48:57.741Z,24.235,5,0,24143,213197,832,24975,238172,X Y reader sources
+production,pc53vv,1,gpt-6.3-astra,high,2026-12-16T01:48:49.305Z,2026-12-16T01:50:29.686Z,100.402,5,0,31586,271393,6252,37838,309231,frozen premise reader sources
+production,pc52vv,1,gpt-6.3-astra,high,2026-12-16T01:48:54.095Z,2026-12-16T01:50:36.942Z,102.877,5,0,31785,315181,5972,37757,352938,checks frozen premise reader sources tests
+judge,pc53j1,1,gpt-6.3-astra,high,2026-12-16T01:50:37.124Z,2026-12-16T01:51:05.289Z,28.216,5,0,24195,257909,960,25155,283064,X Y reader sources
+judge,pc53j2,1,gpt-6.3-astra,high,2026-12-16T01:50:39.656Z,2026-12-16T01:51:05.230Z,25.618,5,0,24227,212829,982,25209,238038,X Y reader sources
+judge,pc52j1,1,gpt-6.3-astra,high,2026-12-16T01:50:45.029Z,2026-12-16T01:51:08.364Z,23.377,5,0,24520,213526,913,25433,238959,X Y reader sources
+judge,pc52j2,1,gpt-6.3-astra,high,2026-12-16T01:51:07.465Z,2026-12-16T01:51:29.035Z,21.608,5,0,24448,213511,843,25291,238802,X Y reader sources

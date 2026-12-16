@@ -1,0 +1,131 @@
+Trial 33 · Completed role reports in chronological order
+
+========================================================
+writer · 2026-12-16T04:09:45.536Z
+
+V1 saved as `v1.md`, identical to `draft.md`. `rows.txt` contains all 77 pairs. Build passed with 1,609 words, peak 130.9 wpm and zero errors. Verified the fixed scaffold, all 15 prompts, demo actions and workflow labels. Applied OpenAI Docs offline for claim boundaries and video-spec-builder for pacing. No live run or installation.
+
+? W1 | 02:24–02:48 | Can the starter show a specific plan or answer as observed? | evidence.md, Starter and setup | Fails if the target appears as rehearsal evidence or the take’s actual plan and checks go unverified.
+
+? W2 | 03:26–03:37 | How many words did the invitation contain? | evidence.md, Chat 01 | Fails if a count is invented or the filmed invitation exceeds 19 words.
+
+? W3 | 11:40–13:21 | Could any practice prompt or workflow label reveal an answer early? | template.md, Protect the prediction time | Fails if any protected material appears before its reveal or speech or captions enter a silent window.
+
+========================================================
+accuracy · 2026-12-16T04:10:25.641Z
+
+**V1 REVISE — Are claims supported?** Reviewed frozen `956a938da7beee6d` in full. Two narration fixes.
+
+- **08:18–08:30** “If apples came first, someone sorted the list” infers a cause from one symptom. Swapping the first and last items would also put apples first. Test the explanation against `apples, bread, milk` and `apples, milk, bread`. Both violate first appearance. Neither proves how it happened. Teach the observable violation.
+- **13:00–13:10** “Exporting here means downloading a file” adds an unconfirmed delivery method to an exercise about unsupported claims. The Chat 14 prompt and evidence confirm CSV export for beta testers only. Test the explanation against an export saved to a shared folder. It should still hold. Keep the unmarked comparison and reveal timing intact.
+
+**Remaining checks passed.** `build.audit` returned 77 rewritten pairs, 885 seconds, 1,609 words, peak 130.9 wpm, no errors. Speaking CSV as three letters stays under 135. All 15 prompts and surrounding scaffold match. Each demo includes selection, paste, Send, Subagents and a result check. The ten workflows, unsent adaptation, forced rejection, Friday plate payoff and missing-helper recovery are present.
+
+- **W1** The starter labels its target and requires verification during filming. Setup describes the existing install and varying access. Evidence, “Starter and setup,” supports both.
+- **W2** The invitation uses 19 as a ceiling and counts the filmed text. Chat 01 confirms only “under 20.”
+- **W3** Masks precede prompt expansion. Reveals at 11:51, 12:36 and 13:21 follow silent, caption-free holds. The opening hold is explicit too. Verification covers script directions only.
+
+Chats 01–14 total 48 completed helpers. Four car replies from three helpers, five turns each for sale and export, and the restaurant sequence rely on answer reports. The picnic totals, lake limits, cabin finish and other rehearsal outcomes match the record. Used Agent World review rules and OpenAI Docs offline for ChatGPT surface, source limits and uncertainty. No live checks.
+
+? A1 | 08:18–08:30 | Does apples first prove someone sorted the list? | Chat 07 prompt and evidence.md, Chat 07 | Fails if the narration asserts a cause from the output order alone.
+
+? A2 | 13:00–13:10 | Does CSV export establish that the user downloads a file? | Chat 14 prompt and evidence.md, Chat 14 | Fails if a delivery method is presented as confirmed.
+
+========================================================
+story · 2026-12-16T04:10:36.080Z
+
+**V1 REVISE** · `956a938da7beee6d` · Does the story pay off?
+
+The Friday plate makes the bad sign consequential. The starter solves it before viewers learn controls. The deliberate rejection at 10:45 and the shopper’s return at 14:33 close the loop. Two lines weaken the lesson.
+
+- **13:10–13:21** “As with our window sign, two details matter.” At 10:55 the viewer learned three checks. Two failed. Distinguish errors from checks without revealing the exercise answer. Retest by asking how many facts to check on the sign, how many were wrong, and whether the export corrections remain hidden until 13:21.
+- **08:18–08:30** “If apples came first, someone sorted the list” infers a cause from one misplaced item. A reversed list also starts with apples. Teach the observable order violation. Retest against both sorted and reversed outputs.
+
+**Checks** · W1 passes as written. The starter target stays separate and the take requires verification. W2 passes. The actual count is left to filming, with a ceiling of 19. W3 passes. All three cards mask protected content through the silent holds. The two unmarked export lines are supplied facts. Reveals land at 11:51, 12:36 and 13:21. The first silent hold starts at 00:09. I checked all 77 rewritten cue pairs, 885 seconds, unchanged surrounding text and prompts, and a peak of 130.9 spoken words per minute including expanded CSV and hyphens. I used video-spec-builder and its pacing rules for the hook, chapter resets, meaningful silence and closing action.
+
+? S1 | 13:10–13:21 | Did two sign details matter, or did two of three checks fail? | goal.md, starter prompt and evidence.md Chat 11 | Fails if the callback teaches viewers to omit the discount check.
+
+? S2 | 08:18–08:30 | Does apples appearing first establish that someone sorted the list? | Chat 07 prompt and evidence.md Chat 07 | Fails if another ordering error produces the same first item.
+
+========================================================
+beginner · 2026-12-16T04:10:49.689Z
+
+**V1 REVISE** · `956a938da7beee6d` · Beginner walkthrough
+
+- **11:30, 12:15, 13:00** — “Keep Copy closed” still leaves the answers visible in the script’s narration and screen columns directly above each Copy panel. A beginner following the instruction to keep this page beside ChatGPT can see the answers before predicting. At 11:30, tell viewers to set the page aside and watch each question first. Direct them to pause after each reveal to open Copy and run it. Keep the script page out of the filmed frame until each reveal. **Retest** with the guide initially open beside ChatGPT. Follow the spoken instructions through all three predictions without seeing the answers early.
+- **10:10–10:21** — “Put one teammate’s name on its own line” sounds like an extra step for the viewer. The supplied prompt already delegates this to the helpers. Identify the helper as the one who writes the name. **Retest** by copying both paragraphs unchanged and sending without adding `@critic`.
+
+**Other checks passed.** All 77 pairs changed, 885 seconds continuous, peak 130.9 wpm after pauses, all 15 prompt blocks unchanged. All 15 screen sequences include fresh selection, paste, Send, Subagents and substantive answer checks. The setup caveat, missing-helper recovery, unsent picnic, 10 optional workflows, deliberate rejection and Friday plate payoff are clear. Applied `openai-docs` offline to distinguish ChatGPT from Codex and flag unverified access. No product execution.
+
+**W1** passes against evidence.md, Starter and setup. Actual checks are required at filming, target labeled. **W2** passes against Chat 01. Count unknown, filmed maximum 19. **W3** passes for edited video masks and silent windows, fails for side-by-side guide use as above.
+
+? B1 | 11:30–13:21 | Can viewers following along see the answers before predicting even with Copy closed? | v1.md, Follow along and practice tables, template.md, Protect the prediction time | Fails if the visible guide exposes an answer before its reveal.
+
+? B2 | 10:10–10:21 | Who puts the teammate’s name on its own line? | Chat 10 prompt and SKILL.md, free-mention | Fails if the viewer is instructed to add a handoff to the supplied prompt.
+
+========================================================
+writer · 2026-12-16T04:11:41.571Z
+
+V2 is in `draft.md` and `rows.txt`. V1 remains frozen. Changed 12 cues. All nine prior questions carried forward, with no new doubts.
+
+Build and full-scaffold checks passed. 77 cues, 1,605 words, peak 130.9 wpm, all 15 prompts unchanged. Verified the practice masks, reveals and follow-along instructions against the script. No live rehearsal.
+
+========================================================
+accuracy · 2026-12-16T04:12:09.742Z
+
+**V2 APPROVE — Are claims supported?** Reviewed `draft.md` in full, SHA `b985d490adba241a`. No remaining factual defects.
+
+- **A1/S2** Both alphabetical sorting and a simple swap can put apples first. V2 correctly identifies the first-appearance violation without inferring its cause (Chat 07).
+- **A2/S1** Export claims now cover only beta testers and CSV. The sign failed item and day while preserving the discount (Chats 14 and 11).
+- **B2** The viewer sends both paragraphs unchanged. Helpers address their teammates (Chat 10 and `SKILL.md`).
+- **B1/W3** Guided playback sets aside the script before practice and isolates each Copy panel after the reveal. All four silent windows and three reveal times match the scaffold. Readers who independently scroll ahead can still see the recording instructions.
+- **W1/W2** The unrehearsed starter remains an example with filming checks. The invitation uses 19 as a ceiling, with the filmed count to be checked.
+
+`build.audit` passed 77 cues, 885 seconds, 1,605 words and 130.9 peak wpm. All prompts remain identical. Rechecked all 14 rehearsal outcomes, 48 completed helpers, reported turns, setup qualifications, recovery and shop payoff. Used Agent World and OpenAI Docs offline. No live tests or recording.
+
+? NONE
+
+========================================================
+story · 2026-12-16T04:12:26.161Z
+
+**V2 APPROVE** · `b985d490adba241a` · Does the story pay off?
+
+The Friday plate makes the misleading sign concrete. The starter solves it before workflows appear as optional controls. The deliberate failure at 10:45 and the shopper’s return at 14:33 complete the story.
+
+- **S1** now distinguishes two failed checks from three required checks.
+- **A1/S2** both sorted and reversed lists fail because milk must come first. No cause is inferred.
+- **A2/B2** no download method is assumed. Helpers make handoffs while the viewer sends the unchanged prompt.
+- **W1/W2** the starter target remains illustrative and requires filming verification. The invitation’s actual count is left to filming against the 19-word maximum.
+- **W3/B1** the viewer sets the guide aside before practice, predicts from unmarked facts, then opens each Copy panel after the reveal. The recording masks protected content until 11:51, 12:36 and 13:21. The static guide still contains the answers, so this protection depends on following the spoken directions.
+
+I checked the full revision against the supplied evidence and video-spec-builder pacing rules. All 77 pairs changed, the surrounding text and prompts match the scaffold, and the timeline runs 885 seconds. Peak speech is 130.9 words per minute after pauses, expanding CSV and hyphenated words.
+
+No new material doubts.
+
+========================================================
+beginner · 2026-12-16T04:12:35.973Z
+
+**V2 APPROVE** · `b985d490adba241a` · Beginner walkthrough
+
+- **B1, W3** — The viewer sets the guide aside before practice, predicts from the video, then opens the relevant Copy panel after each reveal. Protected material remains masked through 11:51, 12:36 and 13:21. All four pauses exclude speech and captions.
+- **B2** — At 10:10, the viewer sends both paragraphs unchanged. The helper writes the teammate’s name, consistent with Chat 10 and `free-mention`.
+- **W1, W2** — The starter target stays separate from the filmed result, which requires plan and check verification. The invitation’s actual count must be shown against 19 maximum. Neither invents rehearsal evidence.
+- **A1, S2, A2, S1** — Chat 07 rejects incorrect order without claiming a cause. Chat 14 makes no delivery claim. The sign failed two of three checks, preserving the discount check.
+
+Independently verified 77 rewritten pairs, 885 continuous seconds, peak 130.9 wpm including spoken CSV letters, 15 unchanged prompts and all 15 ordered screen sequences with answer checks. Setup, missing roles, retry, unsent adaptation, optional workflows and deliberate sale review remain clear. Applied `openai-docs` offline to assess interface uncertainty. No live setup or chat execution.
+
+? NONE
+
+========================================================
+coordinator · 2026-12-16T04:12:44.477Z
+
+**APPROVED — [Final recording script](./final.md)**
+
+- **Route:** Agent World `custom-dag` · one writer → three independent reviewers → one revision → unanimous reapproval. Four fresh, isolated native same-model agents, eight turns.
+- **Skills:** `openai-docs` for accuracy and `video-spec-builder` for pacing, applied offline.
+- **Votes:** Accuracy, story payoff and beginner usability all approved V2.
+- **Validation:** 14:45, 77 rewritten cues, 15 unchanged prompts, four exact silent windows, 1,605 spoken words, peak 130.9 wpm. Zero build errors.
+
+The approved draft was frozen unchanged as `final.md`. [V1](./v1.md) is preserved.
+
+**Limitations:** First-time setup and the goal-only starter remain unrehearsed. No live execution, installation or recording was performed.

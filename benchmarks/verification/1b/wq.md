@@ -1,0 +1,3 @@
+? W1 | 02:24–02:48 | What if the starter shows no plan, role panel or passing draft? | evidence.md Starter and setup, template.md Recording notes | A hypothetical answer or participation is presented as observed.
+? W2 | 11:40–11:51, 12:25–12:36, 13:10–13:21 | Can a full prompt be submitted in six seconds without leaking the next step? | template.md Protect the prediction time, tests 4 and 6 | A hint, caption, prompt or outcome survives on any channel during the hold.
+? W3 | 01:00–02:00 | Which installation choices have actually been tested? | evidence.md Starter and setup | A guide implies a verified new installation or universal controls.

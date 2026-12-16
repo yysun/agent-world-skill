@@ -9,12 +9,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Specialist briefs, updates and results follow the language of the user's task unless the user requests another language.
+- The planner can reserve independent verification after reconciliation. A fresh verifier checks the whole result against every test and specialist question, then rechecks the full revision once if needed. Missing or failed verification is reported explicitly.
+- The planner automatically researches missing methods when professional guidance could change a decision or a review test. It turns cited guidance into temporary specialist instructions and honors source restrictions. The coordinator resolves conflicting recommendations and checks the combined result against the evidence, constraints and approval rules. See the [six-story benchmark](benchmarks/shiqu-research/README.md).
 - A goal alone starts a run. A dedicated planner takes one turn to choose a workflow, assign evidence and define checks for actual use. The coordinator shares the plan before execution. Explicit workflows take precedence.
 - The planner searches available skills for each job and assigns a specific skill and purpose to an agent or explains why none fits. The coordinator handles selection when planning is skipped. Agents report what they used, disclose missing access and distinguish observed reads from self-reports.
 - A task, specialist skills and review criteria now start a review loop. Each criterion gets an independent reviewer. The original reviewers check each revision, with up to two revisions by default.
 
 ### Changed
 
+- The coordinator recovers missing questions before editing. One list carries every material question through revisions, including questions a specialist considers resolved. See the [comparison of full and selective verification](benchmarks/yuanshi-lean/README.md).
+
+- The planner inspects plausible specialist instructions for each method and records partial matches, exclusions and access gaps. The coordinator waits for all producers to finish before sending a frozen result for independent verification.
+
+- Specialist roles come from the task and can change as new evidence arrives. When the choice affects the outcome and user priorities are unclear, Agent World explains the tradeoff, recommends a specialty and asks one question. Explicit role names still take precedence.
+- The planner can combine workflow patterns under one turn limit. It assigns domain judgments to specialists and chooses review, reconciliation and independent verification according to the risks. The coordinator executes the selected route and preserves explicit handoffs and approval requirements.
 - Live workflows prefer one native subagent per role. Returning roles reuse threads when possible. Independent reviews run in parallel, and rejected drafts must pass review again. The skill discloses inline fallback and pauses when a required capability is missing.
 - Agent World runs from a single instruction file in ChatGPT or Codex. Setup describes roles in chat. A task can start immediately without creating a project or writing files.
 - The model applies workflow rules and traces evaluation cases in conversation. Existing world definitions, prompts and evaluation cases can be supplied as input. The legacy example and schema moved to `examples/legacy-world/`.

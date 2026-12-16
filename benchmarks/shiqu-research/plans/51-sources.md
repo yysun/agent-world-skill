@@ -1,0 +1,4 @@
+- Harvard Nieman Foundation，Nieman Storyboard [Natural Narratives](https://niemanstoryboard.org/2007/02/16/natural-narratives/)。以外行的疑问检验起点，已知结果仍可追问经过。
+- 同刊 [Endings](https://niemanstoryboard.org/2023/05/19/narrative-writing-story-structure-endings/)。对照首问与末幅，检验有无强求圆满。追问有回应可以与史实未决并存。
+- International Journalists’ Network [Four tips for editing visual sequences](https://ijnet.org/en/story/four-tips-editing-visual-sequences)。用环境与细节的衔接复核删幅，防时空跳跃。静图不套视频比例。具体幅数由逐幅试删判断。
+- IJNet [图注页](https://ijnet.org/pt-br/node/4311)未能打开，未采用。图文互核依任务材料。

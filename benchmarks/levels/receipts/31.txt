@@ -1,0 +1,116 @@
+Trial 31 · Completed role reports in chronological order
+
+========================================================
+planner · 2026-12-16T04:09:12.039Z
+
+**Route** — One `custom-dag`. Planner → writer → two independent reviewers in parallel → coordinator joins both votes → independent verifier. The writer owns all 77 pairs. No editor. Two criteria keep the story and recording checks distinct. A final verifier independently checks the whole script against the evidence.
+
+**Sources and skills** — All roles read `agent-world`, `goal.md` and `evidence.md`. Writer reads `template.md` in full and `build.py`. Reviewers and verifier compare the frozen draft with those sources. I read `video-spec-builder` for applicable shot sequencing, pacing and conflict checks. Writer and recording reviewer can adapt those methods only. Skip discovery interviews, rendering and networking. `creative-production:produce` targets visual assets and `video-tool:video-understanding` requires footage. Neither fits. Use supplied evidence for claims and model judgment for teaching. No live tests.
+
+**Writer** — Build through `rows.txt` and `python3 -B build.py .`, repair rows until clean, save first valid `v1.md`. Preserve each reviewed version. Report counts, peak pace, skill use and questions.
+
+**Reviewer A, beginner learning** — Can a novice explain the shop risk, choose goal-only first, verify the offer, then choose among ten named optional workflows by their different jobs? Reject unexplained jargon, weak stakes, premature answers, an unusable adaptation or confusion between illustrative starter and deliberate rejection. Check all three predictions and recovery decisions.
+
+**Reviewer B, recording accuracy** — Walk all 15 chats from New chat through selection, paste, Send, Subagents and answer check. Reject unfilmable timing, missing actions, unsupported evidence, panel overclaims, extra chats, broken masks or captions. Check setup alternatives, role stops, 03:37 unsent card, calculations and exact approval chain.
+
+**Join and exit** — Collect versioned APPROVE/REVISE with passage, defect and retest. Carry all questions verbatim. Send defects only to the writer. Reset votes and rerun both reviewers after every change. Freeze for a fresh verifier without prior verdicts. Require independent recomputation, evidence per test and question, and a complete recheck after repair. Reserve two writer revisions total, including verifier repair. At most 12 turns including planner and two verifier passes. Queue within three slots. Stop at limits, report missing votes or checks separately, and copy the last reviewed version unchanged to `final.md`.
+
+? P1 | Setup card and references | Can a standalone reader access the linked instruction file? | Frozen template and restricted source scope | Claiming links were tested or setup was completed without evidence.
+
+========================================================
+writer · 2026-12-16T04:11:37.245Z
+
+Saved the first valid draft as `v1.md`. The build passed all 77 cues with 1,633 words and a peak of 135 words per minute. I used video-spec-builder for shot order, pacing, and consistency checks. Setup and the starter remain untested.
+
+========================================================
+learning · 2026-12-16T04:12:13.320Z
+
+A · v1 · **REVISE**
+
+**01:48–02:00** — “If Skills or either setup option is missing” sends a beginner to support even when one route works. The setup introduction says “neither,” and the preceding cues teach alternatives. Say “If you can’t find Skills or neither route works, check the guide or ask your workspace administrator.” Retest with only a trusted shared copy, only the editor, and neither. The first two should reach Installed without an unnecessary detour.
+
+Otherwise the Friday plate makes the loss concrete. The starter checks product, discount and day before optional workflows, the picnic card is usable unsent, and all ten workflows have distinct jobs. The three predictions preserve the reveals and teach rebuttal, privacy and exact approval. Recovery distinguishes missing helpers from a successful review.
+
+P1 remains untested and qualified. W1–W3 and W5 pass on the scripted actions. W4 passes at 135 and 115 spoken words per minute respectively. All 77 pairs changed and the remaining scaffold matches. Used local Agent World review instructions and supplied materials only.
+
+? A1 | 01:48–02:00 | Should a beginner seek access help when only one setup route is available? | template.md, Check access first, and evidence.md, Starter and setup | Sending a viewer with a working route to support solely because the other is missing.
+
+========================================================
+recording · 2026-12-16T04:12:27.882Z
+
+**B · v1 REVISE**
+
+- **01:34–02:00, P1.** “If absent” follows the install prompt, so the recorder could show “Get the full file” when only the prompt is absent. “If Skills or either setup option is missing” also sends viewers for help when one usable route remains. Name the missing file explicitly and use “neither setup option.” Retest shared-only, editor-only, inaccessible file, and no access. Each available route should reach Installed without an unnecessary detour.
+- **08:18–08:30.** “If apples comes first, someone sorted the list” infers a cause from the result. A reversed list also starts with apples. State that the original order was lost. Retest with both alphabetical and reversed lists.
+
+All 77 pairs changed, with the remaining scaffold and 15 prompts intact. All 15 chat sequences, the unsent adaptation, calculations, role counts, approval checks, pause masks and replays passed. W1–W5 resolved. W4 peaks at 135 spoken words per minute with letter names expanded. P1 remains unverified for standalone file access. Used Agent World review rules and adapted video-spec-builder shot sequencing, pacing and conflict checks only.
+
+? B1 | 01:34–02:00 | Does a missing install prompt or one unavailable setup route wrongly divert a viewer who can proceed? | template.md, Check access first and evidence.md, Starter and setup | A viewer with a usable route is directed to obtain the file again or seek access help.
+
+? B2 | 08:18–08:30 | Does seeing apples first establish why the order changed? | Chat 07 prompt and evidence.md | A reversed list is misdiagnosed as sorted.
+
+========================================================
+writer · 2026-12-16T04:12:54.532Z
+
+`v2.md` matches `draft.md` byte for byte. Only cues 9, 10, 35 and 44 changed. The build passed with 77 cues, 1,631 words and a peak of 135 spoken words per minute. No new questions.
+
+========================================================
+learning · 2026-12-16T04:13:16.260Z
+
+A · v2 · **APPROVE**
+
+A1, B1 and C1 pass. Either setup route leads to Installed. No installation prompt requires no extra step. An inaccessible file calls for a trusted copy. Missing Skills or two unusable routes lead to help. P1 remains untested and explicitly qualified.
+
+C2 now shows the narrated reveal. B2 identifies lost order without guessing why. W1–W5 pass on the script, including the separate starter target, protected predictions, exact approval chain, spoken pace and replay-only recovery.
+
+The Friday plate establishes the cost of a misleading sign. Beginners can start with the goal, verify all three facts, adapt the unsent invitation, and distinguish ten optional workflows by their jobs. No regressions found.
+
+Used the local Agent World review instructions and supplied files only. No live tests.
+
+? NONE
+
+========================================================
+recording · 2026-12-16T04:13:23.508Z
+
+**B · v2 APPROVE**
+
+A1, B1, C1 passed. Either setup route works alone. No install prompt is required, an inaccessible file stops the editor path, and missing Skills or neither route triggers help. P1 stays explicitly unverified. C2 now covers and reveals both answers on cue. B2 correctly flags lost order for reversed and sorted lists.
+
+W1–W5 passed. All 15 chat sequences, the unsent adaptation, four silent windows, calculations, 48 rehearsed completions, and exact approval chains checked. All 77 pairs changed. Scaffold and prompts match. Peak pace is 135 wpm including spoken letters. No new questions.
+
+Used Agent World review rules and adapted video-spec-builder sequencing, pacing and conflict checks only.
+
+========================================================
+verifier · 2026-12-16T04:14:28.058Z
+
+**v2 PASS** for the recording script. I used the local Agent World independent verification rules. No live run, installation, link check or recording performed.
+
+- Rebuilding in memory from `template.md` and `rows.txt` reproduced `v2.md` exactly. All 77 lines have one separator, no field labels, and two rewritten cells. All 15 prompts and the remaining scaffold are unchanged.
+- The cues cover 885 continuous seconds, with 867 available for speech. The four uncaptioned holds last 3, 5, 5 and 5 seconds. The narration is the sole caption source. **W4** passes at 135 WPM for “ChatGPT” and “AI” expanded at 00:36, and 115 WPM for “CSV” at 13:33. The 13:45 cue also reaches 135 WPM.
+- Every demo shows New chat, `@agent`, Skills selection, copy, paste, Send, Subagents and a result check. Counts for 01–14 match `evidence.md` individually and sum to 48. The answer supplies reported handoffs and turns. The panel establishes completions only.
+- The opening makes the Friday plate dispute concrete and withholds the fix. **W1** passes because “At filming, check the actual plan” and “Example target” preserve the unrehearsed starter’s status under `evidence.md`, Starter and setup. Chat 11 deliberately requests the bad draft. The unsent 03:37 card retains the stop instruction, Sunday noon, Oak Park and two sentences.
+- All ten workflow labels match their prompts and `SKILL.md` patterns. Distinct jobs are demonstrated through handoff, dependent steps, separate risks, combining evidence, one shared question, choosing one specialist, labeled stages, rebuttal, divided production and open investigation. **C2** passes with “cover the second and third views” before uncovering both at 06:36.
+- **P1, C1, A1, B1** pass within the scope of a guide. “If you can’t find Skills or neither setup option works” matches `template.md`, Check access first. Shared-only skips to 01:48. Editor-only proceeds through Save and any prompts, then Installed. Neither route triggers help. An inaccessible file stops the editor route until a trusted full copy is available. The relative file link is unverified and cannot be assumed to work standalone.
+- Independent calculations give $64, $4 over, then $60 with lunch at $14. Only Lake meets $300 and two hours, and none meets $250 and two hours. **B2** passes because “lost its original order” rejects both reversed and sorted lists without inferring cause. The original first occurrences produce milk, bread, apples. The cabin ends 30 minutes early.
+- **W2** passes. “Show Paste” and the visible Send click occur behind or beside the mask before each hold. The previews disclose only the question and facts until 11:51, 12:36 and 13:21. The checks require the first speaker’s rebuttal, delivery and privacy proposals, and corrected audience and file type.
+- **W3** passes as a filming check. Both prompts require the same writer and reviewer and an unchanged editor copy after latest-draft APPROVE. `evidence.md` records the approved sale line and the returning export roles and final line. The script instructs checking exact approval in the answer and comparing the fifth turn character for character. Changed wording requires another review.
+- **W5** passes. “Replay invitation footage” and the masked setup replay avoid a sixteenth chat. Missing roles stop work, retry guidance preserves the full prompt, and unresolved participation stays unconfirmed.
+
+? NONE
+
+========================================================
+coordinator · 2026-12-16T04:14:37.455Z
+
+[**Download the complete 14:45 recording script**](./final.md)
+
+**APPROVED · Independently verified**
+
+- **Route:** Agent World `custom-dag` — planner → writer → two parallel reviewers → revision → both reviewers → independent verifier.
+- **Agents:** Five fresh, isolated, same-model native agents across eight turns.
+- **Skills:** Agent World and video-spec-builder for pacing and shot sequencing.
+- **Votes:** Both reviewers requested revisions, then approved v2. Independent verifier passed.
+- **Checks:** All 77 cues rewritten, 15 prompts preserved, four silent windows intact, 1,631 narration words, peak 135 WPM.
+
+The final file is byte-identical to approved v2. [First draft](./v1.md) and [source rows](./rows.txt) are preserved.
+
+**Limitations:** First-time setup, the new starter and linked-file accessibility remain untested. No external calls, installations or recordings were made.

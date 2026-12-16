@@ -1,0 +1,3 @@
+1. 史料互证取 [美国国会图书馆](https://blogs.loc.gov/teachers/2014/05/primary-sources-and-research-part-iii-evaluating-sources-and-using-evidence-2/) 和 [UCLA](https://phi.history.ucla.edu/nchs/historical-thinking-standards/4-historical-research-capabilities/)，核来源、矛盾和缺口。篇幅按情节作用试删，属编辑判断。
+2. 图文衔接取 [ReadWriteThink](https://www.readwritethink.org/classroom-resources/connecting-past-through-interviews-comics-project) 和 [MakingComics](https://makingcomics.com/2014/04/14/comic-review-checklist-part-1-flow/)，查单幅动作、转场及阅读节奏。遮文复读为改编，无固定幅数。
+目录筛查中，documents:documents 和 html-ppt 偏文档或演示制作，video-spec-builder 面向动态分镜，creative-production:produce 依赖应用画板，均不启用。首次检索回传未读，重查后打开四源互校。只查通用方法，未查个案，未做读者实测。

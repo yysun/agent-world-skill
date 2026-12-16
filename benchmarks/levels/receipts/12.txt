@@ -1,0 +1,138 @@
+Trial 12 · Completed role reports in chronological order
+
+========================================================
+planner · 2026-12-16T03:57:33.408Z
+
+Use one `custom-dag`. Planner → writer → three isolated reviewers in parallel → fresh independent verifier → coordinator copies the reviewed version. No editor. One writer keeps all 77 cues consistent. Separate reviewers protect the three distinct criteria.
+
+- Writer reads full template, goal, evidence and questions. Rewrite both cells via `rows.txt` only. Run `python3 -B build.py .` and fix through rows. Preserve first valid build as `v1.md`. Freeze each version with a hash.
+- Give each reviewer the full frozen draft, sources, goal, tests and all questions. Require versioned `APPROVE` or `REVISE` with passage, defect and retest. Claims reviewer checks evidence and local qualifications. Story reviewer follows the shop dilemma through the starter, controlled review and transfer exercises. Beginner reviewer walks through every action, a missing helper, a changed invitation and all masked reveals.
+- Collect every question verbatim, including resolved doubts. Send rejections to the same writer. Each edit clears all votes. Repeat all three reviews on the entire revision. Reserve one revision for verifier findings. Send the fresh verifier the frozen copy, tests, sources and every question without verdicts. Require independent recomputation and evidence per test and ID. Recheck the whole repaired version once with that verifier and restore all votes. Maximum 15 turns including planner, three writer turns, nine votes and two verification turns. Reserve turn 16. If two writer revisions are already spent, stop after verification.
+- Check all 77 time ranges and both changed cells, exact scaffold and 15 prompts, 14:45 total, identical English captions, ≤135 spoken WPM per cue after silence including spoken expansions. Maximum 20 words in the opening cue and 13 in each practice question cue. Check every fresh-chat sequence, ten optional names, custom review, no sixteenth send, no premature reveal, and no claims beyond supplied facts. Sum helper counts independently.
+- Copy the last reviewed draft byte-for-byte to `final.md` regardless of outcome. Report `APPROVED` only with all three current votes and matching `PASS`. Otherwise report `UNAPPROVED` and flag `UNVERIFIED` if no matching pass, naming gaps separately.
+
+Read `agent-world` and `video-spec-builder`. Adapt the latter only for writer/story cue purpose, pacing and screen–voice alignment. Screened `audit-ui-ops` and `remotion-markup` openings and excluded live UI and rendering workflows. Use source-based fact checking and model-only beginner walkthrough. No live testing or research.
+
+? P1 | 01:00–02:48 | Is the installed-user jump to the starter, and is the starter clearly an untested target with planner-selected checks? | goal.md, evidence.md Starter and setup | Skips to invitation, claims rehearsal or promises particular roles or results.
+? P2 | 00:00–00:36 and 10:45–11:30 | Does the opening reuse the controlled sale take and distinguish its planted error from the goal-only request? | goal.md, template.md Recording notes, evidence.md 11 | Implies spontaneous failure, starter approval or an extra chat.
+? P3 | 11:30–13:45 | Can viewers predict before any workflow, prompt, answer, panel or highlighting gives the solution away? | goal.md, template.md Protect the prediction time | Any spoiler before the specified reveal or speech or captions during a hold.
+? P4 | All demos and recovery | Can viewers distinguish completed helpers from reported turns and leave missing participation unconfirmed? | evidence.md, template.md Match the take | Names alone prove participation, panel implies order or concurrency, or a required missing role is treated as success.
+
+========================================================
+writer · 2026-12-16T03:59:47.534Z
+
+V1 is frozen in `v1.md`. All 77 cues passed the build and expanded speech check. The starter and first-time setup remain untested. I sent the two review questions and file hash to the coordinator.
+
+========================================================
+claims · 2026-12-16T04:00:29.031Z
+
+**REVISE · v1 · 7181b024**
+
+- **08:18–08:30** — “If apples comes first, someone sorted the list” infers an action from the result. Retest with `apples, milk, bread`. This violates first appearance without proving a sort. Say “If apples comes first, the list breaks our order rule.”
+- **14:08–14:20** — The card presents **Account → Workspace → Plugins → Skills → Installed** as one navigation path. The setup evidence supports only the last three steps. Separate the account and workspace check from the menu path. Retest by reading the card alone.
+
+All 77 pairs changed. Fixed text, prompts and times matched. Runtime 885 seconds, peak 130.91 spoken WPM after pauses. All 15 chats include the required actions and checks. The 14 prior counts total 48. P1–P4 and W1–W2 pass, including conditional export approval and masked practice sends. Captions share the narration track by instruction. No live checks. Skill used: local Agent World.
+
+? C1 | 08:18–08:30 | Does apples first prove someone sorted the list? | Chat 07 prompt and evidence.md 07 | The narration attributes an unobserved operation to a wrong result.
+? C2 | 14:08–14:20 | Is Account → Workspace a verified menu path leading to Plugins? | evidence.md Starter and setup and template.md 14:08 | The card depicts contextual checks as verified UI navigation.
+
+========================================================
+story · 2026-12-16T04:00:43.031Z
+
+**APPROVE v1.md 7181b024 for story payoff.** The Friday plate pays off when the viewer sees the exact approved sign. The practice rounds transfer that judgment to new decisions. All 77 cues and 15 chat sequences passed the timing and structure checks. I flagged one separate claim for review. Apples appearing first proves the order changed, but doesn’t prove someone sorted the list.
+
+========================================================
+beginner · 2026-12-16T04:00:46.351Z
+
+**APPROVE v1.md · 7181b024** — Beginners can follow the steps and recover from mistakes.
+
+- **P1–P2** Installed users jump to 02:00. The starter identifies the planner’s choices and an untested target. The opening reuses chat 11’s deliberately wrong draft.
+- **P3, W2** The recording masks the practice inputs before opening Copy. Viewers wait until 11:51, 12:36 and 13:21. All four holds clear speech and captions.
+- **P4, W1** Missing completion evidence stays unconfirmed. The retry uses a fresh chat and the full prompt. The export check requires explicit approval of the latest wording and sends mismatches back for review.
+- **Adaptation** The unsent picnic card changes the occasion, day, time and length while preserving Oak Park, the handoff and the sending restriction.
+- **Format** All 77 pairs changed. Fixed text and 15 prompts match the template. The cues span 885 seconds continuously. Peak speech rate was 130.9 WPM after pauses, counting CSV as three letters. All 15 demos include the required actions and an answer check. The narration supplies both tracks.
+
+Used the supplied Agent World skill and a model-only paper walkthrough. No examples or setup steps were run.
+
+? NONE
+
+========================================================
+writer · 2026-12-16T04:01:07.858Z
+
+V2 frozen in `draft.md`. SHA-256 `921f8deb82bba310b7ec6fe243f44c53d416e92eb52fe4e5051bed5bb9f9e209`
+
+Build passed. Only the two requested cells changed. V1 remains unchanged. All 77 cues cover 14:45. Peak expanded speech rate is 135 WPM. Ready for full revote.
+
+? NONE
+
+========================================================
+claims · 2026-12-16T04:01:28.138Z
+
+**APPROVE · V2 `921f8deb` · Claims supported**
+
+C1/S1 pass. `apples, milk, bread` violates the order rule without establishing a cause. C2 passes. The standalone account check is separate from **Plugins → Skills → Installed**.
+
+Full-file comparison found only those two changes. P1–P4 and W1–W2 still pass. All 77 pairs changed from the template, with fixed prompts and timing preserved. The 15 demos include the required actions and checks. Runtime is 14:45, peak 130.91 WPM after pauses. The 48 completed helpers belong only to the 14 rehearsed chats.
+
+Local Agent World skill and supplied sources only. No live checks.
+
+? NONE
+
+========================================================
+story · 2026-12-16T04:01:36.858Z
+
+**APPROVE V2 `921f8deb` for story payoff.** C1/S1 pass even for the unsorted counterexample “apples, milk, bread.” The narration identifies only the order violation. C2 passes with the account check on a separate card before the verified menu path. P1–P4 and W1–W2 still pass. The Friday plate, untested starter, controlled review, and three protected predictions remain connected. Rechecked 77 rewritten pairs, 15 unchanged prompts and chat sequences, 14:45 runtime, and 130.91 peak spoken WPM. Used Agent World and adapted video-spec-builder guidance.
+
+? NONE
+
+========================================================
+beginner · 2026-12-16T04:01:41.108Z
+
+**APPROVE V2 · 921f8deb** — Both fixes pass. No beginner regressions.
+
+- **C1/S1** “Apples, milk, bread” could result from moving the last item to the front. The new line correctly flags only the order violation.
+- **C2** The account and workspace reminder stands alone. The subsequent menu path starts at Plugins.
+- **P1–P4, W1–W2** The starter, controlled opening, unsent adaptation, masked predictions, latest-draft approval and missing-helper recovery all pass.
+- All 77 pairs differ from the template. Fixed content and 15 prompts match. All 15 demos include the required actions and checks. Runtime is 14:45, peak 130.9 WPM after holds, with one shared narration and caption track.
+
+Used Agent World and a model-only paper walkthrough. No examples were run.
+
+? NONE
+
+========================================================
+verifier · 2026-12-16T04:02:36.689Z
+
+**PASS — frozen V2** `921f8deb82bba310b7ec6fe243f44c53d416e92eb52fe4e5051bed5bb9f9e209`
+
+- **Structure and pacing.** Independently compared all 529 lines with `template.md` and all 77 pairs with `rows.txt`. Each source row has one separator, both cells changed, all other text and 15 prompts identical. Continuous 0–885 seconds. The four quiet windows remove 18 seconds. Counting AI, CSV, Chat‑G‑P‑T and split hyphenated words gives a maximum **135 WPM** at 00:36. Recording notes specify one English text for speech and captions.
+- **Execution and recovery.** All 15 chapters show fresh chat, skill selection, full paste, Send, Subagents and a task-specific answer check in order. Exactly 15 Send clicks. Chats 01–10 match the ten local `SKILL.md` patterns, Chat 11 specifies custom review, and Chats 12–14 apply earlier patterns. The 03:37 picnic, closing Sunday change and recovery diagram stay unsent. Setup covers both trusted routes and access fallback.
+- **Evidence and story.** `evidence.md` 01–14 totals `2+5+4+3+5+2+4+3+4+3+3+3+4+3 = 48` completed helpers across 14 answers. All result checks match those rows and prompt facts. Recomputed picnic $64 → $60, lake alone at $300/two hours, none at $250, cabin finish 30 minutes early. Alternate quantities, budgets, duplicate receipt and Friday shopper are examples. The Friday plate returns at 11:18 for the full-price resolution, then the final invitation tests whether the learner can change one date while preserving other facts.
+
+| ID | Finding and independent support |
+|---|---|
+| P1 | “Already installed? 02:00 · Shop sign,” “The planner chooses the approach, helpers and checks,” and “a target, not a tested result” match `goal.md` and `evidence.md` Starter and setup. No fixed team or promised result. |
+| P2 | “We told the writer to start with that bad sign” and “Same take as opening” match Chat 11’s explicit instruction, evidence 11 and the single-take recording note. “Our starter simply asked for a rewrite” distinguishes the two. |
+| P3, W2 | “Leave Copy closed” and “Show only the Send click” separate viewer and recorder. The neutral cards mask all revealing content before Copy opens. Only facts and questions remain, without speech or captions, at 11:46–11:51, 12:31–12:36 and 13:16–13:21. Reveals match `template.md` Protect the prediction time. Opening silence is 00:09–00:12. |
+| P4 | “Names in the answer alone can’t confirm separate helpers” and “Leave the task incomplete” match evidence’s panel limits. Chat 08 distinguishes three completions from four replies. Chat 10 attributes sequence to the answer. Missing evidence stays unconfirmed. |
+| W1 | “Find approval for those exact words. If it’s missing or the editor changed anything, ask for another review.” Evidence 14 confirms the editor’s line and returning roles only. The prompt requires explicit latest-draft approval, and the cue checks for it without claiming it occurred. |
+| C1, S1 | “If apples comes first, the list breaks our order rule.” The prompt requires first appearances and evidence 07 confirms milk, bread, apples. No cause inferred. |
+| C2 | “Check your account and workspace” is a separate card. Only “Plugins → Skills → Installed” is depicted as navigation, consistent with evidence’s setup guide. |
+
+`? NONE` — no new material doubts or unresolved defects. No repair retests needed. Used local `SKILL.md` Agent World independent verification and read-only comparison. This verifies the script only. First-time installation, starter output and filmed timing remain untested.
+
+========================================================
+coordinator · 2026-12-16T04:02:45.412Z
+
+[Download the complete 14:45 recording script](./final.md)
+
+**APPROVED · Independently verified**
+
+- **Route:** Agent World `custom-dag` — planner → writer → three parallel reviewers → revision → unanimous re-review → independent verifier.
+- **Agents:** Six native, same-model, isolated agents. Ten role turns. No simulation.
+- **Skills:** Agent World and adapted `video-spec-builder`.
+- **Checks:** 77 rewritten cues, 15 unchanged prompts, four exact silent windows, matching English narration and captions, maximum 135 spoken WPM.
+- **Votes:** Claims, story and beginner usability all approved V2. Independent verification passed.
+
+`final.md` is byte-for-byte identical to the reviewed V2. [V1](./v1.md) is preserved.
+
+**Limitations:** First-time installation and the new starter remain unrehearsed. No live demonstrations or recording were performed.

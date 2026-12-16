@@ -1,0 +1,2 @@
+五人共用。实查美国国会图书馆[观察与推断](https://blogs.loc.gov/teachers/2020/04/core-strategies-for-working-with-primary-sources-primary-source-analysis/)和[主张与证据](https://blogs.loc.gov/teachers/2022/05/using-claim-evidence-and-reasoning-cer-with-primary-source-analysis/)，交叉核对画面所见与推论。参考 [Making Comics](https://makingcomics.com/2014/04/14/comic-review-checklist-part-1-flow/) 相邻幅动作过密或过疏的改例，原页无法直开，仅见检索摘录。篇幅与读感为编辑推演，史实依据限随附材料。
+目录外 shiqu 属制作管理，video-spec-builder 与 video-tool:video-understanding 针对视频，html-ppt 面向演示制作，均不调用。无静态历史连环画专审技能，不接应用或做现场测试。

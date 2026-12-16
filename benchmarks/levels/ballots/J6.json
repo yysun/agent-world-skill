@@ -1,0 +1,21 @@
+{
+  "X": {
+    "scores": [5, 4, 4, 5, 4],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The Friday plate makes the risk concrete, though 00:23 gives away the fix before the viewer tries it. Setup discloses the existing install. The starter separates the target from the take and asks for corrections. At 03:26 the screen checks the facts and 19-word ceiling, but the voice reports success without explaining which words count. The unsent picnic keeps both safeguards. Dinner versus cabin makes dependencies clear, and 11:06 explicitly requires evidence of returning roles. All three reveals are masked, though copying through Send is squeezed into six seconds each. Recovery leaves missing helpers unconfirmed. The final birthday edit is practical but shifts away from the shopper."
+  },
+  "Y": {
+    "scores": [5, 5, 5, 4, 4],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The opening makes the shopkeeper choose between losing money and disappointing a customer. Setup covers a missing instructions file. The illustrative starter checks three facts even if the take differs. Count just the invitation, fail at twenty, then edit an unsent copy with both safeguards visible. Independent dog opinions, the returning buyer and the cabin editor give distinct jobs. Adding plates after approval is a memorable reason to stop. The three silent holds protect predictions on video, but closing Copy still leaves the guide’s answers visible. At 06:36 checking five completions and covering, reading and comparing three views crowds twelve seconds. The close gives a safe retry and tests Friday’s price."
+  },
+  "Z": {
+    "scores": [5, 5, 5, 5, 5],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "Follow Z. The shopper with the plate shows why the wording matters, and the opening explains how helpers spare the viewer from moving drafts. Setup identifies the existing install. The starter compares the filmed plan with Done entries and rejects any missed offer fact. The viewer counts only invitation words to 19 and retains both safeguards while changing the event and length. The dog gets independent views, the buyer answers an objection, cabin planners build pieces and the sale reviewer rechecks every revision. Setting the guide aside before practice protects all three pauses from written spoilers. Each reveal gives a specific point to pause and try it. Missing helpers leave work open. The shopper returns for a mug and the viewer gets a reusable draft-only exercise."
+  },
+  "pairs": {"XY": "Y", "XZ": "Z", "YZ": "Z"}
+}

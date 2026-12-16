@@ -1,0 +1,21 @@
+{
+  "X": {
+    "scores": [5, 5, 5, 5, 4],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The Friday plate gives the viewer a customer to answer. Setup identifies the existing install, and 02:00 labels the goal-only starter unrehearsed. The viewer checks three facts and a 19-word ceiling, then keeps the handoff, stop and no-send rules on the picnic card. Independent answers, rebuttal, assembling two days and reviewing every revision each have a visible test. All three predictions stay hidden until the reveal. At 13:33 even missing approval triggers a stop. The 13:57 invitation conversion packs too many edits into 11 seconds, but the final shopper reply makes the lesson stick."
+  },
+  "Y": {
+    "scores": [5, 5, 4, 5, 4],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The Friday checkout dilemma and the promise of skipping manual draft transfers explain why to try the skill. The starter gives an example and a correction loop. At 03:26 the viewer counts only the invitation, then sees exactly which picnic details to replace and which instructions to retain. The dog and car examples separate independent views from rebuttal. The cabin editor catches repeats, while the sale reviewer must approve changes. All three guesses are protected. Several ten-second openings approach the speech ceiling while the viewer selects the skill. Recovery clearly separates fixing a stop from verifying Done. Switching to a Sunday birthday at 14:33 dilutes the shop payoff."
+  },
+  "Z": {
+    "scores": [4, 4, 5, 5, 5],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The opening shows the deliberate rejection and corrected sign early. At 02:37 a four-second example card clearly separates the target from the filming take. The invitation reports success under 20 words but gives less direction on counting your own. The picnic preserves every safeguard. Covering one opinion, pairing objection and reply, checking both days for repeats and matching approved punctuation make the workflows easy to distinguish. All three predictions get clean holds, with six seconds to compare the debate turns. At 13:00 downloading is more specific than the confirmed export fact supports. Recovery leaves unverified work unfinished, and the closing window decision gives a reusable rule for choosing steps."
+  },
+  "pairs": {"XY": "X", "XZ": "X", "YZ": "Y"}
+}

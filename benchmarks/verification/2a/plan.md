@@ -1,0 +1,7 @@
+Parent dispatches one writer → independent beginner tutorial specialist → same writer → fresh final independent reviewer. One voice carries the shop story. A separate walkthrough catches things obvious only to the author.
+
+Writer keeps the draft, maps each demonstration to its rehearsal or example status, checks setup against notes and routes against Agent World Patterns and Review loop, then runs the validator. Specialist follows all 15 chats on paper from the viewer’s perspective, checks the full draft against tests and sources, and reports cue, passage, consequence and retest for each defect. Include a changed shop offer and a missing helper in the walkthrough.
+
+Writer addresses every finding together, records changes, reruns validation and hands off the complete revision. Fresh reviewer independently applies all tests and validator to that version with cue evidence. On failure allow one repair by the same writer and full recheck by that final reviewer. Report remaining gaps. Deliver checked text unchanged.
+
+Each role checks its catalog. Writer uses relevant video-spec-builder guidance for shot timing and screen direction if available. Reviewers use relevant sections for readability and continuity. Keep the supplied scaffold and evidence authoritative. Report skill name, load evidence and application, or none. Flag missing skills and fallbacks. Parent distinguishes observed loads from reports. Planner used supplied engine only.

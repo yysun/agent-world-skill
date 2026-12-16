@@ -1,0 +1,21 @@
+{
+  "X": {
+    "scores": [5, 4, 4, 4, 5],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The Friday plate makes both mistakes tangible, though the 00:23 preview gives away the fix. It identifies the deliberate test and clearly separates the illustrative starter from the filmed answer. The invitation shows all three facts and the limit, but marking it under 20 teaches less than counting the draft. The unsent picnic preserves both safeguards. Covering one adoption view and pairing the debate turns give viewers useful comparisons. The cabin combines work, while the sale requires fresh approval. All three guesses are protected, with six seconds to inspect the first rebuttal. The ending leaves unconfirmed work unfinished but goes straight from reading a stop to retrying."
+  },
+  "Y": {
+    "scores": [5, 5, 4, 5, 5],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The Friday checkout forces a business decision and the preview withholds the fix. Setup distinguishes the existing install from the guide. The starter shows a possible answer and explicitly teaches correction and rechecking. At 03:26 the viewer counts only the invitation against 19, then crosses out stale details while retaining the unsent handoff. The picnic and adoption questions, returning car advocate, split weekend and latest approval each have a distinct check. All three pauses hide the answers, and the export terms get plain explanations. Recovery separates fixing a stop from verifying each helper. Friday's plate gets its answer at 11:18, though the final switch to a Sunday birthday dilutes that payoff."
+  },
+  "Z": {
+    "scores": [5, 5, 5, 5, 4],
+    "tasks": [1, 1, 1, 1, 1, 1],
+    "flags": [],
+    "reason": "The opening keeps the result hidden. The starter explicitly says unrehearsed and treats the line as a target. Send is distinguished from sending an invitation, the 19-word ceiling is clear, and the picnic retains the stop rule. The adoption views, objection and reply, two day planners and deliberate review show when each approach helps. All three guesses remain possible, though naming debate at 11:30 hints at the first answer. Missing approval triggers a stop and recheck. The 13:57 invitation conversion crowds new facts and the full review sequence into 11 seconds. The last shot answers the Friday shopper in words a shopkeeper could use."
+  },
+  "pairs": {"XY": "Y", "XZ": "Z", "YZ": "Y"}
+}

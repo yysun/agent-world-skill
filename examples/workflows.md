@@ -1,6 +1,6 @@
 # Agent World prompts
 
-[Beginner tutorial](../videos/Agent-World-Tutorial-Script.md) · [Install or update Agent World](../README.md#install-or-update) · [Download the skill text](Agent-World.txt)
+[Beginner tutorial](Agent-World-Tutorial-Script.md) · [Install or update Agent World](../README.md#install-or-update) · [Download the skill text](Agent-World.txt)
 
 These extra examples cover ten built-in workflows, one custom review and [three practice tasks](#practice-in-three-new-chats). Each example includes a prompt and a way to check the result.
 
@@ -16,6 +16,7 @@ In Codex with the skill installed, replace “Agent World,” with `$agent-world
 
 | Workflow | Task |
 | --- | --- |
+| [Combine patterns from a goal](#combine-patterns-from-a-goal) | Schedule two teams sharing one lift |
 | [Direct handoff](#direct-handoff) | Write an empty state |
 | [Sequential pipeline](#sequential-pipeline) | Build a seat counter |
 | [Fan-out](#multi-agent-fan-out) | Review shared editing |
@@ -32,6 +33,26 @@ In Codex with the skill installed, replace “Agent World,” with `$agent-world
 | [Practice 3](#3-check-the-revision-loop) | Check the revision loop |
 
 These examples require native subagents so you can check the handoffs. If delegation is unavailable, stop there or explicitly ask for an inline walkthrough. The checks below describe what to look for in a successful run. You can change the scenario and keep the routing instructions.
+
+## Combine patterns from a goal
+
+**Give the planner the problem and the constraints.**
+
+```text
+Agent World, make one feasible move schedule for two teams sharing a lift.
+Have each team lead assess only their own job sheet before combining them.
+One collision or missed deadline cancels the move.
+
+We have one lift from 09:00 to noon. Jobs can't overlap or be split.
+There is no setup time or overtime.
+Room A requests 09:00 for 80 minutes. It can start later but must finish by noon.
+Room B requests 09:30 for 50 minutes. It cannot start earlier and must finish by 10:30.
+
+Give start and end times, idle minutes and reasons for moving either request.
+Use only these facts. Do not make bookings.
+```
+
+Check that both leads report before the schedule is assembled. B can run from 09:30 to 10:20, followed by A until 11:40. That leaves 50 idle minutes. Other feasible times are possible. In our [test](../.docs/done/2026/12/15/workflow-composition.md), the planner requested an independent check because a collision would cancel the move.
 
 ## direct-handoff
 

@@ -1,0 +1,14 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+production,yr2plan,1,gpt-6.3-astra,high,2026-12-15T21:38:55.653Z,2026-12-15T21:39:31.647Z,36.066,0,4,12412,180710,1369,13781,194491,engine goal research
+production,yr2a,1,gpt-6.3-astra,high,2026-12-15T21:39:37.064Z,2026-12-15T21:40:15.378Z,38.364,1,0,7224,145482,1644,8868,154350,1-caps 1-notes goal plan
+production,yr2b,1,gpt-6.3-astra,high,2026-12-15T21:39:41.552Z,2026-12-15T21:40:10.622Z,29.13,1,0,4660,137437,1202,5862,143299,2-caps 2-notes goal plan
+production,yr2c,1,gpt-6.3-astra,high,2026-12-15T21:39:47.230Z,2026-12-15T21:40:19.102Z,31.911,1,0,5388,116613,1340,6728,123341,3-caps 3-notes goal plan
+production,yr2d,1,gpt-6.3-astra,high,2026-12-15T21:40:14.344Z,2026-12-15T21:40:48.899Z,34.621,1,0,5777,139665,1434,7211,146876,4-caps 4-notes goal plan
+production,yr2e,1,gpt-6.3-astra,high,2026-12-15T21:40:19.483Z,2026-12-15T21:40:52.360Z,32.929,1,0,5589,143168,1341,6930,150098,5-caps 5-notes goal plan
+production,yr2synth,1,gpt-6.3-astra,high,2026-12-15T21:40:56.522Z,2026-12-15T21:42:19.793Z,83.317,5,0,26554,415487,4650,31204,446691,1 2 3 4 5 engine goal plan reader sources
+production,yr2verify,1,gpt-6.3-astra,high,2026-12-15T21:42:10.373Z,2026-12-15T21:43:04.368Z,54.048,5,0,22133,282636,2883,25016,307652,check early goal reader sources
+judge,yr2judge1,1,gpt-6.3-astra,high,2026-12-15T21:43:08.193Z,2026-12-15T21:43:42.774Z,34.623,5,0,23758,211223,1431,25189,236412,X Y goal judge reader sources
+judge,yr2judge2,1,gpt-6.3-astra,high,2026-12-15T21:43:10.595Z,2026-12-15T21:43:44.772Z,34.249,5,0,23852,211329,1523,25375,236704,X Y goal judge reader sources
+judge,yr2judge3,1,gpt-6.3-astra,high,2026-12-15T21:43:12.803Z,2026-12-15T21:43:45.225Z,32.468,5,0,23833,211780,1508,25341,237121,X Y goal judge reader sources
+production,yr2verify,2,gpt-6.3-astra,high,2026-12-15T21:43:44.084Z,2026-12-15T21:44:32.254Z,48.17,5,0,22169,306982,2694,24863,331845,check draft goal reader sources
+judge,yr2judge4,1,gpt-6.3-astra,high,2026-12-15T21:43:47.691Z,2026-12-15T21:44:22.600Z,34.958,5,0,23834,255702,1482,25316,281018,X Y goal judge reader sources

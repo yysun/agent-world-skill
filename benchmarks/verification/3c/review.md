@@ -1,0 +1,10 @@
+Paper walkthrough of all 77 cues. Repair before acceptance.
+
+1. Cues 1–6, 8–10 work. The Friday plate makes the cost of a vague sign obvious. Cue 3 (00:23) attributes both diagnoses to the reviewer. Chat 11 confirms rejection and a corrected line, without listing the reasons. Let viewers spot the two problems and show the actual decision. Cue 7 (01:10) prescribes a three-dot menu absent from setup evidence. Direct viewers to the trusted shared entry’s available install control. Replay both routes through Installed without assuming a menu location.
+2. Cues 11–14 (02:00) keep the starter exact and distinguish the possible line from the recorded reply. The planner chooses steps, people and checks. Four viewer checks survive a different wording. Keep.
+3. I traced all 15 launches, submissions, panel inspections and answer checks. Numbered counts sum to 48. The results match the rehearsal table, including $64 → $60 with caveats, three car helpers for four replies, and proposals only for receipts. Cue 43 (08:06) assumes the cleaned list sits under Execute. Chat 07 confirms stage labels and the checked list only. Ask viewers to locate the list and inspect Review without fixing its placement. Cues 17, 75–76 give pause, retry and unverified outcomes.
+4. Ten practical controls are visible. Keep the invitation and unsent picnic, then the planted mistake and exact-copy check. Cue 45 (08:30) promises each side an objection. Replay the four replies. Only the buying advocate gets a rebuttal. Cue 54 (10:10) sounds like viewers must add a name themselves. Make the helpers responsible for naming the next person and asking one question.
+5. Cues 61–72 keep prompts and results covered until all three reveals. The two facts in the export exercise are necessary. Cue 69 (13:00) introduces downloading without evidence. Explain CSV as a file type instead. Recheck that no correction is highlighted before 13:21.
+6. Audit returned 77 cues, 1,570 words, peak 120 WPM and zero errors. Four silent caption-free windows match, including the opening. Keep the shared narration and caption track. Reaudit edits.
+
+Template-level issues found: none.

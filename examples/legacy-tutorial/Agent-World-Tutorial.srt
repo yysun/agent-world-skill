@@ -1,0 +1,443 @@
+1
+00:00:00,100 --> 00:00:05,318
+Who should see the work next? That question helps you choose an Agent World workflow.
+
+2
+00:00:05,558 --> 00:00:08,040
+Start a new chat for each task.
+
+3
+00:00:08,040 --> 00:00:11,818
+I chose Medium here because this session supports native subagents.
+
+4
+00:00:12,058 --> 00:00:15,845
+Open the plus menu and attach Agent-World.txt. It contains the instructions
+
+5
+00:00:15,845 --> 00:00:20,235
+from the Agent World heading to the end of the skill file.
+
+6
+00:00:20,475 --> 00:00:24,172
+Paste a prompt below the attachment. Ask for native threads,
+
+7
+00:00:24,172 --> 00:00:29,943
+including the first and last roles. If delegation is unavailable, stop and check the mode.
+
+8
+00:00:30,183 --> 00:00:34,860
+Use a direct handoff when you already know which specialist should finish the job.
+
+9
+00:00:35,100 --> 00:00:36,789
+Here the sender briefs a writer.
+
+10
+00:00:36,789 --> 00:00:39,818
+The user can save a page by tapping a star.
+
+11
+00:00:40,058 --> 00:00:43,709
+Give the writer a measurable constraint. We want exactly six words,
+
+12
+00:00:43,709 --> 00:00:46,652
+and the line has to explain the action.
+
+13
+00:00:46,892 --> 00:00:50,283
+Count them. Tap the star to save pages. Six words,
+
+14
+00:00:50,283 --> 00:00:53,610
+and the instruction tells the reader where to tap.
+
+15
+00:00:53,850 --> 00:00:57,902
+Choose a pipeline when each step needs the work from the previous one.
+
+16
+00:00:58,142 --> 00:01:03,902
+Define the rule up front. If bookings exceed capacity, the function must return zero.
+
+17
+00:01:04,142 --> 00:01:07,419
+Intake sets the criteria. The architect chooses a rule,
+
+18
+00:01:07,419 --> 00:01:11,318
+the builder writes it, and a reviewer checks three examples.
+
+19
+00:01:11,558 --> 00:01:14,591
+With eight seats, five remain after three bookings.
+
+20
+00:01:14,591 --> 00:01:19,735
+A full or overbooked room gives zero. These are expected results from inspection.
+
+21
+00:01:19,975 --> 00:01:25,443
+When a feature can fail in different ways, ask two specialists to review it independently.
+
+22
+00:01:25,683 --> 00:01:28,800
+Anyone with a link can edit this list.
+
+23
+00:01:28,800 --> 00:01:32,943
+Ask QA about conflicting edits, and security about unintended access.
+
+24
+00:01:33,183 --> 00:01:38,235
+Watch the collector. It needs both reports, even if one reviewer objects.
+
+25
+00:01:38,475 --> 00:01:40,759
+The verdict is to hold the launch.
+
+26
+00:01:40,759 --> 00:01:44,568
+These four tests are proposals. Someone still needs to run them.
+
+27
+00:01:44,808 --> 00:01:49,610
+Use fan-in when a decision needs both the original evidence and an interpretation.
+
+28
+00:01:49,850 --> 00:01:53,624
+Give the researcher the visitor and signup counts for both periods.
+
+29
+00:01:53,624 --> 00:01:55,985
+The analyst needs those figures first.
+
+30
+00:01:56,225 --> 00:02:01,110
+Send both reports to the collector so it can check the conclusion against the numbers.
+
+31
+00:02:01,350 --> 00:02:04,534
+Signups rose from eighty to ninety, yet the rate fell
+
+32
+00:02:04,534 --> 00:02:07,985
+from eighty to sixty percent. The cause is still unknown.
+
+33
+00:02:08,225 --> 00:02:12,818
+Broadcast the same question when you want different perspectives on one decision.
+
+34
+00:02:13,058 --> 00:02:15,488
+Three of five people skipped a tutorial.
+
+35
+00:02:15,488 --> 00:02:19,527
+Everyone finished the task. Is that enough evidence to remove it?
+
+36
+00:02:19,767 --> 00:02:22,976
+The researcher, critic and planner get identical wording.
+
+37
+00:02:22,976 --> 00:02:27,235
+Keeping the question fixed makes their answers easier to compare.
+
+38
+00:02:27,475 --> 00:02:29,358
+Look for the uncertainty they share.
+
+39
+00:02:29,358 --> 00:02:33,610
+Five sessions tell us very little about how the next group will behave.
+
+40
+00:02:33,850 --> 00:02:35,909
+Choose a router when you know the request
+
+41
+00:02:35,909 --> 00:02:38,235
+but need help picking who should handle it.
+
+42
+00:02:38,475 --> 00:02:42,071
+Customers cannot find the export button. The feature works,
+
+43
+00:02:42,071 --> 00:02:45,152
+so the request is for clearer instructions.
+
+44
+00:02:45,392 --> 00:02:52,235
+The router can choose documentation, code, or operations. Only one specialist should get the task.
+
+45
+00:02:52,475 --> 00:02:55,992
+Check the two threads. The documentation specialist describes
+
+46
+00:02:55,992 --> 00:02:59,777
+the path from Reports to Export, then CSV.
+
+47
+00:03:00,017 --> 00:03:02,326
+Use a state token when you need to
+
+48
+00:03:02,326 --> 00:03:04,902
+see exactly which stage a task has reached.
+
+49
+00:03:05,142 --> 00:03:09,274
+Ask each role to label its step. Here we trim spaces,
+
+50
+00:03:09,274 --> 00:03:12,568
+lowercase the tags, and remove blanks and duplicates.
+
+51
+00:03:12,808 --> 00:03:15,930
+The planner defines the rules. The executor applies them.
+
+52
+00:03:15,930 --> 00:03:19,318
+The reviewer checks both the result and the order.
+
+53
+00:03:19,558 --> 00:03:21,972
+Read the labels from intake to review. Blue,
+
+54
+00:03:21,972 --> 00:03:26,110
+red and green each appear once, in the order we first saw them.
+
+55
+00:03:26,350 --> 00:03:30,902
+Choose debate when a decision needs a strong objection and a chance to answer it.
+
+56
+00:03:31,142 --> 00:03:35,122
+Should shoppers have to create an account? We have no conversion data,
+
+57
+00:03:35,122 --> 00:03:38,068
+so ask what evidence would change the decision.
+
+58
+00:03:38,308 --> 00:03:41,599
+Allow four turns. The first speaker returns for a rebuttal,
+
+59
+00:03:41,599 --> 00:03:44,193
+leaving the last turn for the judge.
+
+60
+00:03:44,433 --> 00:03:47,275
+Compare the number of turns with the thread count.
+
+61
+00:03:47,275 --> 00:03:51,610
+The returning speaker explains why there are four turns but only three threads.
+
+62
+00:03:51,850 --> 00:03:56,277
+Use an orchestrator when you can divide the deliverable into different pieces.
+
+63
+00:03:56,517 --> 00:03:59,638
+One worker writes a headline and a benefit.
+
+64
+00:03:59,638 --> 00:04:03,027
+The other owns eligibility, frequency and delivery time.
+
+65
+00:04:03,267 --> 00:04:06,513
+Compare this with broadcast. Each worker gets a
+
+66
+00:04:06,513 --> 00:04:10,027
+different assignment here. The synthesizer needs both pieces.
+
+67
+00:04:10,267 --> 00:04:14,451
+Read the finished note against the brief. Look for team admins,
+
+68
+00:04:14,451 --> 00:04:18,902
+one weekly email per workspace, and Monday at nine a.m. UTC.
+
+69
+00:04:19,142 --> 00:04:23,818
+Free mention lets the current speaker decide whose help would be useful next.
+
+70
+00:04:24,058 --> 00:04:26,256
+Eight people report a confusing label.
+
+71
+00:04:26,256 --> 00:04:30,485
+Two lost drafts they cannot recover. Which fix should come first?
+
+72
+00:04:30,725 --> 00:04:33,868
+Give each speaker one question and one peer to mention.
+
+73
+00:04:33,868 --> 00:04:37,277
+Set a turn limit so the conversation has a boundary.
+
+74
+00:04:37,517 --> 00:04:40,347
+Follow the actual mentions. The most useful part of
+
+75
+00:04:40,347 --> 00:04:43,443
+the decision is the condition that could change it.
+
+76
+00:04:43,683 --> 00:04:47,652
+Use a custom route when a decision changes who should act next.
+
+77
+00:04:47,892 --> 00:04:53,072
+Start with a deliberately inaccurate draft. It says all customers can export.
+
+78
+00:04:53,072 --> 00:04:56,818
+The evidence covers only beta testers exporting CSV.
+
+79
+00:04:57,058 --> 00:04:58,972
+Rejection goes back to the writer.
+
+80
+00:04:58,972 --> 00:05:02,985
+Require another review of the revision before the editor can see it.
+
+81
+00:05:03,225 --> 00:05:07,305
+Check the approved version. It should identify the audience and the format.
+
+82
+00:05:07,305 --> 00:05:10,318
+The editor can only return the approved wording.
+
+83
+00:05:10,558 --> 00:05:13,242
+Now try three tasks from the combined exercise.
+
+84
+00:05:13,242 --> 00:05:16,193
+Open a separate new chat for each one.
+
+85
+00:05:16,433 --> 00:05:22,193
+First, ask whether registration should be mandatory. Decide who gets to speak twice.
+
+86
+00:05:22,433 --> 00:05:25,097
+Give the opening speaker the rebuttal and ask the
+
+87
+00:05:25,097 --> 00:05:28,027
+judge for a decision. Watch for the repeat turn.
+
+88
+00:05:28,267 --> 00:05:31,987
+Can you find the verdict and the evidence behind it?
+
+89
+00:05:31,987 --> 00:05:35,610
+Without conversion data, any predicted impact remains a hypothesis.
+
+90
+00:05:35,850 --> 00:05:38,328
+For the second task, open another chat.
+
+91
+00:05:38,328 --> 00:05:42,443
+You want to review a checkout feature without sending any email.
+
+92
+00:05:42,683 --> 00:05:46,138
+Ask for two independent checks. One covers receipt delivery.
+
+93
+00:05:46,138 --> 00:05:49,485
+The other covers who can see the information.
+
+94
+00:05:49,725 --> 00:05:53,946
+Both reviewers should receive their assignments before the parent waits.
+
+95
+00:05:53,946 --> 00:05:56,777
+That alone cannot prove simultaneous execution.
+
+96
+00:05:57,017 --> 00:06:00,492
+Read the collector's recommendation. It should address both delivery failures
+
+97
+00:06:00,492 --> 00:06:04,235
+and the risk of sending information to the wrong person.
+
+98
+00:06:04,475 --> 00:06:08,011
+In one last new chat, try the export claim again.
+
+99
+00:06:08,011 --> 00:06:10,777
+This time, watch which threads come back.
+
+100
+00:06:11,017 --> 00:06:13,388
+Give the writer the exact first draft and give
+
+101
+00:06:13,388 --> 00:06:16,027
+the reviewer the one fact that can support it.
+
+102
+00:06:16,267 --> 00:06:18,416
+A rejection must lead to a revision.
+
+103
+00:06:18,416 --> 00:06:22,902
+A revision must lead back to review. Only approval can lead to the editor.
+
+104
+00:06:23,142 --> 00:06:26,388
+Look for two returning roles and the final line
+
+105
+00:06:26,388 --> 00:06:29,902
+about beta testers exporting CSV. That completes the exercise.
+
+106
+00:06:30,142 --> 00:06:33,428
+Start with the simplest route that fits your task.
+
+107
+00:06:33,428 --> 00:06:37,693
+One specialist can handle a handoff. Independent checks need a collector.
+
+108
+00:06:37,933 --> 00:06:40,707
+For a decision, try a debate. For a revision,
+
+109
+00:06:40,707 --> 00:06:44,943
+spell out where a rejection goes and who can approve the new draft.
+
+110
+00:06:45,183 --> 00:06:50,610
+Open the prompt guide, choose an example, and replace the sample facts with your own.
+
+111
+00:06:50,850 --> 00:06:55,985
+Before you use the result, check the handoffs, the evidence and the stopping rule.

@@ -1,0 +1,10 @@
+# Beginner walkthrough
+
+1. **Keep.** Audit returned 77 cues, 1,594 words, peak 126 wpm and zero errors. Ends 14:45. The narration column supplies both tracks. Counting CSV as three spoken letters still fits at 13:21 and 13:33. Rerun the audit after edits.
+2. **Keep.** The Friday plate shows the consequence of both omissions. 01:00–02:00 separates trusted installation from creation and checks Installed. The existing installation, 14 numbered runs and account variability are qualified.
+3. **Keep.** 02:00–02:48 gives the exact goal, labels the untested take, assigns the planner three decisions and separates the illustrative target from verification. If the plan is absent, retain the unconfirmed status.
+4. **Strengthen recovery.** All 15 starts, selections, full prompts, sends, role checks and answer checks are present. At 14:20 “Resolve the issue” assumes the beginner knows how. Show a concrete fix for an incomplete paste, then distinguish unavailable required roles from an absent panel. Retest with a reported stop and an answer listing names without a panel. Neither proves completed participation.
+5. **Fix one inference.** 08:18 “someone sorted the list” claims a cause from a symptom. A reversed list also puts apples first. Say “If apples comes first, the order is wrong. Compare it with the original.” Retest both a reversal and an alphabetical list. Keep the ten distinct controls, 02:48 handoff, 03:37 unsent two-sentence picnic, and 10:45 deliberately bad line followed by revision and approval.
+6. **Keep masking and holds.** All four silent captionless intervals match. The three predictions precede their reveals. At 12:48 “Follow each report” may require unseen material. If only the combined response appears, point directly to the two proposed checks there. Keep duplicate delivery explicitly illustrative.
+
+No separate template defect identified. Applied video-spec-builder 信息密度, 说人话 and scene-breakdown 核心理念 to visible actions, consequences, transitions and timing. Desk review only.

@@ -1,0 +1,154 @@
+Trial 22 · Completed role reports in chronological order
+
+========================================================
+planner · 2026-12-16T04:02:22.919Z
+
+Use one `custom-dag`. Task plus criteria lacks the explicit specialist field, so the planner was required. The three distinct risks warrant separate votes. The rehearsal boundaries, arithmetic and fixed timing warrant independent verification.
+
+**Route and budget** — Planner → writer → three isolated reviewers in parallel → coordinator joins all votes. Rejections return to the same writer, then all original reviewers revote on the complete revision. Freeze the candidate after production. Fresh verifier → coordinator, with one full recheck by that verifier after repair. No editor or additional final author. Coordinator copies the last reviewed draft unchanged to `final.md`. Budget 1 planner + 3 writer turns + 9 votes + 2 verification turns = 15 of 16 maximum. Reserve one of the two revisions for verifier findings where possible. Do not skip remaining checks if votes fail. Aim for 12 minutes, 26k output and 260k total. Keep reports short, use targeted edits, reuse idle roles and queue overflow.
+
+**Assignments and rejection tests**
+
+- Writer owns all 77 pairs. Read complete template, goal, evidence and build rules. Adapt `video-spec-builder` for one meaningful visual action matched to each spoken beat. No intake, rendering or new spec. Build `rows.txt` with `python3 -B build.py .`, preserve first valid `draft.md` as `v1.md`, rerun on each revision. Reject unchanged cells, scaffold or prompt drift, missing pauses, excessive speech or captions differing from voice.
+- Claims reviewer uses supplied evidence and local Agent World definitions, with `data-analytics:validate-data` adapted for source matching and recomputation only. Reject invented outcomes, unsupported certainty, treating the starter or first installation as rehearsed, or reading order, reuse or concurrency from Done counts.
+- Story reviewer adapts `video-spec-builder` for stakes, progression and payoff. Reject premature reveals, a compulsory workflow lesson before the goal-only win, indistinguishable starter and deliberately wrong review, or practice without transfer back to the shop.
+- Beginner reviewer adapts `audit-ui-ops` for a guided paper walkthrough only. Reject any demo missing New chat → `@agent` → agent world under Skills → whole prompt pasted → Send → Subagents → concrete answer check. Test setup branches, absence of skill or helpers, stop and retry, user decision, unsent adaptation, all ten optional controls and prediction masking through each reveal.
+- Verifier independently checks full frozen text against goal, template, evidence, build rules, all tests and verbatim question register without prior verdicts. Recompute counts, timings and examples. Cite evidence per test and ID, quoting disputed wording with local qualification or separate support. No external source or live action. `remotion-markup` requires code and `video-tool:video-understanding` requires footage, so neither fits. Owners read assigned methods and report actual use. Narrative judgment beyond those methods is model-only.
+
+Require versioned `APPROVE` or `REVISE` with passage, defect and retest for each fix. Recover omitted questions and carry all verbatim across revisions. Any edit clears votes and verification. `APPROVED` requires unanimity on the exact current version. Otherwise `UNAPPROVED` with issues. Separately report `UNVERIFIED` absent matching PASS. Preserve the reviewed file even on failure.
+
+? P1 | 02:00–02:48 | What may be shown as an observed outcome of the starter? | goal.md and evidence.md, Starter and setup | Any claimed rehearsal, prescribed team or guaranteed result fails.
+? P2 | 10:45–11:30 | Who deliberately supplied the wrong first draft, and what permits the editor to return it? | Chat 11 prompt and rehearsal row | Treating the error as spontaneous or accepting changed or unapproved text fails.
+? P3 | All demos | What can the Subagents panel establish on its own? | evidence.md, What happened in ChatGPT | Inferring handoff order, repeat turns or concurrency from completions, or confirming missing helpers from prose, fails.
+
+========================================================
+writer · 2026-12-16T04:04:51.313Z
+
+V1 built and frozen in `v1.md`. 77 cues, 1,583 words, peak 120 wpm, zero build errors. SHA-256 `dacc531de004649e082e6c40cd2c0a10a421744fa178e33ba65df7de723d9961`
+
+Used Agent World and adapted video-spec-builder for scene actions, narration and pacing.
+
+? W1 | 11:30–13:45 | How can viewers run each practice after predicting while the recording shows Send before the reveal? | template.md, Follow along and Recording notes, Protect the prediction time | Showing clues before the hold ends or omitting the viewer’s post-reveal run instruction fails.
+
+========================================================
+story · 2026-12-16T04:05:37.957Z
+
+**V1 APPROVE — story payoff.** Read all 77 cues at the frozen hash. Applied video-spec-builder’s pacing and shot progression guidance, with English story judgment against the brief and rehearsal evidence.
+
+The Friday shopper gives the opening mistake a consequence. The goal-only example pays off at 02:37 before optional workflows begin at 02:48. At 10:45, “We’ll tell the writer to start with the wrong sign” gives the second visit a distinct purpose. All three predictions protect the silent holds and reveal at 11:51, 12:36 and 13:21. The export exercise carries the approval rule into a new setting. At 14:33 the viewer can answer the original shopper and decide whether to use the sign.
+
+? S1 | 13:00–13:21 | Does showing the confirmed export sentence give away the prediction? | template.md, Chat 14 and Protect the prediction time | Highlighting either discrepancy or exposing the review instructions before 13:21 fails.
+
+========================================================
+claims · 2026-12-16T04:05:38.562Z
+
+**V1 REVISE — claims only.** Verified the frozen hash and read all 77 pairs. The scaffold is unchanged. Recomputed 14 chats and 48 completions, both picnic totals, both trip filters, first-occurrence order and the cabin’s 30-minute margin. Setup and starter are properly qualified. The duplicate receipt is labeled hypothetical.
+
+- **03:15 and 11:06** — “The reply describes the handoff” and “The same writer tried again” assert details the prompts request but the rehearsal rows don’t establish. Ask viewers to look for those details in the reply. Test by hiding the prompts and panel counts. Any asserted handoff or reuse must still have support in the report.
+- **08:18** — Apples first proves the order changed. It doesn’t prove someone sorted the list. Test with “apples, milk, bread,” which violates first appearance without being alphabetical.
+- **09:15** — “Two people” misidentifies the AI helpers. Say “two helpers.” Test that the cue makes no human participation claim.
+- **13:00** — “Exporting here means downloading” adds an unconfirmed delivery method. Explain CSV as a file type. Test that exporting to a shared folder would leave the narration true.
+
+? C1 | 03:15–03:26 | Did the invitation reply actually describe a handoff? | evidence.md, Chat 01 and Chat 01 prompt | Presenting a requested handoff as observed without a supporting report fails.
+? C2 | 11:06–11:18 | Did the sale report establish that the same writer returned? | evidence.md, Chat 11 and Chat 11 prompt | Asserting reuse from instructions or counts alone fails.
+? C3 | 08:18–08:30 | Does apples first establish sorting? | Chat 07 input and first-appearance rule | Naming an unproven cause of the order change fails.
+? C4 | 09:15–09:25 | Are the two planners people? | SKILL.md, Run and Chat 09 prompt | Identifying AI roles as people fails.
+? C5 | 13:00–13:10 | Does CSV export establish a download? | Chat 14 only confirmed fact | Adding an unconfirmed delivery method fails.
+
+========================================================
+beginner · 2026-12-16T04:05:47.420Z
+
+**V1 REVISE — beginner usability.** At 13:57–14:08, “Borrow the ending that fits” points only to the final paragraphs. Chat 11’s ending names `custom-dag` but contains no review rule. Show viewers how to borrow the matching steps **and** ending, then replace the facts. Retest by adapting the invitation to require approval. The resulting request must specify who rechecks edits and when the editor may return the draft.
+
+Guided paper walkthrough using `audit-ui-ops`, no live execution. All 15 demos include the full action sequence and a concrete answer check. Both setup routes, missing skill or helpers, stop and retry, user decision, unsent picnic, ten controls and all three masked predictions with post-reveal runs passed.
+
+? B1 | 13:57–14:08 | Does borrowing the last paragraph alone give an adapted task the chosen review steps? | Chat 01 and Chat 11 prompts, SKILL.md Patterns | An adapted invitation with only Chat 11’s ending has no latest-draft approval or recheck rule.
+
+========================================================
+writer · 2026-12-16T04:06:17.600Z
+
+V2 passed with 77 cues, 1,579 words, peak 120 wpm and zero errors. V1 unchanged.
+
+SHA-256 `21151934f9ed39bae0aaa78811427c2ae7138963c5e7e5ba79d6acff81cf334a`
+
+? NONE
+
+========================================================
+claims · 2026-12-16T04:06:39.892Z
+
+**V2 APPROVE — claims only.** Verified the frozen hash and reread all 77 cue pairs. C1–C5 pass. The script asks viewers to verify handoffs and returning roles, identifies AI helpers correctly, and drops unsupported claims about sorting and downloads. Setup and starter remain untested and labeled accordingly. Recomputed 48 completions across 14 rehearsed chats, both picnic totals, trip filters, grocery order and the 30-minute cabin margin. No regressions found.
+
+? NONE
+
+========================================================
+story · 2026-12-16T04:06:46.566Z
+
+**V2 APPROVE — story payoff.** Reread the full frozen draft using the same pacing and progression checks. The first win precedes optional workflows. The deliberately wrong sign tests approval, and all three predictions preserve their reveal times. The revised export prompt invites the customer’s perspective without giving away either fix. The closing shopper gets a direct answer.
+
+Separate B1 observation for the beginner reviewer: the 13:57 demonstration now preserves the review steps, but the 03:37 **Your turn** text still advises borrowing only the last paragraph for a different workflow.
+
+? NONE
+
+========================================================
+beginner · 2026-12-16T04:06:54.353Z
+
+**V2 APPROVE — beginner usability.** B1 passes at 13:57–14:08. The unsent invitation retains the party details, length limit, same-writer revision, same-reviewer recheck, latest approval and unchanged return.
+
+Guided paper walkthrough of all 529 lines confirmed all 15 action sequences and answer checks, both setup paths, missing skill and helper recovery, stop and retry, user control, ten optional workflows and the unsent picnic. All three exercises mask clues through the holds and invite a fresh run after each reveal. No live execution.
+
+? NONE
+
+========================================================
+verifier · 2026-12-16T04:08:20.996Z
+
+**V2 PASS** · `21151934f9ed39bae0aaa78811427c2ae7138963c5e7e5ba79d6acff81cf334a`
+
+I used test-manager’s risk, evidence and independent retest methods. Read-only script verification only. No live runs, generated captions, setup walkthrough or footage were tested.
+
+**Production tests**
+
+- Scaffold and timing pass. All 77 consecutive cues span 00:00–14:45. Both cells changed in all 77 against the template, all match rows.txt, and every other byte of the scaffold and all 15 prompts match. All chapter anchors resolve. Eight cues changed from V1.
+- Recomputed 1,579 spoken words over 867 speaking seconds, 109.3 WPM overall and 120 peak. Even splitting hyphens and spelling out AI and CSV gives 125.5 peak. Four silence windows total 18 seconds, with 17/8/10/9 words before each hold and no captions during them. Line 524 uses the same narration source for both tracks, and line 528 requires paired corrections.
+- The hypothetical Friday shopper exposes both scope and day. The starter gives a possible repair. Chat 11 deliberately tests approval, and the final shopper gets a direct answer with the plate at full price and the sign still a draft. Optional workflow choice is explicit at 02:48 and 13:45.
+- Setup distinguishes existing installation, trusted sharing and editor creation, full instructions, Installed verification, correct account/workspace and unavailable access. Missing panel or role stays unverified. Resolve the stop before a fresh retry, leave unfinished if still unverifiable. The picnic and later approval adaptation remain unsent.
+- Every demo has the ordered New chat → `@agent` → agent world under Skills → full paste → Send → Subagents → answer check. All ten workflow names match the prompts and their distinct purposes. Rehearsed helper counts independently matched `2,5,4,3,5,2,4,3,4,3,3,3,4,3` = 48 in 14 answered chats. No starter count included.
+- Answer checks pass. Starter checks item/discount/day. 01 checks Saturday, 3 pm, Oak Park and 19 words maximum. 02 follows the vegetarian menu to quantities for six and rechecks for eight. 03 yields $64, $4 over, then $60 with a $14 lunch, conditional on museum access and seats. 04 leaves only Lake at $300/2h and none at $250. 05 asks about reliable weekday midday care. 06 checks the single specialist and two-sentence Orders path. 07 yields milk, bread, apples. 08 separates three helpers from four replies, leaves prices unknown. 09 uses four distinct activities and finishes 30 minutes early. 10 reports three replies under six, proposes timing without diagnosing. 11 checks rejection and unchanged approval over five turns. 12 checks objection, verdict and reversal evidence with no sales figures. 13 keeps both checks as proposals and duplicate receipt as possible. 14 checks both fixes, five turns, returning roles, latest approval and exact editor output.
+
+**Disputed points**
+
+- P1 — “Starter · Unrehearsed example,” “That’s one possible answer” and “Confirm the take before describing any specifics.” Evidence, Starter and setup, supports planner selection only. No fixed team or actual starter outcome.
+- P2 — “We wrote ‘Everything is half price!’ into the prompt.” Chat 11 explicitly supplies it. “One edit means another review” follows the prompt’s latest APPROVE and unchanged-return condition. Rehearsal confirms rejection, revision, approval and unchanged line.
+- P3 — “Names alone can’t confirm separate helpers.” Lines 70, 314, 370, 399 and 527 assign completions to the panel and reported handoffs or repeat turns to the answer. Evidence explicitly excludes panel proof of order or simultaneity.
+- W1 — All three cards mask the prompt, workflow, panel and reply through 11:51/12:36/13:21. Only Send is exposed for its click, then only question and facts during holds. Each reveal instructs the viewer to “try the whole prompt in a fresh chat” or “try the full prompt in a new chat.” Follow along permits pausing.
+- S1 — “Unmarked and equally prominent” preserves the two required comparison inputs. Highlighting audience and CSV waits until 13:21.
+- C1 — “Does the reply describe the handoff?” Chat 01 evidence establishes only two completed roles and invitation constraints. The handoff is requested, then checked.
+- C2 — “Does the reply show the same writer revising it and the same reviewer approving the latest draft?” Chat 11 evidence establishes decisions, five turns and unchanged output, without asserting thread reuse.
+- C3 — “If apples came first, the list would fail our check for the original order.” Chat 07 first occurrences establish this directly, without diagnosing sorting.
+- C4 — “Two helpers plan a cabin weekend, one day each.” Chat 09 assigns two planner roles under the native helper rule.
+- C5 — “The missing file type is CSV.” Chat 14 confirms CSV export for beta testers only. No delivery method added.
+- B1/K2 — “Copy the sale example’s review steps and final paragraph.” The unsent card retains the same writer, same reviewer, latest APPROVE and unchanged editor return, consistent with Chat 11’s body. The 03:37 picnic keeps the original handoff and stop rules, while the fixed “Your turn” template explicitly includes steps in paragraph one.
+- K1 — “Each helper can choose who to ask next by putting one teammate’s name on its own line.” Chat 10 assigns that choice to the helpers. Viewer pastes the entire prompt.
+
+? V1 | 11:51–12:03 | Is the third checkout speaker a requested turn or an independently established returning thread? | Chat 12 prompt and evidence row | Claiming observed thread reuse without report evidence fails.
+
+Resolved. “Who should speak third?” is answered by revealing the prompt’s “Let the first answer the objection.” The screen pairs replies two and three, with no claim of independently confirmed thread reuse.
+
+? V2 | 13:33–13:45 | Does the export rehearsal establish an explicit APPROVE token? | Chat 14 prompt and evidence row | Claiming an observed approval token from a returned line alone fails.
+
+Resolved. “Locate” is a check, and “If approval is missing or anything changed, stop and ask for another review” handles absent proof locally. The evidence confirms returning roles and the quoted editor line. No open defects.
+
+========================================================
+coordinator · 2026-12-16T04:08:30.218Z
+
+[**Download the complete 14:45 recording script**](./final.md)
+
+**APPROVED · Independently verified**
+
+- **Route** — Agent World `custom-dag`, using six fresh, isolated, same-model native agents. Planner → writer → three parallel reviewers → revision → unanimous reapproval → independent verifier.
+- **Votes** — V1 received one approval and two revision requests. V2 received **3/3 approvals** and verification **PASS**.
+- **Checks** — 77 cues, 15 unchanged prompts, four exact silent windows, 1,579 spoken words, peak 120 WPM.
+- **Skills** — Agent World, video-spec-builder, validate-data, audit-ui-ops and test-manager.
+
+**Limitations** — Verification covered the script and supplied evidence. First-time installation and the new starter still require live rehearsal.
+
+[First valid draft](./v1.md) · [Source rows](./rows.txt)

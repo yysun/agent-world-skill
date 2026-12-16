@@ -1,0 +1,9 @@
+? W1 | 01:00–02:00 | Was the first installation actually tested? | evidence.md, Starter and setup and rehearsal scope | The guide implies a completed first-time install or universal access.
+? W2 | 02:00–02:48 | What can the recording show before the starter has run in ChatGPT? | goal.md and evidence.md, Starter and setup | A planned result or specific team is presented as observed.
+? W3 | 03:15–03:26 and later demonstrations | Can the Subagents panel establish the order of handoffs or returning speakers? | evidence.md, What happened in ChatGPT | Sequence or reuse is attributed to completion counts alone.
+? W4 | 11:30–13:45 | Can viewers see any prompt text or answer clues while predicting? | goal.md and template.md, Protect the prediction time | Any prompt, response, workflow label or answer highlight appears before its reveal.
+? W5 | 14:20–14:33 | What should the viewer conclude if a required separate helper remains unconfirmed? | evidence.md, Starter and setup and template.md, Match the take | Role names alone are accepted or the stopped task is treated as complete.
+? R1 | 08:18 | Does “If you see apples first, someone sorted the list” follow from the output alone? | Chat 07 prompt and rehearsal | A different order error can also put apples first.
+? R2 | 14:20 | Could a beginner act on “Resolve the issue” and distinguish unavailable helpers from unavailable evidence? | Goal and rehearsal panel limits | No concrete remedy or a claim of verified participation without panel evidence.
+? R3 | 12:36–13:00 | Does “Follow each report” require two separate reports to be visible? | Chat 13 prompt and rehearsal | The shot cannot be made using only a combined answer.
+? R4 | 13:21 and 13:33 | Does speaking CSV letter by letter stay within the time limit? | Goal and voice notes | Either cue exceeds 27 spoken words in 12 seconds.

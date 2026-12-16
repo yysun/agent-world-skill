@@ -1,0 +1,56 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+production,tu1ap,1,gpt-6.3-astra,high,2026-12-16T01:57:14.153Z,2026-12-16T01:57:43.218Z,29.112,0,0,7592,143874,1215,8807,152681,density goal old plan video
+production,tu1bp,1,gpt-6.3-astra,high,2026-12-16T01:57:16.113Z,2026-12-16T01:57:53.790Z,37.729,0,0,19577,266338,1590,21167,287505,density engine goal plan scene slides video
+production,tu1cp,1,gpt-6.3-astra,high,2026-12-16T01:57:18.456Z,2026-12-16T01:57:51.273Z,32.862,0,0,16160,256868,1434,17594,274462,density engine goal pacing plan premise scene slides video
+production,tu1aw,1,gpt-6.3-astra,high,2026-12-16T01:57:57.079Z,2026-12-16T01:59:27.487Z,90.454,0,0,19208,165705,5054,24262,189967,density evidence goal plan template tests video writer
+production,tu1bw,1,gpt-6.3-astra,high,2026-12-16T01:57:59.114Z,2026-12-16T01:59:38.543Z,99.468,0,0,27504,313123,5843,33347,346470,density evidence goal plan scene template tests video writer
+production,tu1cw,1,gpt-6.3-astra,high,2026-12-16T01:58:01.203Z,2026-12-16T01:59:58.743Z,117.581,0,0,21708,291379,6059,27767,319146,density evidence goal plan scene template tests video writer
+production,tu1ar,1,gpt-6.3-astra,high,2026-12-16T01:59:32.070Z,2026-12-16T02:00:05.198Z,33.176,0,0,29903,244885,1317,31220,276105,density evidence goal plan reviewer tests v1 video
+production,tu1br,1,gpt-6.3-astra,high,2026-12-16T01:59:43.533Z,2026-12-16T02:00:25.647Z,42.163,0,0,23825,248240,1521,25346,273586,density evidence goal plan reviewer scene tests v1 video
+production,tu1cr,1,gpt-6.3-astra,high,2026-12-16T02:00:03.565Z,2026-12-16T02:00:37.723Z,34.192,0,0,17954,196891,1546,19500,216391,evidence goal plan reviewer scene tests v1
+production,tu1aw,2,gpt-6.3-astra,high,2026-12-16T02:00:10.984Z,2026-12-16T02:00:49.906Z,38.923,0,0,4211,290585,1527,5738,296323,plan reconcile review tests
+production,tu1bw,2,gpt-6.3-astra,high,2026-12-16T02:00:29.959Z,2026-12-16T02:01:08.690Z,38.731,0,0,9072,255949,2164,11236,267185,questions reconcile review
+production,tu1cw,2,gpt-6.3-astra,high,2026-12-16T02:00:45.400Z,2026-12-16T02:01:13.054Z,27.655,0,0,6684,269481,1322,8006,277487,goal plan questions reconcile review tests
+production,tu1av,1,gpt-6.3-astra,high,2026-12-16T02:00:54.754Z,2026-12-16T02:01:30.903Z,36.206,0,0,14982,198740,1603,16585,215325,density evidence final frozen goal policy tests
+production,tu1bv,1,gpt-6.3-astra,high,2026-12-16T02:01:13.670Z,2026-12-16T02:01:50.938Z,37.309,0,0,17500,182474,1681,19181,201655,audit checks evidence final frozen goal policy tests
+production,tu1cv,1,gpt-6.3-astra,high,2026-12-16T02:01:18.272Z,2026-12-16T02:01:56.671Z,38.443,0,0,18810,220754,1706,20516,241270,checks evidence final frozen goal policy premise tests
+production,tu2ap,1,gpt-6.3-astra,high,2026-12-16T02:01:41.727Z,2026-12-16T02:02:14.409Z,32.737,0,0,4517,137974,1099,5616,143590,goal old plan
+production,tu2bp,1,gpt-6.3-astra,high,2026-12-16T02:01:57.803Z,2026-12-16T02:02:29.542Z,31.777,0,0,15623,218866,1432,17055,235921,density engine goal pacing plan scene slides video
+production,tu1cw,3,gpt-6.3-astra,high,2026-12-16T02:02:03.977Z,2026-12-16T02:02:19.918Z,15.941,0,0,3487,252388,635,4122,256510,audit reconcile
+production,tu2aw,1,gpt-6.3-astra,high,2026-12-16T02:02:17.370Z,2026-12-16T02:04:24.309Z,126.988,0,0,27835,631575,6263,34098,665673,density evidence goal old plan scene template tests video writer
+production,tu1cv,2,gpt-6.3-astra,high,2026-12-16T02:02:29.328Z,2026-12-16T02:03:00.429Z,31.101,0,0,15211,277022,1600,16811,293833,checks evidence final goal policy premise revision tests
+production,tu2bw,1,gpt-6.3-astra,high,2026-12-16T02:02:35.010Z,2026-12-16T02:04:25.902Z,110.934,0,0,26268,335956,5525,31793,367749,density evidence goal plan scene template tests video writer
+production,tu2cp,1,gpt-6.3-astra,high,2026-12-16T02:03:05.489Z,2026-12-16T02:03:36.692Z,31.267,0,0,14383,213375,1314,15697,229072,density engine goal plan premise scene video
+production,tu2cw,1,gpt-6.3-astra,high,2026-12-16T02:03:39.985Z,2026-12-16T02:05:31.571Z,111.629,0,0,26118,312440,5867,31985,344425,density evidence goal plan scene template tests video writer
+production,tu2ar,1,gpt-6.3-astra,high,2026-12-16T02:04:30.978Z,2026-12-16T02:05:04.662Z,33.719,0,0,26742,299416,1230,27972,327388,density evidence goal pacing plan reviewer tests v1 video
+production,tu2br,1,gpt-6.3-astra,high,2026-12-16T02:04:40.224Z,2026-12-16T02:05:17.277Z,37.102,0,0,22084,197494,1421,23505,220999,density evidence goal plan reviewer scene tests v1 video
+production,tu2aw,2,gpt-6.3-astra,high,2026-12-16T02:05:10.030Z,2026-12-16T02:05:47.727Z,37.697,0,0,6702,460944,1593,8295,469239,goal plan reconcile review tests
+production,tu2bw,2,gpt-6.3-astra,high,2026-12-16T02:05:23.914Z,2026-12-16T02:05:57.347Z,33.434,0,0,11086,301795,1348,12434,314229,evidence goal plan questions reconcile review tests
+production,tu2cr,1,gpt-6.3-astra,high,2026-12-16T02:05:36.178Z,2026-12-16T02:06:07.962Z,31.831,0,0,22135,201292,1301,23436,224728,density evidence goal plan reviewer tests v1 video
+production,tu2av,1,gpt-6.3-astra,high,2026-12-16T02:05:52.515Z,2026-12-16T02:06:37.544Z,45.092,0,0,18675,388388,1867,20542,408930,density evidence final frozen goal policy tests
+production,tu2bv,1,gpt-6.3-astra,high,2026-12-16T02:06:02.696Z,2026-12-16T02:06:37.230Z,34.573,0,0,14914,155725,1690,16604,172329,checks evidence final frozen goal policy tests
+production,tu2cw,2,gpt-6.3-astra,high,2026-12-16T02:06:17.587Z,2026-12-16T02:06:49.491Z,31.903,0,0,8763,304572,1717,10480,315052,questions reconcile review
+production,tu3bp,1,gpt-6.3-astra,high,2026-12-16T02:06:41.428Z,2026-12-16T02:07:17.431Z,36.104,0,0,14052,217784,1387,15439,233223,UI density docs engine goal plan scene slides video
+production,tu2aw,3,gpt-6.3-astra,high,2026-12-16T02:06:45.883Z,2026-12-16T02:07:03.881Z,17.997,0,0,3386,281797,821,4207,286004,audit reconcile
+production,tu2cv,1,gpt-6.3-astra,high,2026-12-16T02:06:57.215Z,2026-12-16T02:07:28.776Z,31.597,0,0,16094,180777,1604,17698,198475,checks evidence final frozen goal policy premise tests
+production,tu2av,2,gpt-6.3-astra,high,2026-12-16T02:07:13.507Z,2026-12-16T02:07:34.123Z,20.615,0,0,13699,178305,988,14687,192992,evidence final goal revision
+production,tu3bw,1,gpt-6.3-astra,high,2026-12-16T02:07:20.815Z,2026-12-16T02:09:07.596Z,106.818,0,0,22973,325763,6049,29022,354785,density engine evidence goal plan scene template tests writer
+production,tu3cp,1,gpt-6.3-astra,high,2026-12-16T02:07:33.147Z,2026-12-16T02:08:11.034Z,37.955,0,0,15159,250920,1423,16582,267502,density engine goal plan premise scene slides video
+production,tu3ap,1,gpt-6.3-astra,high,2026-12-16T02:07:40.970Z,2026-12-16T02:08:03.000Z,22.081,0,0,4071,88557,885,4956,93513,goal old plan
+production,tu3aw,1,gpt-6.3-astra,high,2026-12-16T02:08:06.836Z,2026-12-16T02:10:11.822Z,125.02,0,0,25007,524885,6217,31224,556109,density engine evidence goal plan scene template tests video writer
+production,tu3cw,1,gpt-6.3-astra,high,2026-12-16T02:08:15.757Z,2026-12-16T02:10:20.315Z,124.596,0,0,26643,424375,6370,33013,457388,density evidence goal plan template tests video writer
+production,tu3br,1,gpt-6.3-astra,high,2026-12-16T02:09:19.221Z,2026-12-16T02:09:49.341Z,30.166,0,0,15255,153496,1399,16654,170150,density evidence goal plan reviewer scene tests v1
+production,tu3bw,2,gpt-6.3-astra,high,2026-12-16T02:09:57.605Z,2026-12-16T02:10:23.637Z,26.031,0,0,8564,235128,1377,9941,245069,questions reconcile review tests
+production,tu3ar,1,gpt-6.3-astra,high,2026-12-16T02:10:15.988Z,2026-12-16T02:10:47.421Z,31.47,0,0,21282,277465,1105,22387,299852,density evidence goal old pacing plan reviewer scene tests v1 video
+production,tu3cr,1,gpt-6.3-astra,high,2026-12-16T02:10:25.133Z,2026-12-16T02:10:54.566Z,29.476,0,0,19448,162428,1448,20896,183324,evidence goal plan reviewer tests v1
+production,tu3bv,1,gpt-6.3-astra,high,2026-12-16T02:10:30.895Z,2026-12-16T02:11:02.836Z,32.259,0,0,16201,180960,1612,17813,198773,checks evidence final frozen goal policy tests
+production,tu3aw,2,gpt-6.3-astra,high,2026-12-16T02:10:52.831Z,2026-12-16T02:11:22.496Z,29.664,0,0,8585,298218,1506,10091,308309,goal plan reconcile review tests
+production,tu3cw,2,gpt-6.3-astra,high,2026-12-16T02:11:02.780Z,2026-12-16T02:11:38.607Z,35.826,0,0,9214,357523,1856,11070,368593,goal plan questions reconcile review tests
+production,tu3av,1,gpt-6.3-astra,high,2026-12-16T02:11:27.901Z,2026-12-16T02:12:08.498Z,40.638,0,0,20525,259438,1831,22356,281794,audit density evidence final frozen goal old policy scene tests
+production,tu3cv,1,gpt-6.3-astra,high,2026-12-16T02:11:47.979Z,2026-12-16T02:12:18.703Z,30.766,0,0,14913,129258,1545,16458,145716,checks evidence final frozen goal policy premise tests
+judge,tu1j1,1,gpt-6.3-astra,high,2026-12-16T02:12:57.691Z,2026-12-16T02:13:28.502Z,30.86,0,0,34462,221906,1127,35589,257495,X Y Z evidence goal judge
+judge,tu1j2,1,gpt-6.3-astra,high,2026-12-16T02:12:59.803Z,2026-12-16T02:13:29.389Z,29.618,0,0,34423,221648,1024,35447,257095,X Y Z evidence goal judge
+judge,tu2j1,1,gpt-6.3-astra,high,2026-12-16T02:13:01.814Z,2026-12-16T02:13:27.352Z,25.579,0,0,34079,221413,958,35037,256450,X Y Z evidence goal judge
+judge,tu2j2,1,gpt-6.3-astra,high,2026-12-16T02:13:32.089Z,2026-12-16T02:14:00.037Z,27.976,0,0,34181,220959,1076,35257,256216,X Y Z evidence goal judge
+judge,tu3j1,1,gpt-6.3-astra,high,2026-12-16T02:13:34.102Z,2026-12-16T02:14:00.971Z,26.913,0,0,33866,221053,1020,34886,255939,X Y Z evidence goal judge
+judge,tu3j2,1,gpt-6.3-astra,high,2026-12-16T02:13:36.431Z,2026-12-16T02:14:14.767Z,38.387,0,0,33860,220289,1017,34877,255166,X Y Z evidence goal judge

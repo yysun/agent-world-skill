@@ -1,0 +1,9 @@
+? R1 | 00:23 cue 3 | Does the rejection explicitly identify both problems? | evidence.md Chat 11 | Both reasons attributed to reviewer without support
+? R2 | 01:10 cue 7 | Is the shared entry install command always under three dots? | evidence.md setup | Unverified menu location required
+? R3 | 02:24–02:48 cues 13–14 | Could the example sign appear to be a verified starter result? | goal.md and evidence.md starter | Unlabeled example or predetermined team
+? R4 | 08:06 cue 43 | Must the cleaned list appear under Execute? | Chat 07 prompt and evidence.md Chat 07 | Viewer sent to an unsupported location
+? R5 | 08:30 cue 45 | Do both advocates get a chance to answer objections? | Chat 08 prompt and evidence.md Chat 08 | Both rebuttals promised
+? R6 | 10:10 cue 54 | Who enters the next teammate’s name? | Chat 10 prompt | Instructions suggest editing the prompt by hand
+? R7 | 12:36 cue 67 | Is duplicate delivery a hypothetical or an observed result? | evidence.md Chat 13 | Hypothesis presented as observed
+? R8 | 13:00 cue 69 | Does confirmed CSV export establish a download method? | Chat 14 prompt and evidence.md Chat 14 | Unsupported product behavior stated as fact
+? R9 | 13:16–13:21 cue 70 | Is the correction revealed before prediction time ends? | tests.md test 5 | Highlighted answer or workflow visible during pause

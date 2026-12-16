@@ -1,0 +1,3 @@
+1、2 共用[美国国家档案馆](https://www.archives.gov/education/lessons/worksheets)及[美国国会图书馆](https://blogs.loc.gov/teachers/2014/05/primary-sources-and-research-part-iii-evaluating-sources-and-using-evidence-2/)的观察、解释、交叉核证方法。[观察指南](https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Primary_Sources.pdf)区分细节和假说。2 另参考[俄勒冈大学美术馆教材第30页](https://jsma.uoregon.edu/sites/default/files/2024-08/Superheroes-compressed.pdf#page=30)的视线与揭示顺序，节奏段据检索摘要。首批直链失败，改用可打开来源。仅查通法，未查个案。趣味和幅数由编辑判断，无固定配额。
+
+目录无历史图文审稿专技。已读 creative-production:produce，须用制作板，排除。已读 video-spec-builder，仅借每镜信息或节奏作用，排除视频时长、启动流程和制作。documents:documents 针对文档文件，按描述排除。

@@ -1,0 +1,7 @@
+role,turn,start_utc,end_utc,images,observed_text
+precisejoin,1,2026-12-15T22:18:45.414Z,2026-12-15T22:19:53.723Z,0,check.md engine.txt goal.txt inputs/sources.md reports/1.md reports/2.md reports/3.md reports/4.md reports/5.md
+precisecheck,1,2026-12-15T22:20:04.313Z,2026-12-15T22:21:27.521Z,5,candidate.md check.md engine.txt goal.txt inputs/reader.md inputs/sources.md tests.md
+preciseprobe,1,2026-12-15T22:20:10.221Z,2026-12-15T22:20:18.673Z,0,engine.txt
+precisefocus,1,2026-12-15T22:20:31.408Z,2026-12-15T22:21:00.385Z,0,check.md engine.txt goal.txt reports/4.md
+preciseedit,1,2026-12-15T22:21:31.242Z,2026-12-15T22:21:47.906Z,2,audit.md candidate.md check.md engine.txt goal.txt inputs/reader.md inputs/sources.md tests.md
+precisecheck,2,2026-12-15T22:21:55.880Z,2026-12-15T22:22:26.464Z,5,check.md frozen.md goal.txt inputs/reader.md inputs/sources.md tests.md

@@ -1,0 +1,13 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+production,yr3plan,1,gpt-6.3-astra,high,2026-12-15T21:47:29.308Z,2026-12-15T21:48:40.225Z,70.982,0,5,16830,312414,3050,19880,332294,UI creative docs engine goal research slides video
+production,yr3a,1,gpt-6.3-astra,high,2026-12-15T21:48:44.158Z,2026-12-15T21:49:30.665Z,46.537,1,0,6316,147179,2036,8352,155531,1-caps 1-notes goal plan
+production,yr3b,1,gpt-6.3-astra,high,2026-12-15T21:48:47.295Z,2026-12-15T21:49:26.237Z,38.96,1,0,7641,144939,1905,9546,154485,2-caps 2-notes goal plan
+production,yr3c,1,gpt-6.3-astra,high,2026-12-15T21:48:50.213Z,2026-12-15T21:49:37.096Z,46.881,1,0,7346,171441,2159,9505,180946,3-caps 3-notes goal plan
+production,yr3d,1,gpt-6.3-astra,high,2026-12-15T21:49:29.666Z,2026-12-15T21:50:15.696Z,46.068,1,0,7563,173186,2075,9638,182824,4-caps 4-notes goal plan
+production,yr3e,1,gpt-6.3-astra,high,2026-12-15T21:49:34.729Z,2026-12-15T21:50:23.782Z,49.11,1,0,9236,147745,2480,11716,159461,5-caps 5-notes goal plan
+production,yr3synth,1,gpt-6.3-astra,high,2026-12-15T21:50:27.909Z,2026-12-15T21:52:00.289Z,92.451,5,0,35169,480438,5292,40461,520899,1 2 3 4 5 draft engine goal plan reader sources
+production,yr3verify,1,gpt-6.3-astra,high,2026-12-15T21:52:07.100Z,2026-12-15T21:53:01.400Z,54.395,5,0,22496,284426,2939,25435,309861,check frozen goal reader sources
+judge,yr3judge1,1,gpt-6.3-astra,high,2026-12-15T21:53:08.778Z,2026-12-15T21:53:37.383Z,28.679,5,0,23433,211542,1252,24685,236227,X Y goal judge reader sources
+judge,yr3judge2,1,gpt-6.3-astra,high,2026-12-15T21:53:11.157Z,2026-12-15T21:53:44.138Z,33.034,5,0,23760,211481,1540,25300,236781,X Y goal judge reader sources
+judge,yr3judge3,1,gpt-6.3-astra,high,2026-12-15T21:53:13.565Z,2026-12-15T21:53:42.460Z,28.935,5,0,23491,211355,1266,24757,236112,X Y goal judge reader sources
+judge,yr3judge4,1,gpt-6.3-astra,high,2026-12-15T21:53:41.383Z,2026-12-15T21:54:15.873Z,34.544,5,0,23565,211568,1341,24906,236474,X Y goal judge reader sources

@@ -1,0 +1,2 @@
+宿主可读。video-spec-builder 第49行承认节奏本身有价值，仅借此判幅，排除制作与追问。html-ppt 面向制作，product-design:audit 面向界面，均不适合史审。未找到专用技能。
+[美国国会图书馆](https://www.loc.gov/static/programs/teachers/professional-development/documents/Analyzing-Photos.pdf#page=2)区分观察和推断，改作遮注检查。[耶鲁教学单元](https://teachers.yale.edu/curriculum/units/2025/3/2/3)与[MediaSmarts](https://mediasmarts.ca/digital-media-literacy/general-information/visual-media/comics/expression-and-storytelling-comics)均从相邻格间的推断看节奏，共引麦克劳德，非独立实证。首轮检索未取回正文，档案馆及国会图书馆入口直开失败，换检索与具体教材。未查个案。试删复述与幅数取舍属编辑判断，未经真人试读。

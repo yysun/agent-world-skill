@@ -1,0 +1,13 @@
+run,story,fidelity,comprehension,engagement,sequencing,execution,total
+previous,all,4.75,4.55,5,4.4,4.4,92.4
+previous,1,5,4.75,5,4.25,4.25,93
+previous,2,5,5,5,4.5,5,98
+previous,3,5,4.5,5,4.5,4.5,94
+previous,4,4,4.25,5,4.5,4,87
+previous,5,4.75,4.25,5,4.25,4.25,90
+updated,all,5,4.85,5,4.7,4.9,97.8
+updated,1,5,4.75,5,4.75,5,98
+updated,2,5,5,5,5,5,100
+updated,3,5,4.5,5,4.75,4.5,95
+updated,4,5,5,5,4,5,96
+updated,5,5,5,5,5,5,100

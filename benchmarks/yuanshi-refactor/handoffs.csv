@@ -1,0 +1,13 @@
+time,role,turn,event,text
+2026-12-15T21:42:06.564Z,yr2synth,1,write,early.md
+2026-12-15T21:42:13.650Z,yr2verify,1,full text read,early.md
+2026-12-15T21:42:17.040Z,yr2synth,1,write,draft.md
+2026-12-15T21:43:16.586Z,yr2judge1,1,full text read,previous
+2026-12-15T21:43:21.061Z,yr2judge2,1,full text read,draft.md
+2026-12-15T21:43:22.298Z,yr2judge3,1,full text read,draft.md
+2026-12-15T21:43:22.498Z,yr2judge1,1,full text read,draft.md
+2026-12-15T21:43:24.885Z,yr2judge2,1,full text read,previous
+2026-12-15T21:43:31.993Z,yr2judge3,1,full text read,previous
+2026-12-15T21:43:48.146Z,yr2verify,2,full text read,draft.md
+2026-12-15T21:43:56.668Z,yr2judge4,1,full text read,previous
+2026-12-15T21:44:00.897Z,yr2judge4,1,full text read,draft.md

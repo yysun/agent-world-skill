@@ -1,0 +1,21 @@
+{
+  "X": {
+    "scores": [5,4,4,5,5],
+    "tasks": [1,1,1,1,1,1],
+    "flags": [],
+    "reason": "Friday’s plate makes the cost clear. The opening leaves the corrected line to the screen. The unrehearsed starter even allows for a stop without grading. Send versus sending an invitation is unusually clear. At 03:48 the viewer has to infer what 'both safeguards' are from highlighted text. The car objection and cabin duplicate give practical tests. The explicit hold for missing APPROVE on both reviews is excellent. All three predictions get clean, paced holds, though the receipts reveal gives only one concrete example of trouble despite asking for two."
+  },
+  "Y": {
+    "scores": [4,5,5,4,4],
+    "tasks": [1,1,1,1,1,1],
+    "flags": [],
+    "reason": "The shopper paying double and the spoken corrected sign make a strong opening. The starter is labeled as a new example with a target, though its rehearsal status is clearest in the notes. Excellent transition to ten optional controls and counting only the invitation. The restaurant example explains exactly where to verify order. Clear stop and retry advice, but the review footage assumes visible APPROVE, especially at 13:33 where the evidence only records returning roles and the final line. All three holds are protected and viewers hear when to keep Copy closed. Little breathing room at 02:37 for comparing the draft while listening to 24 words in 11 seconds."
+  },
+  "Z": {
+    "scores": [5,5,5,5,4],
+    "tasks": [1,1,1,1,1,1],
+    "flags": [],
+    "reason": "Friday’s plate leads directly to a spoken repair and a plain reason to use a reviewer. The unrehearsed target and meaning of Send are clear. At 03:48 the speaker names every safeguard and replacement check, valuable for someone adapting the prompt alone. Comparing a genuine response with a repeated sales pitch makes debate easy to distinguish from independent opinions. Splitting days produces one schedule while revising the sign requires approval. All three pauses work, with two concrete receipt risks and an exact export comparison. The dense 10:55 cue leaves little time to read the approval rule. Unseen roles are explicitly incomplete after retry, and the last exercise transfers the lesson to a one-word edit."
+  },
+  "pairs": {"XY":"X","XZ":"Z","YZ":"Z"}
+}

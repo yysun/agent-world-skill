@@ -1,0 +1,2 @@
+? W1 | 02:24–02:48 | Can a viewer distinguish the illustrative sign from an observed result if the actual plan or panel is absent? | evidence.md Starter and setup and template.md Recording notes | A target is attributed to the starter run or separate helpers are claimed without visible evidence.
+? W2 | 11:40–11:51, 12:25–12:36, 13:10–13:21 | Can the practice prompt be copied and sent without exposing its workflow, answer or helper panel before the reveal? | template.md Protect the prediction time | Any answer clue or caption is visible during a silent window.

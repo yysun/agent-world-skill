@@ -1,0 +1,3 @@
+? W1 | 02:00–02:48 | Can a viewer tell what was merely targeted and what to verify in the actual starter take? | goal.md and evidence.md Starter and setup | Assumed result, fixed team or lost check for mugs only, Saturday, half price or draft status.
+? W2 | 11:30–13:21 | Could a practice prompt, a workflow label or a reply disclose the answer before the prediction ends? | template.md Recording notes and 2c/tests.md test 6 | Any premature reveal or caption during a hold.
+? W3 | 03:15 and 14:20 | If Subagents is absent, can a viewer avoid relying on names in the answer alone? | evidence.md and template.md Recording notes | Treating separate helpers as confirmed without panel evidence, or giving no recovery.

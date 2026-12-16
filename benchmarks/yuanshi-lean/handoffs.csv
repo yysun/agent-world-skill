@@ -1,0 +1,28 @@
+time,role,turn,event,text
+2026-12-15T22:47:15.325Z,yr5synth,1,full text read,1.md
+2026-12-15T22:47:15.325Z,yr5synth,1,full text read,2.md
+2026-12-15T22:47:15.325Z,yr5synth,1,full text read,3.md
+2026-12-15T22:47:15.325Z,yr5synth,1,full text read,4.md
+2026-12-15T22:47:15.325Z,yr5synth,1,full text read,5.md
+2026-12-15T22:48:09.072Z,yr5synth,1,write,draft.md
+2026-12-15T22:48:17.126Z,yr5synth,1,write,draft.md
+2026-12-15T22:48:30.602Z,yr5verify,1,full text read,flags.md
+2026-12-15T22:48:32.259Z,yr5verify,1,full text read,draft.md
+2026-12-15T22:49:24.476Z,yr5judge1,1,full text read,discovery
+2026-12-15T22:49:26.928Z,yr5judge2,1,full text read,discovery
+2026-12-15T22:49:28.450Z,yr5judge1,1,full text read,extraction
+2026-12-15T22:49:28.699Z,yr5judge3,1,full text read,extraction
+2026-12-15T22:49:29.612Z,yr5judge2,1,full text read,draft.md
+2026-12-15T22:49:30.831Z,yr5judge1,1,full text read,draft.md
+2026-12-15T22:49:32.421Z,yr5judge2,1,full text read,extraction
+2026-12-15T22:49:35.484Z,yr5judge3,1,full text read,discovery
+2026-12-15T22:49:44.772Z,yr5judge3,1,full text read,draft.md
+2026-12-15T22:50:02.150Z,yr5judge4,1,full text read,extraction
+2026-12-15T22:50:05.801Z,yr5judge5,1,full text read,draft.md
+2026-12-15T22:50:06.106Z,yr5judge4,1,full text read,draft.md
+2026-12-15T22:50:09.658Z,yr5judge4,1,full text read,discovery
+2026-12-15T22:50:10.265Z,yr5judge6,1,full text read,draft.md
+2026-12-15T22:50:13.184Z,yr5judge6,1,full text read,extraction
+2026-12-15T22:50:13.193Z,yr5judge5,1,full text read,discovery
+2026-12-15T22:50:15.885Z,yr5judge6,1,full text read,discovery
+2026-12-15T22:50:20.861Z,yr5judge5,1,full text read,extraction

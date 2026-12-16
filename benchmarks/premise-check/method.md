@@ -1,0 +1,26 @@
+# How the comparison works
+
+## Evidence replay
+
+The [eight excerpts](items.md) were fixed with a [key](key.txt) before dispatch. M and Q reproduce the unsupported attribution in the first and third fixed-role candidate reviews of the mysteries. N and T reproduce an unsupported time sequence in the third original and fixed-role candidate reviews. The [prior findings](../planner-outcomes/issues.csv) contain five flags because two judges identified the same sentence. Four controls retain supported details from the same two stories. The history test asks what the supplied documents support. It cannot establish what actually happened beyond them.
+
+Two fresh native verifiers each saw one version's verification section, all eight items in identical order and the supplied text. Each saw no key or other verdicts. They judged factual support for the final wording and cited evidence in Chinese. We checked both classifications and reasons. The short format makes the defect easier to notice than in an entire review. Its four negative items represent only two underlying errors.
+
+## Full workflow
+
+The [protocol](protocol.md) fixed the scope and adoption criteria. Six production runs used new native Codex roles and isolated working copies. The goal and evidence matched the original [five-story](../yuanshi/goal.txt) and [six-story](../shiqu-full/assignment.md) tasks, checked against their [five-story](../yuanshi-lean/inputs.sha256) and [six-story](../shiqu/inputs/sha256.txt) file manifests. The former has 104 panels on five sheets. The latter has 44 panels on 13 sheets plus correction cards that take precedence over the manuscript. The private image sets stay out of this directory.
+
+The first digit of each code gives the number of stories, the second the run. A refers to the earlier [original fixed-role submissions](../planner-outcomes/README.md). V is the new verifier. A predates a minor wording and language update. Its verification brief follows the same rules as the local control. To keep the original comparison task intact, the brief and outputs are Chinese. The current candidate differs from the local control only in the independent verification section.
+
+1. A fresh [planner](planner.md) receives the candidate instruction body and the archived role split. It may research methods using up to four short calls. Only supplied sources support individual historical claims.
+2. [Specialists](work.md) see the material for their assignment and work independently. The coordinator [recovers omissions](recover.md) after they finish. The [editor](edit.md) resolves questions and submits a complete review. No prior defects, earlier answers or answer key are supplied.
+3. The [handoff check](pass_on.py) verifies question coverage and freezes an exact copy after editing. A fresh [verifier](verify.md) sees the frozen submission, goal, tests, complete question list and original evidence. The only substantive addition to the original full verification brief is the two sentences about checking premises and rejecting unsupported claims despite consensus. A failure permits one targeted repair and one complete recheck by the same verifier. Corrections are charged to the run.
+4. Each pair goes to two fresh [judges](judge.md). The [pairing script](blind.py) swaps X and Y, records hashes and withholds version, cost and verdict. Judges read the originals and all image sheets. They score each story independently for evidence, coherence, engagement, pacing and feasible edits, each 1–5. Multiply the sum by four. Stories, judges and runs have equal weight within a set. A win is a higher mean across a pair's stories for that judge. Directly compare the newly judged pairs. Scores from the previous three-answer contest are not reused.
+
+## Accounting
+
+[Production and judge receipts](roles.csv) and the [archived control receipts](../planner-outcomes/roles.csv) come from completed Codex role turns. A reused role's cumulative token totals are differenced between turns. Active time adds role durations. Elapsed time includes queuing across three shared seats and any overlap. Compare each set using the median of three runs. The token gate uses uncached input plus output. Cached input and output are shown separately. Token counts cannot be converted to a subscription charge. The parent's orchestration, analysis and packaging are excluded. The archived production cost was incurred previously. The replay and new judges are separate.
+
+The observed column records matching text in tool outputs. For example, premise identifies the added instruction in a verifier's input. A recorded read cannot establish that a method was applied correctly. All roles used the same model and reasoning setting. Fresh judges reduce exposure to prior verdicts but share model limitations. Different planning, research, authoring and repair decisions mean the end-to-end comparison cannot isolate the effect of a sentence.
+
+Run `python3 -B report.py` in this directory to recompute from archived receipts and anonymous ballots. It checks the frozen hashes, role order, question coverage, submitted versions, image counts and ratings. It uses the adjacent planner-outcomes and yuanshi-extraction archives. No model or original private library is needed for recalculation.

@@ -1,0 +1,17 @@
+group,role,turn,model,effort,start,end,seconds,images,web,fresh,cached,output,net,total,observed
+production,yr4plan,1,gpt-6.3-astra,high,2026-12-15T22:28:40.883Z,2026-12-15T22:29:43.528Z,62.707,0,4,33613,342568,2638,36251,378819,engine goal research shiqu slides video
+production,yr4a,1,gpt-6.3-astra,high,2026-12-15T22:29:48.623Z,2026-12-15T22:31:01.385Z,72.838,1,0,9234,175221,3557,12791,188012,1-caps 1-notes goal plan
+production,yr4b,1,gpt-6.3-astra,high,2026-12-15T22:29:52.210Z,2026-12-15T22:30:50.297Z,58.163,1,0,7885,198422,2677,10562,208984,2-caps 2-notes goal plan
+production,yr4c,1,gpt-6.3-astra,high,2026-12-15T22:30:16.188Z,2026-12-15T22:31:16.438Z,60.319,1,0,7748,172068,2746,10494,182562,3-caps 3-notes goal plan
+production,yr4d,1,gpt-6.3-astra,high,2026-12-15T22:30:53.411Z,2026-12-15T22:32:12.687Z,79.33,1,0,9326,175491,3983,13309,188800,4-caps 4-notes goal plan
+production,yr4e,1,gpt-6.3-astra,high,2026-12-15T22:31:04.369Z,2026-12-15T22:31:57.667Z,53.342,1,0,7544,117669,2682,10226,127895,5-caps 5-notes goal plan
+production,yr4recover,1,gpt-6.3-astra,high,2026-12-15T22:32:16.328Z,2026-12-15T22:32:41.118Z,24.827,0,0,19475,138272,1363,20838,159110,engine goal plan sources
+production,yr4synth,1,gpt-6.3-astra,high,2026-12-15T22:32:50.761Z,2026-12-15T22:35:11.795Z,141.09,5,0,49861,565270,8563,58424,623694,concerns draft engine goal plan reader sources
+production,yr4verify,1,gpt-6.3-astra,high,2026-12-15T22:35:20.430Z,2026-12-15T22:37:24.053Z,123.663,5,0,34464,456176,7663,42127,498303,check concerns frozen goal reader sources
+production,yr4d,2,gpt-6.3-astra,high,2026-12-15T22:37:27.328Z,2026-12-15T22:37:44.434Z,17.106,1,0,13424,141833,819,14243,156076,4-caps 4-notes audit plan
+production,yr4synth,2,gpt-6.3-astra,high,2026-12-15T22:37:47.070Z,2026-12-15T22:38:01.703Z,14.633,0,0,9742,298262,670,10412,308674,audit fix4
+production,yr4verify,2,gpt-6.3-astra,high,2026-12-15T22:38:07.880Z,2026-12-15T22:38:46.666Z,38.786,5,0,37028,521637,2069,39097,560734,audit check concerns frozen goal reader recheck revision sources
+judge,yr4judge1,1,gpt-6.3-astra,high,2026-12-15T22:38:53.886Z,2026-12-15T22:39:22.474Z,28.625,5,0,24192,211819,1251,25443,237262,X Y goal judge reader sources
+judge,yr4judge2,1,gpt-6.3-astra,high,2026-12-15T22:38:56.188Z,2026-12-15T22:39:30.691Z,34.574,5,0,24530,212865,1597,26127,238992,goal judge reader sources
+judge,yr4judge3,1,gpt-6.3-astra,high,2026-12-15T22:38:58.799Z,2026-12-15T22:39:33.733Z,35.012,5,0,24673,212935,1731,26404,239339,X Y goal judge reader sources
+judge,yr4judge4,1,gpt-6.3-astra,high,2026-12-15T22:39:25.001Z,2026-12-15T22:39:56.760Z,31.819,5,0,24476,252601,1506,25982,278583,X Y goal judge reader sources
